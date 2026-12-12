@@ -1,4 +1,4 @@
-# Chia tiền nhóm đi chơi
+# Split the bill
 
 Project học tập 6 tuần theo quy trình Design Thinking: đi từ một vấn đề thật (chia tiền khi đi chơi nhóm) đến một prototype chạy trên trình duyệt đã được test với người thật.
 
