@@ -24,9 +24,12 @@
   - Hiện dòng nhắc "Dữ liệu chỉ lưu trên máy này" và không yêu cầu nhập thông tin thật.
 
 ## Quyền xem (riêng tư trong nhóm)
-- Mọi thành viên đều thấy tất cả khoản chi của nhau trong chuyến.
-- Người giữ sổ cũng chỉ là một thành viên, không có quyền xem hay sửa khác người còn lại.
-- Không có khoản "ẩn" trong nhóm. Riêng tư được giữ bằng cách không thu thập thông tin nhạy cảm (số tài khoản, tên ngân hàng/ví) và không công khai chuyến đi ra ngoài nhóm.
+- Khoản chi chung của cả nhóm (phòng, xe): cả nhóm đều thấy.
+- Khoản cá nhân hoặc chia riêng: chỉ người liên quan thấy phần của mình, không thấy phần của người khác.
+- Tổng kết cuối chuyến: mỗi người chỉ thấy số mình nợ hoặc được nhận và chuyển cho ai. Khi hai người giao dịch trực tiếp thì cả hai biết số tiền của giao dịch đó.
+- Người giữ sổ chỉ thấy tổng chi của cả nhóm và trạng thái đã chốt hay chưa. Không thấy số của từng cá nhân.
+- Dữ liệu mẫu trong prototype cũng theo đúng quy tắc này, để test được tình huống riêng tư.
+- Không thu thập thông tin nhạy cảm (số tài khoản, tên ngân hàng/ví) và không công khai chuyến đi ra ngoài nhóm.
 
 ## Bí mật và key
 - Không đặt key/token trong code phía client.
