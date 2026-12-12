@@ -1,0 +1,14 @@
+# S0X – Ghi chú phỏng vấn
+
+- **Mã:** S0X (ẩn danh, không ghi tên thật / số điện thoại / số tài khoản)
+- **Ngày:**
+- **Vai trò trong nhóm:** người giữ sổ / thành viên
+- **Loại nhóm:** bạn bè / đồng nghiệp / gia đình
+- **Chuyến đi được nhắc tới:** (số người, số ngày)
+
+## Ghi chú gốc
+<!-- Trích dẫn nguyên văn khi có thể. Đánh dấu bằng dấu ">" -->
+
+## Hành vi quan sát được
+
+## Điều bất ngờ

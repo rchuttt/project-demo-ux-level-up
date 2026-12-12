@@ -1,0 +1,20 @@
+# Secrets: không bao giờ commit
+.env
+.env.*
+!.env.example
+
+# macOS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies / build (nếu sau này dùng)
+node_modules/
+dist/
+.next/
+
+# Dữ liệu thô nhạy cảm (nếu có ghi âm, ảnh chụp người phỏng vấn)
+*.mp3
+*.m4a
+*.wav
+*.mp4

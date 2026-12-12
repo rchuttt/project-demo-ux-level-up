@@ -1,0 +1,8 @@
+# Security Policy
+
+Nếu bạn phát hiện lỗ hổng bảo mật, vui lòng **không** tạo public issue.
+
+Hãy báo riêng qua tính năng "Report a vulnerability" ở tab Security của repo này trên GitHub.
+Mình sẽ phản hồi xác nhận trong vòng 7 ngày.
+
+Đây là project học tập, prototype chạy phía client và không lưu dữ liệu người dùng thật.
