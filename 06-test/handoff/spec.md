@@ -1,5 +1,11 @@
 # Handoff spec (Tuần 6)
 
+**Type:** Wiki
+
+**Last Updated:** 13/12/2026
+
+---
+
 ## Tổng quan
 
 ## Flow và màn hình

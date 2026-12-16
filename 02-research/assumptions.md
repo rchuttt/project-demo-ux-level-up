@@ -1,5 +1,11 @@
 # Assumptions (Tuần 2)
 
+**Type:** Wiki
+
+**Last Updated:** 13/12/2026
+
+---
+
 > Giả thuyết khởi điểm lấy từ `01-context/original/context.md`. Chưa phải sự thật, cần kiểm tra bằng phỏng vấn.
 
 | # | Giả định | Trạng thái | Nguồn xác nhận / bác bỏ |

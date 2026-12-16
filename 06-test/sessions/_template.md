@@ -1,5 +1,11 @@
 # T0X – Phiên test
 
+**Type:** Raw Sources
+
+**Last Updated:** 13/12/2026
+
+---
+
 - **Mã:** T0X (ẩn danh)
 - **Ngày:**
 

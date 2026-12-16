@@ -3,6 +3,12 @@ title: "Project context: Chia tiền nhóm đi chơi"
 description: Những điều bạn nên biết về đề tài trước khi bắt đầu phỏng vấn và thiết kế
 ---
 
+**Type:** Raw Sources
+
+**Last Updated:** 13/12/2026
+
+---
+
 File này giúp bạn hiểu đủ về đề tài để hỏi đúng câu. Nó không chứa insight hay lời giải. Mọi nhận định bên dưới chỉ là điểm xuất phát, và bạn cần kiểm tra lại bằng phỏng vấn và quan sát của chính mình.
 
 ## 1. Bối cảnh

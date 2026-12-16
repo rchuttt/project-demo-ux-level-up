@@ -1,5 +1,11 @@
 # Bản nháp sản phẩm (Tuần 1)
 
+**Type:** Wiki
+
+**Last Updated:** 13/12/2026
+
+---
+
 > Bản nháp đầu tiên, sẽ được sửa sau khi phỏng vấn. Viết bằng lời của bạn.
 
 ## Nhóm người dùng tôi chọn

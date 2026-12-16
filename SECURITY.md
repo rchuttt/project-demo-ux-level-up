@@ -1,5 +1,11 @@
 # Security Policy
 
+**Type:** Rules
+
+**Last Updated:** 13/12/2026
+
+---
+
 Nếu bạn phát hiện lỗ hổng bảo mật, vui lòng **không** tạo public issue.
 
 Hãy báo riêng qua tính năng "Report a vulnerability" ở tab Security của repo này trên GitHub.

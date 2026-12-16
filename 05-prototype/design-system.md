@@ -1,5 +1,11 @@
 # Design system tối thiểu (Tuần 5)
 
+**Type:** Rules
+
+**Last Updated:** 13/12/2026
+
+---
+
 ## Màu
 
 ## Typography

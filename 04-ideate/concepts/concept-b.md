@@ -1,5 +1,11 @@
 # Concept B (Tuần 4)
 
+**Type:** Wiki
+
+**Last Updated:** 13/12/2026
+
+---
+
 > Phải khác concept A về giả định, không chỉ khác về giao diện.
 
 ## Ý tưởng

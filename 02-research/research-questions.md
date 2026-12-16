@@ -1,5 +1,11 @@
 # Research questions (Tuần 2)
 
+**Type:** Wiki
+
+**Last Updated:** 13/12/2026
+
+---
+
 > Câu hỏi nghiên cứu, chưa phải câu hỏi phỏng vấn. Mỗi câu nên gắn với một assumption.
 
 | # | Research question | Liên quan assumption |

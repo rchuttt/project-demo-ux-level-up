@@ -18,3 +18,12 @@ dist/
 *.m4a
 *.wav
 *.mp4
+*.mov
+*.aac
+*.webm
+
+# Review thô của competitor (nội dung bên thứ ba, không commit)
+02-research/competitors/reviews/
+
+# Dữ liệu phỏng vấn thô (ghi âm, transcript, ảnh). Ghi chú ẩn danh S01.md... vẫn được commit
+02-research/interviews/raw/

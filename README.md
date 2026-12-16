@@ -1,12 +1,21 @@
 # Split the bill
 
+**Type:** Rules
+
+**Last Updated:** 16/12/2026
+
+---
+
 Project học tập 6 tuần theo quy trình Design Thinking: đi từ một vấn đề thật (chia tiền khi đi chơi nhóm) đến một prototype chạy trên trình duyệt đã được test với người thật.
 
 ## Trạng thái
 
-- Tuần hiện tại: 1 (Context)
-- Link trang live: _(điền sau khi bật GitHub Pages)_
-- Prototype: `index.html` ở thư mục gốc, hiện là trang placeholder. Bản thật được dựng ở Tuần 5.
+- Tuần hiện tại: 2 (Empathize)
+- Đã có: bản nháp sản phẩm (`01-context/product-draft.md`), data rules (`01-context/data-rules.md`), knowledge hub, 5 skill trong `.claude/skills/`, competitor research (`02-research/competitors/`, đang làm). Chưa có ghi chú phỏng vấn. Tuần 3–6 chưa bắt đầu.
+- Repo: <https://github.com/rchuttt/project-demo-ux-level-up>
+- Trang live (GitHub Pages): _(điền sau khi bật GitHub Pages)_
+  - Knowledge hub: `index.html` ở thư mục gốc, trang chủ của site.
+  - Prototype: `home.html` ở thư mục gốc, link là `<link trang live>/home.html`. Chưa có file, sẽ được dựng ở Tuần 5.
 
 ## Sản phẩm giải quyết vấn đề gì
 
@@ -14,7 +23,7 @@ Khi cả nhóm đi chơi, mỗi người ứng tiền một ít cho ăn uống, 
 
 Mục tiêu của sản phẩm: **ghi chi tiêu ngay khi phát sinh, chia tiền minh bạch và chốt nợ nhanh**, để cả nhóm bớt phải tính toán và giữ được không khí chuyến đi. Giải pháp cần đơn giản, dễ dùng khi đang đi và giữ được sự riêng tư của từng người.
 
-> Nhóm người dùng, hình thức sản phẩm (app, tính năng hay quy trình) và phạm vi cụ thể sẽ do mình tự chọn và giải thích trong `01-context/product-draft.md`. File này đang để trống, sẽ được điền và chỉnh lại sau khi phỏng vấn.
+> Nhóm người dùng, hình thức sản phẩm và phạm vi do mình tự chọn và giải thích trong `01-context/product-draft.md`. Hiện đó là bản nháp: web app chạy trên điện thoại cho nhóm bạn bè 4–8 người (18–35 tuổi), tạm đặt tên **Spliti**. Bản nháp sẽ được chỉnh lại sau khi phỏng vấn.
 
 ### Bốn tình huống cần giải
 
@@ -32,7 +41,8 @@ Project đi theo thứ tự từ trên xuống dưới, mỗi tuần một thư 
 3. Khi phỏng vấn, copy `02-research/interviews/_template.md` thành `S01.md`, `S02.md`... rồi điền.
 4. Khi test, copy `06-test/sessions/_template.md` cho mỗi người tham gia.
 5. Mỗi lần mắc lỗi, ghi lại một file trong `lesson-learned/`.
-6. Xem prototype: mở `index.html` bằng trình duyệt, hoặc vào link trang live ở trên.
+6. Xem tài liệu dưới dạng trang web: mở `index.html` (knowledge hub) bằng trình duyệt, hoặc vào link trang live ở trên.
+7. Xem prototype (từ Tuần 5): mở `home.html` bằng trình duyệt, hoặc vào `<link trang live>/home.html`.
 
 ## Hướng dẫn từng thư mục
 
@@ -40,7 +50,7 @@ Project đi theo thứ tự từ trên xuống dưới, mỗi tuần một thư 
 | File | Dùng để |
 |---|---|
 | `original/brief.md`, `original/context.md` | Đề bài gốc và bối cảnh. Chỉ đọc, không sửa. |
-| `product-draft.md` | Bản nháp: nhóm người dùng, sản phẩm là gì, job chính, phạm vi làm/không làm, giả định lớn nhất. |
+| `product-draft.md` | Bản nháp: nhóm người dùng, sản phẩm là gì, job chính, phạm vi làm/không làm, tình huống khó được chọn. |
 | `data-rules.md` | Dữ liệu nào được thu thập, lưu ở đâu, ai được xem. |
 
 ### `02-research/` · Tuần 2 · Empathize
@@ -74,7 +84,7 @@ Project đi theo thứ tự từ trên xuống dưới, mỗi tuần một thư 
 | `rules.md` | Quy tắc cho AI khi dựng prototype. |
 | `assets/` | Hình ảnh, icon dùng trong prototype. |
 
-Prototype chạy được nằm ở **`index.html` ngoài thư mục gốc**, để GitHub Pages hiển thị trực tiếp.
+Prototype chạy được nằm ở **`home.html` ngoài thư mục gốc** (không nằm trong `05-prototype/`), để GitHub Pages hiển thị trực tiếp. Ảnh trong prototype gọi bằng đường dẫn `05-prototype/assets/...`. `index.html` không phải prototype mà là knowledge hub.
 
 ### `06-test/` · Tuần 6 · Test
 | File | Dùng để |
@@ -88,11 +98,24 @@ Prototype chạy được nằm ở **`index.html` ngoài thư mục gốc**, đ
 ### `lesson-learned/`
 Ghi lại mỗi lỗi đã mắc, một lỗi một file, tên `YYYY-MM-DD-ten-ngan-gon.md`.
 
+### `.claude/skills/`
+Skill của project (Tuần 1, buổi 2), dùng cho giai đoạn nghiên cứu. Output lưu trong `02-research/`, không ghi vào `02-research/interviews/` (chỉ dành cho ghi chú phỏng vấn thật).
+
+| Skill | Dùng để |
+|---|---|
+| `identify-competitors` | Xác định và chọn đối thủ trực tiếp / gián tiếp. |
+| `evaluating-competitors-products` | So sánh sản phẩm đối thủ (tính năng, giá, review). Chạy sau `identify-competitors`. |
+| `competitor-findings` | Tổng hợp thành việc nên ưu tiên, nên tránh và điểm cần nghiên cứu sâu. |
+| `competitor-research-report` | Biên soạn báo cáo competitor research dạng outline từng trang. |
+| `user-interview-preparation` | Chuẩn bị phỏng vấn: mục tiêu, tuyển người, interview guide, pilot. |
+
 ### Các file ở thư mục gốc
-- `index.html`: prototype chạy trên trình duyệt.
+- `index.html`: knowledge hub, trang chủ của site. Đọc các file `.md` của project ngay trên trình duyệt.
+- `home.html`: prototype chạy trên trình duyệt (dựng ở Tuần 5, chưa có).
 - `CLAUDE.md`: hướng dẫn cho AI khi làm việc trong project này.
 - `SECURITY.md`: cách báo lỗ hổng bảo mật.
 - `.env.example`: mẫu biến môi trường (không chứa key thật).
+- `.gitignore`: chặn `.env` và file ghi âm.
 
 ## Sáu tuần
 
@@ -109,6 +132,6 @@ Ghi lại mỗi lỗi đã mắc, một lỗi một file, tên `YYYY-MM-DD-ten-n
 
 - Mỗi insight phải có source ID (S01, S02...) trỏ về file trong `02-research/interviews/`.
 - Dữ liệu người phỏng vấn phải ẩn danh: không ghi tên thật, số điện thoại, số tài khoản.
-- Prototype chỉ dùng dữ liệu mẫu, không dùng dữ liệu thật.
+- Prototype (`home.html`) chỉ dùng dữ liệu mẫu, không dùng dữ liệu thật.
 - Không commit `.env` hay key thật. Chỉ commit `.env.example`.
 - Lesson-learned đặt tên `YYYY-MM-DD-ten-ngan-gon.md`.

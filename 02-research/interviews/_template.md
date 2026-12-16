@@ -1,5 +1,11 @@
 # S0X – Ghi chú phỏng vấn
 
+**Type:** Raw Sources
+
+**Last Updated:** 13/12/2026
+
+---
+
 - **Mã:** S0X (ẩn danh, không ghi tên thật / số điện thoại / số tài khoản)
 - **Ngày:**
 - **Vai trò trong nhóm:** người giữ sổ / thành viên

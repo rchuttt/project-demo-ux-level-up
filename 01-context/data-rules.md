@@ -1,5 +1,11 @@
 # Data rules (Tuần 1)
 
+**Type:** Rules
+
+**Last Updated:** 15/12/2026
+
+---
+
 > Viết bằng lời của bạn: dữ liệu nào được thu thập, lưu ở đâu, ai được xem.
 
 ## Dữ liệu phỏng vấn
@@ -30,6 +36,22 @@
 - Người giữ sổ chỉ thấy tổng chi của cả nhóm và trạng thái đã chốt hay chưa. Không thấy số của từng cá nhân.
 - Dữ liệu mẫu trong prototype cũng theo đúng quy tắc này, để test được tình huống riêng tư.
 - Không thu thập thông tin nhạy cảm (số tài khoản, tên ngân hàng/ví) và không công khai chuyến đi ra ngoài nhóm.
+
+## Dữ liệu với AI
+- Được đưa cho AI:
+  - Tài liệu project đã ẩn danh: đề bài, bản nháp sản phẩm, insight, persona.
+  - Ghi chú phỏng vấn đã ẩn danh (S01, S02...), mọi tên đã thay bằng "bạn A", "đồng nghiệp B".
+  - Dữ liệu mẫu trong prototype (tên bịa, số tiền giả), code và screenshot prototype.
+  - Thông tin công khai về đối thủ, dùng cho các skill competitor.
+- Không được đưa cho AI:
+  - File ghi âm và bản gỡ băng thô chưa ẩn danh.
+  - Tên thật, số điện thoại, số tài khoản, tên ngân hàng/ví, địa chỉ, ảnh khuôn mặt của người được phỏng vấn.
+  - Bảng đối chiếu mã S01... với tên người thật (nếu có giữ, chỉ giữ ngoài repo).
+  - File `.env`, key, token.
+  - Dữ liệu chi tiêu thật của mình hoặc của bạn bè.
+- Ẩn danh xong rồi mới đưa cho AI. Không nhờ AI ẩn danh giúp, vì lúc đó dữ liệu thô đã đến AI.
+- Khi xin phép phỏng vấn, nói rõ ghi chú đã ẩn danh có thể được xử lý bằng công cụ AI.
+- Nếu lỡ đưa nhầm dữ liệu chưa ẩn danh cho AI: dừng ngay, xoá khỏi repo nếu đã lưu vào file, và ghi lại thành một file trong `lesson-learned/`.
 
 ## Bí mật và key
 - Không đặt key/token trong code phía client.
