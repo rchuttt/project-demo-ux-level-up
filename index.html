@@ -104,6 +104,12 @@
     tr:last-child td { border-bottom: 0; }
     th { color: var(--muted); font-weight: 500; font-size: .85rem; }
     td:first-child { white-space: nowrap; }
+    td.ver { white-space: nowrap; color: var(--muted); }
+    /* Folder tables: same column widths in every table */
+    main > section > table { table-layout: fixed; }
+    main > section > table th:nth-child(1) { width: 32%; }
+    main > section > table th:nth-child(3) { width: 110px; }
+    main > section > table td:first-child { white-space: normal; overflow-wrap: anywhere; }
     .open { display: inline-block; margin-top: 16px; }
 
     /* Markdown viewer */
@@ -261,7 +267,9 @@
       <h2>Quick links</h2>
       <div class="links">
         <a class="link-card" href="#01-context"><strong>Context</strong><span>Đề bài, bản nháp sản phẩm, data rules</span></a>
-        <a class="link-card" href="#02-research/insights.md"><strong>Insights</strong><span>Insight rút ra từ phỏng vấn</span></a>
+        <a class="link-card" href="#02-research/competitors/(2026-12-18) Competitor-research-report-v1.md"><strong>Competitor research report</strong><span>Báo cáo nghiên cứu đối thủ</span></a>
+        <a class="link-card" href="#02-research/interviews/(2026-12-19) Research-plan-v1.md"><strong>Research plan</strong><span>Kế hoạch nghiên cứu người dùng</span></a>
+        <a class="link-card" href="#02-research"><strong>Interview report</strong><span>In progress</span></a>
         <a class="link-card" href="#05-prototype"><strong>Prototypes</strong><span>Design system, rules, assets (Tuần 5)</span></a>
       </div>
     </section>
@@ -283,13 +291,23 @@
       ] },
     { id: "02-research", label: "02-research", week: "Week 2 · Empathize",
       intro: "Tìm hiểu vấn đề qua phỏng vấn 2–3 người đã từng đi chơi nhóm.",
-      files: [
-        ["principles.md", "Bộ nguyên tắc nghiên cứu."],
-        ["business-question.md", "Câu hỏi kinh doanh cần trả lời."],
-        ["assumptions.md", "Giả định cần kiểm tra, kèm trạng thái và nguồn xác nhận."],
-        ["research-questions.md", "Câu hỏi nghiên cứu để soạn phỏng vấn."],
-        ["interviews/_template.md", "Mẫu ghi chú phỏng vấn. Mỗi buổi phỏng vấn một file (S01, S02...)."],
-        ["insights.md", "Insight rút ra, mỗi insight có trích dẫn và source ID."]
+      groups: [
+        { title: "Competitors", files: [
+          ["competitors/(2026-12-18) Competitor-research-report-v1.md", "Báo cáo competitor research: tổng hợp đối thủ, so sánh sản phẩm và findings."],
+          ["competitors/research-status.md", "Nhật ký tiến độ và trạng thái của competitor research."],
+          ["competitors/archive/", "Các bản trung gian: danh sách đối thủ, evaluation, findings, review coding."],
+          ["competitors/reviews/", "Review thu thập từ App Store, Google Play, Trustpilot."]
+        ] },
+        { title: "Interviews", files: [
+          ["interviews/(2026-12-19) Research-plan-v1.md", "Research plan: mục tiêu, research questions, tuyển người, luồng phỏng vấn."],
+          ["interviews/(2026-12-19) Interview-questions-v2.md", "Kịch bản và câu hỏi phỏng vấn, kèm bảng coverage."],
+          ["interviews/(2026-12-19) Pilot-plan-v1.md", "Kế hoạch phỏng vấn thử trước khi phỏng vấn thật."],
+          ["interviews/_template.md", "Mẫu ghi chú phỏng vấn. Mỗi buổi phỏng vấn một file (S01, S02...)."],
+          ["interviews/transcipt/S01.md", "Transcript phỏng vấn S01."]
+        ] },
+        { title: "Assumptions", files: [
+          ["assumptions.md", "Giả định cần kiểm tra, kèm trạng thái và nguồn xác nhận."]
+        ] }
       ] },
     { id: "03-define", label: "03-define", week: "Week 3 · Define",
       intro: "Chuyển dữ liệu nghiên cứu thành vấn đề rõ ràng để giải.",
@@ -347,11 +365,15 @@
     a.textContent = navLabel(f.id);
     nav.insertBefore(a, document.getElementById("gh"));
 
-    var rows = f.files.map(function (x) {
+    var groups = f.groups || [{ title: "Contents", files: f.files }];
+    function tableRows(files) { return files.map(function (x) {
       var isMd = /\.md$/.test(x[0]);
       var isDir = x[0].slice(-1) === "/";
       var url = isMd ? "#" + f.id + "/" + x[0] : REPO + (isDir ? "/tree/main/" : "/blob/main/") + f.id + "/" + x[0];
-      return "<tr><td><a href=\"" + url + "\"><code>" + esc(x[0]) + "</code></a></td><td>" + esc(x[1]) + "</td></tr>";
+      return "<tr><td><a href=\"" + url + "\"><code>" + esc(x[0].replace(/\/$/, "").split("/").pop().replace(/^\(\d{4}-\d{2}-\d{2}\)\s*/, "").replace(/\.md$/, "").replace(/-v\d+$/, "") + (isDir ? "/" : "")) + "</code></a></td><td>" + esc(x[1]) + "</td><td class=\"ver\"" + (isMd ? " data-path=\"" + esc(f.id + "/" + x[0]) + "\"" : "") + ">" + (isMd ? "..." : "—") + "</td></tr>";
+    }).join(""); }
+    var rows = groups.map(function (g) {
+      return "<h2>" + esc(g.title) + "</h2><table><thead><tr><th>File</th><th>Purpose</th><th>Version</th></tr></thead><tbody>" + tableRows(g.files) + "</tbody></table>";
     }).join("");
 
     var s = document.createElement("section");
@@ -360,8 +382,7 @@
       "<span class=\"tag\">" + esc(f.week) + "</span>" +
       "<h1>" + esc(navLabel(f.id)) + "</h1>" +
       "<p class=\"sub\">" + esc(f.intro) + "</p>" +
-      (rows ? "<h2>Contents</h2><table><thead><tr><th>File</th><th>Purpose</th></tr></thead><tbody>" + rows + "</tbody></table>"
-            : "<p class=\"sub\">No files yet.</p>") +
+      (rows || "<p class=\"sub\">No files yet.</p>") +
       "";
     main.appendChild(s);
   });
@@ -479,6 +500,14 @@
       .catch(function () { return fetch(RAW + path).then(function (r) { if (!r.ok) throw 0; return r.text(); }); });
   }
 
+  // Fill the Version column from each file's "**Version:**" metadata line
+  document.querySelectorAll("td.ver[data-path]").forEach(function (td) {
+    fetchText(td.getAttribute("data-path")).then(function (t) {
+      var m = t.match(/\*\*Version:\*\*\s*(.+)/);
+      td.textContent = m ? m[1].trim() : "—";
+    }).catch(function () { td.textContent = "—"; });
+  });
+
   function openDoc(path) {
     var folder = path.indexOf("/") > 0 ? path.split("/")[0] : "";
     var crumb = '<div class="crumb"><a href="#overview">Overview</a>' +
@@ -486,10 +515,10 @@
       " / " + esc(path.slice(folder ? folder.length + 1 : 0)) + "</div>";
     viewer.innerHTML = crumb + '<div class="doc"><p class="sub">Loading...</p></div>';
     fetchText(path).then(function (text) {
-      if (location.hash.slice(1) !== path) return;
+      if (decodeURIComponent(location.hash.slice(1)) !== path) return;
       viewer.innerHTML = crumb + '<div class="doc">' + renderMd(text, path) + "</div>";
     }).catch(function () {
-      if (location.hash.slice(1) !== path) return;
+      if (decodeURIComponent(location.hash.slice(1)) !== path) return;
       viewer.innerHTML = crumb + '<div class="doc"><p>Could not load this file. Open it directly on <a href="' + REPO + "/blob/main/" + esc(path) + '" target="_blank" rel="noopener">GitHub</a>.</p></div>';
     });
     return folder || "overview";
