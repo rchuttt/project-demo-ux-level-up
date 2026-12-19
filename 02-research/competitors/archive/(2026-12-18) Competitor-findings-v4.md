@@ -12,11 +12,11 @@
 
 **Created:** 18/12/2026
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 19/12/2026
 
 ---
 
-**Sản phẩm:** Spliti (tạm đặt), web app trên điện thoại cho nhóm bạn bè 4–8 người đi chơi, 18–35 tuổi. Core job: ghi khoản ứng tiền dễ lúc nào cũng được, xem phần của mình mà không lộ phần người khác, cuối chuyến biết chuyển/nhận bao nhiêu. Mọi mục dưới đây là gợi ý từ nghiên cứu công khai, không phải bằng chứng từ người dùng.
+**Sản phẩm:** Split Palz (tạm đặt), web app trên điện thoại cho nhóm bạn bè 4–8 người đi chơi, 18–35 tuổi. Core job: ghi khoản ứng tiền dễ lúc nào cũng được, xem phần của mình mà không lộ phần người khác, cuối chuyến biết chuyển/nhận bao nhiêu. Mọi mục dưới đây là gợi ý từ nghiên cứu công khai, không phải bằng chứng từ người dùng.
 
 **v4 khác v3:** thêm cột "Assumption" ở cả bốn bảng để đối chiếu với `02-research/assumptions.md` (A1–A14), thêm mục "Mâu thuẫn giữa A8 và A13", nối Avoid #3 và Feature #9 với A9, ghi rõ Feature #7 (A11), và thêm 5 dòng vào bảng 3. Số liệu, nguồn, quote không đổi so với v3 (không thu thập thêm review). Chia Tiền Nhóm vẫn nằm trong findings.
 

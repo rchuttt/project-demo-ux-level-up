@@ -12,7 +12,7 @@
 
 **Created:** 12/12/2026
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 19/12/2026
 
 ---
 
@@ -33,7 +33,7 @@ Khi cả nhóm đi chơi, mỗi người ứng tiền một ít cho ăn uống, 
 
 Mục tiêu của sản phẩm: **ghi chi tiêu ngay khi phát sinh, chia tiền minh bạch và chốt nợ nhanh**, để cả nhóm bớt phải tính toán và giữ được không khí chuyến đi. Giải pháp cần đơn giản, dễ dùng khi đang đi và giữ được sự riêng tư của từng người.
 
-> Nhóm người dùng, hình thức sản phẩm và phạm vi do mình tự chọn và giải thích trong `01-context/product-draft.md`. Hiện đó là bản nháp: web app chạy trên điện thoại cho nhóm bạn bè 4–8 người (18–35 tuổi), tạm đặt tên **Spliti**. Bản nháp sẽ được chỉnh lại sau khi phỏng vấn.
+> Nhóm người dùng, hình thức sản phẩm và phạm vi do mình tự chọn và giải thích trong `01-context/product-draft.md`. Hiện đó là bản nháp: web app chạy trên điện thoại cho nhóm bạn bè 4–8 người (18–35 tuổi), tạm đặt tên **Split Palz**. Bản nháp sẽ được chỉnh lại sau khi phỏng vấn.
 
 ### Bốn tình huống cần giải
 

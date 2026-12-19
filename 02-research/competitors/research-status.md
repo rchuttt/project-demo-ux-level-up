@@ -12,13 +12,13 @@
 
 **Created:** 18/12/2026
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 19/12/2026
 
 ---
 
 ## Brief
 
-- App: Spliti (tạm đặt), web app trên điện thoại chia tiền nhóm đi chơi
+- App: Split Palz (tạm đặt), web app trên điện thoại chia tiền nhóm đi chơi
 - Target user: nhóm bạn bè 4–8 người, 18–35 tuổi, thường có người giữ sổ
 - Core job: ghi khoản ứng tiền dễ lúc nào cũng được, xem phần của mình không lộ phần người khác, cuối chuyến biết chuyển/nhận bao nhiêu
 - Thị trường: TOÀN CẦU (người dùng đổi phạm vi ngày 18/12/2026); Việt Nam chỉ là phần tùy chọn (optional) trong báo cáo

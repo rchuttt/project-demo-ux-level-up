@@ -16,7 +16,7 @@
 
 ---
 
-**Báo cáo:** Competitor research cho project "Chia tiền nhóm đi chơi" (sản phẩm tạm đặt tên Spliti)
+**Báo cáo:** Competitor research cho project "Chia tiền nhóm đi chơi" (sản phẩm tạm đặt tên Split Palz)
 **Ngày:** 18/12/2026 (khoảng thời gian nghiên cứu: đến 18/12/2026)
 **Người đọc:** người dùng (chủ project) và mentor
 **Phạm vi:** toàn cầu; thị trường Việt Nam là phần optional (Chia Tiền Nhóm - Trip & Fun)
@@ -56,7 +56,7 @@ Theo bản nháp [`01-context/product-draft.md`](../../01-context/product-draft.
 
 ### 1.2 About research
 
-**Câu hỏi nghiên cứu:** các app chuyên chia tiền nhóm hiện có làm gì, người dùng công khai khen và chê điều gì, và điều đó gợi ý gì cho Spliti.
+**Câu hỏi nghiên cứu:** các app chuyên chia tiền nhóm hiện có làm gì, người dùng công khai khen và chê điều gì, và điều đó gợi ý gì cho Split Palz.
 
 #### 1.2.1 Scope and method
 
@@ -748,7 +748,7 @@ Số đếm mới từ `grep -c` trên Review-coding-v3 (xem cảnh báo). Mẫu
 
 ---
 
-**Sản phẩm:** Spliti (tạm đặt), web app trên điện thoại cho nhóm bạn bè 4–8 người đi chơi, 18–35 tuổi. Core job: ghi khoản ứng tiền dễ lúc nào cũng được, xem phần của mình mà không lộ phần người khác, cuối chuyến biết chuyển/nhận bao nhiêu. Mọi mục dưới đây là gợi ý từ nghiên cứu công khai, không phải bằng chứng từ người dùng.
+**Sản phẩm:** Split Palz (tạm đặt), web app trên điện thoại cho nhóm bạn bè 4–8 người đi chơi, 18–35 tuổi. Core job: ghi khoản ứng tiền dễ lúc nào cũng được, xem phần của mình mà không lộ phần người khác, cuối chuyến biết chuyển/nhận bao nhiêu. Mọi mục dưới đây là gợi ý từ nghiên cứu công khai, không phải bằng chứng từ người dùng.
 
 **v4 khác v3:** thêm cột "Assumption" ở cả bốn bảng để đối chiếu với `02-research/assumptions.md` (A1–A14), thêm mục "Mâu thuẫn giữa A8 và A13", nối Avoid #3 và Feature #9 với A9, ghi rõ Feature #7 (A11), và thêm 5 dòng vào bảng 3. Số liệu, nguồn, quote không đổi so với v3 (không thu thập thêm review). Chia Tiền Nhóm vẫn nằm trong findings.
 
