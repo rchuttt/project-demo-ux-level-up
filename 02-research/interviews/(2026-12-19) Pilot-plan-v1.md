@@ -8,7 +8,7 @@
 
 **Written by:** AI
 
-**Depends on:** [(2026-12-19) Research-plan-v1.md](%282026-12-19%29%20Research-plan-v1.md), [(2026-12-19) Interview-questions-v1.md](%282026-12-19%29%20Interview-questions-v1.md)
+**Depends on:** [(2026-12-19) Research-plan-v2.md](../%282026-12-19%29%20Research-plan-v2.md), [(2026-12-19) Interview-questions-v1.md](%282026-12-19%29%20Interview-questions-v1.md)
 
 **Created:** 19/12/2026
 
