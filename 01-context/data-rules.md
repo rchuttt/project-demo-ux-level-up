@@ -1,8 +1,18 @@
-# Data rules (Tuần 1)
+# Data rules
 
 **Type:** Rules
 
-**Last Updated:** 15/12/2026
+**Version:** v1
+
+**Status:** Approved
+
+**Written by:** User
+
+**Depends on:** None
+
+**Created:** 12/12/2026
+
+**Last Updated:** 18/12/2026
 
 ---
 

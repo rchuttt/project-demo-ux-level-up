@@ -2,7 +2,17 @@
 
 **Type:** Rules
 
-**Last Updated:** 16/12/2026
+**Version:** v1
+
+**Status:** Approved
+
+**Written by:** AI, reviewed by user
+
+**Depends on:** None
+
+**Created:** 12/12/2026
+
+**Last Updated:** 18/12/2026
 
 ---
 

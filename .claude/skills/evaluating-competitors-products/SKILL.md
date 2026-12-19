@@ -7,16 +7,18 @@ description: Compare competitors' products on features, pricing and customer rev
 
 **Type:** Rules
 
-**Last Updated:** 15/12/2026
+**Version:** v2
+
+**Last Updated:** 18/12/2026
 
 ---
 
 ## Steps
 
-1. **Inputs**: `02-research/competitors/competitor-list.md` (default: Deep tier) and the user's job. Compare competitors with each other only, not with the user's own product.
+1. **Inputs**: `02-research/competitors/Competitor-list-vN.md` and the user's job. **Before any analysis, ask the user which competitor groups (and, if they want, which competitors within a group) to analyse in depth.** List the groups from the list file with their competitors and a rough cost (reviews to read), give a recommendation, and wait for the answer; never pick the groups yourself. Compare competitors with each other only, not with the user's own product.
 2. **Collect** overview, features and pricing from official sites and help docs, each fact with a source link.
-3. **Reviews** are the only basis for judging how a product performs in use. Choose sources and sample as in "Review data". Watch-tier competitors get rating and total count only; their review themes are "N/A".
-4. **Code each sampled review once** into `review-coding.md`, then take every count from the counting script, never by eye. Spot-check about 10 coded rows against the raw reviews. Judge only by what reviewers say about the user's job; if reviews do not cover a factor, write "N/A".
+3. **Reviews** are the only basis for judging how a product performs in use. Choose sources and sample as in "Review data". Competitors in groups the user did not select get rating and total count only; their review themes are "N/A".
+4. **Code each sampled review once** into `Review-coding-vN.md`, then take every count from the counting script, never by eye. Spot-check about 10 coded rows against the raw reviews. Judge only by what reviewers say about the user's job; if reviews do not cover a factor, write "N/A".
 
 ## Review factors
 
@@ -39,7 +41,7 @@ Pick 6–10 that matter to the user's job. Quality and design are only two of th
 
 Raw reviews are stored so every count and quote can be checked, and kept small so reading stays cheap.
 
-**Choose sources** per Deep-tier competitor. Do not default to the easiest platform (usually the App Store): that biases the data toward one audience.
+**Choose sources** per selected competitor. Do not default to the easiest platform (usually the App Store): that biases the data toward one audience.
 1. List the platforms where the product is listed: App Store, Google Play, Trustpilot, G2, Capterra, Gartner Peer Insights, TrustRadius. Consumer apps tend to have most reviews on the stores or Trustpilot, business software on G2, Capterra, Gartner or TrustRadius; check each instead of assuming.
 2. Read each platform's total review count from its public page and whether review text is readable. If only a ratings count is shown, use it and say so; if nothing, "N/A".
 3. Main source = most reviews, second source = second most. Never more than two. Skip a platform with under 20 reviews unless nothing else exists.
@@ -47,16 +49,16 @@ Raw reviews are stored so every count and quote can be checked, and kept small s
 5. Record every platform checked in the "Review sources" table.
 
 **Sample** per competitor per platform:
-- **Core**: the 100 most recent reviews with text (stratum `recent`), whatever their rating. All counts (X/100) use this sample only; if fewer exist, take all.
+- **Core**: the 60 most recent reviews with text (stratum `recent`), whatever their rating. All counts (X/60) use this sample only; if fewer exist, take all.
 - **Extras, only when needed**: if the core has under 15 reviews rated 1–2 stars, add the most recent ones up to about 15 (`low`); if under 10 rated 4–5 stars, up to about 10 (`high`). Extras give themes and quotes only. Report them separately ("trong 15 review 1–2 sao…"), never in core counts, because they are not a fair share. With no rating filter, scan at most 300 recent reviews and say how many you found.
 - Reviews with no text count toward the platform total but are not sampled. Drop duplicates and obvious spam. Store each review in full, exactly as written: never shorten, summarize or paraphrase.
 - A theme is "recurring" only with at least 5 core reviews. Fewer is an anecdote: quotable, not a pattern.
 - **Record the context** in the file header and "Review sources": the date range (under 30 days means a recent update or incident may skew it), the platform's average rating and star distribution (from the page), and the storefront or region (match the target market, e.g. Vietnam; if too few reviews, use another and label it).
-- The sample is not representative: reviewers lean toward strong opinions, and with 100 reviews a share carries roughly ±10 percentage points even for a random sample, which this is not. Counts are indicators; say so in limitations.
+- The sample is not representative: reviewers lean toward strong opinions, and with 60 reviews a share carries roughly ±13 percentage points even for a random sample, which this is not. Counts are indicators; say so in limitations.
 
 **Files** (under `02-research/competitors/`):
 - `reviews/<competitor>-<platform>.md`: a header (source link, date fetched, total ratings, number fetched, sampling rules, context above) and the table `| ID | Date | Rating | Stratum | Reviewer | Text |`. IDs are `R001`…, cited as `<competitor>-<platform>#R014`.
-- `review-coding.md`: one row per review and factor, `| Review | Stratum | Factor | Sentiment | Specific feature or detail |`. Sentiment is positive, negative or mixed. Every sampled review gets at least one row; use Factor `none` when it names no factor, so the denominator stays correct.
+- `Review-coding-vN.md`: one row per review and factor, `| Review | Stratum | Factor | Sentiment | Specific feature or detail |`. Sentiment is positive, negative or mixed. Every sampled review gets at least one row; use Factor `none` when it names no factor, so the denominator stays correct.
 
 **Anonymization.** Write the reviewer as the first two characters of the display name plus `*` (e.g. "Tr*"); the full name never reaches the file. Replace emails, phone numbers, personal names and account numbers in the text with "[ẩn]". No usernames, profile links or photos.
 
@@ -66,8 +68,8 @@ Raw reviews are stored so every count and quote can be checked, and kept small s
 - If a page shows only the start of a long review ("Read more", "…"), open the full review and store the full text. If it cannot be reached, store what is shown plus "[nguồn chỉ hiển thị một phần]", so the cut is clearly the source's.
 
 **Reading and counting**
-- Read each sample once to write `review-coding.md`. Afterwards use only `review-coding.md` and the script; reopen raw files only when the user asks or to verify one quote.
-- Count with `python3 .claude/skills/evaluating-competitors-products/scripts/count_themes.py 02-research/competitors/review-coding.md`. It prints distinct-review counts per factor, sentiment and specific feature, for each source and stratum.
+- Read each sample once to write `Review-coding-vN.md`. Afterwards use only `Review-coding-vN.md` and the script; reopen raw files only when the user asks or to verify one quote.
+- Count with `python3 .claude/skills/evaluating-competitors-products/scripts/count_themes.py "02-research/competitors/(YYYY-MM-DD) Review-coding-vN.md"`. It prints distinct-review counts per factor, sentiment and specific feature, for each source and stratum.
 - Cite review IDs next to quotes, e.g. `"…" (tricount-appstore#R014)`.
 
 ## Output
@@ -120,21 +122,21 @@ Each cell, in order: a sentiment sentence, main themes with counts (one per line
 
 **5. Strengths and weaknesses**: per competitor, 3–5 bullets each, every bullet traceable to a row above.
 
-**Notes**: define only the terms used (Deep, Watch, Partial).
+**Notes**: define only the terms used (Partial, and the groups analysed).
 
 ## Writing review cells
 
 - **One idea per line**, never joined by commas. In cells use `<br>` and "•".
-  - Do: `• Tính năng được thích (36/100)<br>• Dễ dùng (26/100)<br>• Miễn phí, không quảng cáo (14/100)`
-  - Don't: `Tính năng được thích (36/100), dễ dùng (26/100), miễn phí không quảng cáo (14/100)`
+  - Do: `• Tính năng được thích (22/60)<br>• Dễ dùng (16/60)<br>• Miễn phí, không quảng cáo (8/60)`
+  - Don't: `Tính năng được thích (22/60), dễ dùng (16/60), miễn phí không quảng cáo (8/60)`
 - **Full, connected sentences**, no fragments or mixed-language shorthand: "Các ý kiến đan xen, nghiêng nhiều hơn về tiêu cực", not "Mixed, nghiêng tiêu cực".
 - **Name the specific feature.** When reviewers praise or criticize "tính năng", say which one whenever reviews mention it, with its own count: "Tính năng được khen (7/17):" then "• Chia hóa đơn theo món (4/17)", "• Nhắc nợ tự động (3/17)". Same for "dễ dùng" or "hỗ trợ": add which screen, step or channel when stated. If no review names it, write "(review không nêu cụ thể tính năng nào)". Never guess a feature name.
-- **Say where each count comes from**: "ghi nhận ở 18/100 review gần nhất trên App Store và 8/100 trên Trustpilot", not "18/100 App Store, 8/100 Trustpilot".
+- **Say where each count comes from**: "ghi nhận ở 11/60 review gần nhất trên App Store và 5/60 trên Trustpilot", not "11/60 App Store, 5/60 Trustpilot".
 - **Prefer direct quotes**, in the original language, in quotation marks, short, anonymous, with a link. Paraphrase only to connect quotes.
 
 ## Saving
 
-Save to `02-research/competitors/competitor-evaluation.md` with the project file header: `# Competitor evaluation (Tuần 2)`, `**Type:** Wiki`, `**Last Updated:** dd/mm/yyyy`, `---`. Save `review-coding.md` and `reviews/` in the same folder with the same header. Ask before replacing an existing file. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `(YYYY-MM-DD) Review-coding-vN.md` (same date and version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `(YYYY-MM-DD) Competitor-evaluation-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
 
 ## Rules
 

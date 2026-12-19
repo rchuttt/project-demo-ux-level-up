@@ -2,7 +2,17 @@
 
 **Type:** Rules
 
-**Last Updated:** 16/12/2026
+**Version:** v1
+
+**Status:** Approved
+
+**Written by:** AI, reviewed by user
+
+**Depends on:** None
+
+**Created:** 12/12/2026
+
+**Last Updated:** 19/12/2026
 
 ---
 
@@ -25,7 +35,7 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 
 ## Làm theo tuần
 
-- Mỗi file ghi tuần của nó trong tiêu đề. Không điền trước file của tuần sau khi chưa được yêu cầu.
+- Tiêu đề file không ghi số tuần. Không điền trước file của tuần sau khi chưa được yêu cầu.
 - Quy trình không một chiều: khi test hoặc audit phát hiện lỗi, quay lại sửa tuần trước.
 - **Sửa đúng layer** (`06-test/fixes.md`): lỗi nằm ở insight, persona hay concept thì sửa ở thư mục gốc tương ứng, không vá ở prototype.
 - Khi sang tuần mới, cập nhật "Tuần hiện tại" trong `README.md`.
@@ -43,31 +53,59 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 ## Skill, agent và Git
 
 - Skill và agent của project (yêu cầu Tuần 1, buổi 2) đặt trong `.claude/`. Cập nhật mục này khi đã tạo.
-  - Output của các skill dưới đây lưu trong `02-research/`: competitor research ở `02-research/competitors/`, interview guide ở `02-research/interview-guide.md`. Không ghi vào `02-research/interviews/` (chỉ dành cho ghi chú phỏng vấn thật, S01...).
+  - Output của các skill dưới đây lưu trong `02-research/`: competitor research ở `02-research/competitors/`, research plan và interview questions ở `02-research/` (đặt tên theo mục Versioning). Không ghi vào `02-research/interviews/` (chỉ dành cho ghi chú phỏng vấn thật, S01...).
   - `identify-competitors` (`.claude/skills/`): xác định và chọn đối thủ trực tiếp / gián tiếp cho Product Analysis, kèm lý do chọn và khía cạnh sản phẩm liên quan.
   - `evaluating-competitors-products` (`.claude/skills/`): so sánh sản phẩm của các đối thủ với nhau (tổng quan, tính năng, giá; phân tích sâu review từ nguồn uy tín theo nhiều yếu tố như chất lượng, thiết kế, hỗ trợ, giá trị, lý do rời bỏ). Chạy sau `identify-competitors`.
-  - `user-interview-preparation` (`.claude/skills/`): chuẩn bị trước khi phỏng vấn người dùng (mục tiêu nghiên cứu, tuyển người tham gia, luồng phỏng vấn, interview guide, pilot, ghi chú).
+  - `user-interview-preparation` (`.claude/skills/`): chuẩn bị trước khi phỏng vấn người dùng, xuất 1 file research plan (mục tiêu, research questions là các câu hỏi nghiên cứu cốt lõi mà nhóm cần trả lời chứ không phải câu hỏi hỏi người tham gia, tuyển người tham gia, logistics, luồng phỏng vấn, pilot, ghi chú, tổng hợp).
+  - `generate-interview-question` (`.claude/skills/`): chạy sau `user-interview-preparation`; từ research plan (gồm research questions) tạo file interview questions (kịch bản mở đầu/playback/kết thúc, step card, câu hỏi phỏng vấn cụ thể kèm probe, bảng coverage).
   - `competitor-findings` (`.claude/skills/`): tổng hợp kết quả từ `identify-competitors` và `evaluating-competitors-products` thành việc nên ưu tiên hoặc giữ, việc nên tránh hoặc cân nhắc, và điểm cần nghiên cứu sâu hơn kèm gợi ý phương pháp (deep interview, survey, quan sát, usability test, card sorting...).
   - `competitor-research-report` (`.claude/skills/`): biên soạn báo cáo competitor research (chia theo phần, viết liền mạch, có nguồn mỗi phần) từ đầu ra của ba skill trước. Chỉ tổng hợp, không phân tích lại.
-  - Agent `competitor-researcher` (`.claude/agents/`): chạy bốn skill competitor theo thứ tự, dừng ở 2 điểm để người dùng duyệt (danh sách competitor; findings kèm chất lượng dữ liệu review). Phiên chính chuyển kết quả cho người dùng và chờ trả lời, không tự duyệt thay. Không gồm `user-interview-preparation`.
+  - Agent `competitor-researcher` (`.claude/agents/`): chạy bốn skill competitor theo thứ tự, dừng ở 2 điểm để người dùng duyệt (danh sách competitor; findings kèm chất lượng dữ liệu review). Mỗi lần agent trả về một checkpoint, phiên chính hiển thị cho người dùng và chờ trả lời, rồi tiếp tục cùng agent bằng `SendMessage`; không tự duyệt thay. Không gồm `user-interview-preparation`. Quyền được siết bằng hook `.claude/hooks/competitor-researcher-guard.py` (khai báo trong frontmatter agent): Write/Edit chỉ trong `02-research/competitors/`, Bash chỉ chạy 2 script của skill và lệnh đọc đơn giản.
 - Không commit hoặc push khi chưa được yêu cầu.
 
 ## Quy ước viết
 
 - Viết bằng tiếng Việt, ngắn gọn; giữ nguyên cấu trúc heading của các file template.
 - Lesson-learned: một lỗi một file, tên `YYYY-MM-DD-ten-ngan-gon.md`.
-- Mọi file `.md` mới phải có phần **Type** và **Last Updated** ngay dưới tiêu đề `#` ở đầu file, theo mẫu của các file hiện có:
+- Mọi file `.md` mới (trừ ngoại lệ bên dưới) phải có metadata ngay dưới tiêu đề `#` ở đầu file. Tên trường và giá trị viết bằng tiếng Anh, theo mẫu:
 
   ```
   # Tên file
 
   **Type:** Rules
 
+  **Version:** v1
+
+  **Status:** Draft
+
+  **Written by:** AI
+
+  **Depends on:** (2026-12-18) Competitor-list-v1.md
+
+  **Created:** DD/MM/YYYY
+
+  **Sources:** S01, S02
+
   **Last Updated:** DD/MM/YYYY
 
   ---
   ```
 
-  - `Type` là loại tài liệu, ví dụ: `Rules`, `Skills`. Chọn loại phù hợp với file; chưa có loại phù hợp thì thêm loại mới và dùng nhất quán.
-  - `Last Updated` theo định dạng `DD/MM/YYYY`, cập nhật mỗi khi sửa nội dung file.
-  - File skill (`SKILL.md` trong `.claude/skills/`) giữ frontmatter YAML của skill ở trên cùng; đặt Type và Last Updated ngay dưới frontmatter.
+  - `Type`: loại tài liệu, ví dụ `Rules`, `Wiki`, `Skills`, `Agents`, `Lessons`, `Raw Sources`. Chọn loại phù hợp; chưa có thì thêm loại mới và dùng nhất quán.
+  - `Version`: `v1`, `v2`... trùng với số version trong tên file. File nền (template ở thư mục `01-` đến `06-`) để `v1` và sửa tại chỗ.
+  - `Status`: `Draft` (mới viết), `In review` (chờ người dùng duyệt), `Approved` (người dùng đã duyệt). Chỉ người dùng được đổi sang `Approved`.
+  - `Written by`: `User`, `AI` hoặc `AI, reviewed by user`.
+  - `Depends on`: các file mà file này được tạo ra từ đó, để biết khi sửa file gốc thì cập nhật file nào. Ghi đúng tên file (kèm ngày và version), nhiều file cách nhau bằng dấu phẩy; không phụ thuộc file nào thì ghi `None`.
+  - `Sources`: chỉ thêm khi file có dữ liệu nghiên cứu; ghi source ID (S01, S02...) hoặc file nguồn. Không có dữ liệu thì bỏ dòng này.
+  - `Created`: ngày tạo file, định dạng `DD/MM/YYYY`, trùng với ngày trong tên file.
+  - `Last Updated`: định dạng `DD/MM/YYYY`, cập nhật mỗi khi sửa nội dung file.
+  - Ngoại lệ: file skill (`SKILL.md` trong `.claude/skills/`) và file trong `lesson-learned/` không dùng bộ metadata đầy đủ, chỉ có `Type`, `Version` và `Last Updated`. File skill giữ frontmatter YAML của skill ở trên cùng; đặt các trường này ngay dưới frontmatter.
+
+
+## Versioning (file kết quả của task)
+
+- File kết quả do skill hoặc agent tạo (competitor list, evaluation, findings, report, research plan, interview questions, review-coding) đặt tên `(YYYY-MM-DD) Ten-file-vN.md`, ví dụ `(2026-12-18) Competitor-research-report-v1.md`. Ngày là ngày tạo file.
+- Khi bạn yêu cầu làm lại một task, tạo file mới với version kế tiếp (`v2`, `v3`...), không ghi đè file cũ. Chỉ ghi đè khi bạn yêu cầu rõ; khi đó giữ nguyên tên và version, chỉ cập nhật `Last Updated`.
+- Bước sau dùng version mới nhất của file đầu vào, trừ khi bạn chỉ định version khác; `Depends on` ghi đúng tên file đã dùng.
+- Ngoại lệ ghi đè: file skill (`SKILL.md`), file agent (`.claude/agents/`) và file trong `lesson-learned/` luôn sửa tại chỗ, không tạo file mới. Mỗi lần sửa nội dung thì tăng `Version` (v1 → v2 → v3...) và cập nhật `Last Updated`; tên file giữ nguyên.
+- Không đổi tên các file nền ở `01-` đến `06-` (README và hub tham chiếu tên cố định); những file này sửa tại chỗ và có `Version: v1`. `research-status.md` là nhật ký, cũng sửa tại chỗ.

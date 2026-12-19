@@ -1,8 +1,18 @@
-# Handoff spec (Tuần 6)
+# Handoff spec
 
 **Type:** Wiki
 
-**Last Updated:** 13/12/2026
+**Version:** v1
+
+**Status:** Draft
+
+**Written by:** AI
+
+**Depends on:** None
+
+**Created:** 12/12/2026
+
+**Last Updated:** 18/12/2026
 
 ---
 

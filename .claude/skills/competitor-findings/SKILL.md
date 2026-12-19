@@ -7,13 +7,15 @@ description: Turn competitor research into findings: what to prioritize or keep,
 
 **Type:** Rules
 
-**Last Updated:** 16/12/2026
+**Version:** v2
+
+**Last Updated:** 18/12/2026
 
 ---
 
 ## Steps
 
-1. **Inputs**: `02-research/competitors/competitor-list.md` and `competitor-evaluation.md`. If either is missing, ask the user to run the earlier skill first; never fill the gap from memory. Ask what product or feature the findings are for, and who the target user is and what core job it serves (needed to judge what could be a selling point).
+1. **Inputs**: `02-research/competitors/Competitor-list-vN.md` and `Competitor-evaluation-vN.md`. If either is missing, ask the user to run the earlier skill first; never fill the gap from memory. Ask what product or feature the findings are for, and who the target user is and what core job it serves (needed to judge what could be a selling point).
 2. **List the signals**: recurring praise and complaints, feature gaps, pricing patterns, switching reasons, trend, which segments are happy or unhappy, what competitors' features and design have in common.
 3. **Cross-check.** A signal seen across several competitors or platforms is stronger than one seen once. Signals that conflict, rest on one source, or are "N/A" are not conclusions: send them to research.
 4. **Label the basis**: *User voice* (what reviewers say) or *Market pattern* (most competitors do the same thing, seen in the Features, Pricing and Overview tables).
@@ -82,7 +84,7 @@ In the user's language, in this order:
 
 **Evidence and reasoning** cell, always these lines (`<br>` with "•"):
 • Quan sát: what the research shows, naming competitors, platforms and counts; each observation has its own "nguồn" link.
-• Trích dẫn: at least one direct review quote with its ID and link, copied from the evaluation or `review-coding.md`; if there is none (e.g. a Market pattern), write "không có quote" and why.
+• Trích dẫn: at least one direct review quote with its ID and link, copied from the evaluation or `Review-coding-vN.md`; if there is none (e.g. a Market pattern), write "không có quote" and why.
 • Lập luận: "Vì … nên …".
 
 **Finding** is one sentence starting with an action verb (Giữ, Giải quyết, Tránh, Cân nhắc, Làm rõ) and naming the specific thing, e.g. "Sắp xếp lại danh mục chức năng để người dùng tìm được lựa chọn nhanh hơn", not "Tối ưu trải nghiệm".
@@ -96,18 +98,18 @@ If table 3 includes interviews, suggest `user-interview-preparation` next.
 
 ## Saving
 
-Save to `02-research/competitors/competitor-findings.md` with the project file header: `# Competitor findings (Tuần 2)`, `**Type:** Wiki`, `**Last Updated:** dd/mm/yyyy`, `---`. Ask before replacing an existing file. Never write into `02-research/interviews/` or `02-research/insights.md`: they need real interview source IDs, which competitor findings do not have.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-findings-vN.md` with the project file header: `# Competitor findings`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md, Competitor-evaluation-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-findings-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/` or `02-research/insights.md`: they need real interview source IDs, which competitor findings do not have.
 
 ## Writing rules
 
-- Plain, short sentences, one idea each. No mixed-language shorthand; no vague words ("tối ưu", "cải thiện trải nghiệm") without saying what exactly.
+- Plain, short sentences, one idea each. A theme or finding title must not claim more than its counts, and no jargon ("mức vào cửa", "phần lõi"). No mixed-language shorthand; no vague words ("tối ưu", "cải thiện trải nghiệm") without saying what exactly.
 - One idea per line in cells, "nguồn" links after each claim, direct quotes preferred (as in `evaluating-competitors-products`).
 - A reader can follow each finding from research to conclusion without opening another file. Do not shorten evidence to save space.
 
 ## Rules
 
 - No finding without an observation and a reason; if it cannot be traced to the research tables, drop it or move it to table 3.
-- Do not open raw files in `02-research/competitors/reviews/` unless the user asks or to verify one quote. Use `competitor-evaluation.md` and `review-coding.md`.
+- Do not open raw files in `02-research/competitors/reviews/` unless the user asks or to verify one quote. Use `Competitor-evaluation-vN.md` and `Review-coding-vN.md`.
 - Use only what is in the research outputs; never add competitors, features, ratings, quotes or percentages from memory, or from what "most apps usually have". Carry over "N/A" and "chưa kiểm chứng" as they are.
 - Findings are hypotheses from public research, not user evidence: no source ID (S01...).
 - The user decides scope and what to build; findings, the feature list and USP candidates are suggestions ("gợi ý").

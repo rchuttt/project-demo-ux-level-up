@@ -1,8 +1,18 @@
-# Rules cho AI khi dựng prototype (Tuần 5)
+# Rules cho AI khi dựng prototype
 
 **Type:** Rules
 
-**Last Updated:** 13/12/2026
+**Version:** v1
+
+**Status:** Draft
+
+**Written by:** AI
+
+**Depends on:** None
+
+**Created:** 12/12/2026
+
+**Last Updated:** 18/12/2026
 
 ---
 

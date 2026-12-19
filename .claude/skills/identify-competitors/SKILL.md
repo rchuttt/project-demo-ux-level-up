@@ -7,7 +7,9 @@ description: Find and select direct and indirect competitors for product analysi
 
 **Type:** Rules
 
-**Last Updated:** 15/12/2026
+**Version:** v2
+
+**Last Updated:** 18/12/2026
 
 ---
 
@@ -18,7 +20,7 @@ description: Find and select direct and indirect competitors for product analysi
 3. **Sort by overlap** on user, job and solution:
    - **Direct**: overlaps on all three.
    - **Indirect**: overlaps on some, with a subtype: *Substitute* (same job, different solution), *Adjacent* (similar solution, different user or segment), *Emerging* (new entrant moving toward the same users).
-4. **Tier**: *Deep* (3–5 highest overlap, analysed in detail) and *Watch* (the rest, monitored only). Total 5–10, mixing established players and startups.
+4. **Group**: put each competitor in one group so the user can choose which to analyse later. Use the type from step 3 (Direct, Substitute, Adjacent, Emerging). Add a market group (e.g. a local market the user marks as optional) when the scope covers several markets. Do not rank or cut competitors into tiers; list every verified one, mixing established players and startups. If the list has more than about 10, say so and let the user trim it.
 
 ## Output
 
@@ -26,12 +28,12 @@ Two tables, Direct first; skip a table with no entries.
 
 **Direct competitors**
 
-| Competitor | Geographic areas | Tier | Why selected | Related aspect |
+| Competitor | Geographic areas | Group | Why selected | Related aspect |
 |---|---|---|---|---|
 
 **Indirect competitors**
 
-| Competitor | Geographic areas | Subtype | Tier | Why selected | Related aspect |
+| Competitor | Geographic areas | Subtype | Group | Why selected | Related aspect |
 |---|---|---|---|---|---|
 
 - **Competitor**: name in bold, then the website on a new line in the same cell with `<br>`, e.g. `**Splitwise**<br>[splitwise.com](https://www.splitwise.com)`. Link only the official page; if none is found write "N/A", never guess a URL. Manual workarounds have no link.
@@ -43,7 +45,7 @@ End with a short **Notes** section defining only the terms used in the tables (f
 
 ## Saving
 
-Save to `02-research/competitors/competitor-list.md` with the project file header: `# Competitor list (Tuần 2)`, `**Type:** Wiki`, `**Last Updated:** dd/mm/yyyy`, `---`. Ask before replacing an existing file.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-list-vN.md` with the project file header: `# Competitor list`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** None`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-list-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used.
 
 ## Rules
 

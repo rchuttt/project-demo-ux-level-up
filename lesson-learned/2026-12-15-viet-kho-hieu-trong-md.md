@@ -2,7 +2,9 @@
 
 **Type:** Lessons
 
-**Last Updated:** 15/12/2026
+**Version:** v1
+
+**Last Updated:** 18/12/2026
 
 ---
 
