@@ -4,8 +4,6 @@
 
 **Version:** v4
 
-**Status:** Approved
-
 **Written by:** AI
 
 **Depends on:** (2026-12-18) Competitor-list-v3.md

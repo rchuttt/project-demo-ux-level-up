@@ -4,8 +4,6 @@
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** User
 
 **Depends on:** None

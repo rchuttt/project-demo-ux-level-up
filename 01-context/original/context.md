@@ -7,8 +7,6 @@ description: Những điều bạn nên biết về đề tài trước khi bắ
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** User
 
 **Depends on:** None

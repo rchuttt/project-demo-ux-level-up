@@ -4,8 +4,6 @@
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** AI
 
 **Depends on:** None
@@ -41,6 +39,6 @@
 | 3. Findings (v4) | Xong, chờ duyệt. File: `(2026-12-18) Competitor-findings-v4.md` (dùng Competitor-list-v4, Competitor-evaluation-v3, Competitor-findings-v3, `02-research/assumptions.md` A1–A16). Thêm cột Assumption, mục mâu thuẫn A10/A15, nối A11, 5 dòng mới ở bảng 3 (A4 cài app, A12 offline, A5, A16, A1–A3). Không đánh dấu giả định Đúng/Sai; không sửa assumptions.md. Thay v3 | Chờ duyệt |
 | 4. Report (v1) | Xong, chờ người dùng xem. File: `(2026-12-18) Competitor-research-report-v1.md` (dùng Competitor-list-v4, Competitor-evaluation-v3 và số liệu v2 tái sử dụng cho Chia Tiền Nhóm, Competitor-findings-v4, `02-research/assumptions.md`). Audience: người dùng và mentor; research period đến 18/12/2026; phạm vi toàn cầu, Việt Nam optional; giữ Chia Tiền Nhóm (4.4). Phụ lục A–D từ `build_appendix.py`, E viết tay. Không sửa assumptions.md | Chờ duyệt |
 
-Các version cũ (list v1–v3, evaluation v1–v2, findings v1–v3, review-coding v1) nằm trong `archive/`. Thư mục ngoài chỉ giữ version mới nhất, cộng `Review-coding-v2.md` vì Review-coding-v3 chỉ chứa 221 review mới và dựa vào v2 cho 219 review cũ.
+Các version cũ (list v1–v3, evaluation v1–v2, findings v1–v3, review-coding v1) nằm trong `02-research/archive/`. Thư mục ngoài chỉ giữ version mới nhất, cộng `Review-coding-v2.md` vì Review-coding-v3 chỉ chứa 221 review mới và dựa vào v2 cho 219 review cũ.
 
 Đánh số lại giả định (18/12/2026): `assumptions.md` đã xóa A6, A7 cũ (ô trống) nên A8 đến A16 cũ thành A6 đến A14. Competitor-research-report-v1 và Competitor-findings-v4 đã đổi theo (vd. riêng tư A15 thành A13, minh bạch A10 thành A8). Gợi ý "bỏ app khi bị giới hạn" nằm ở N2 trong báo cáo, không gắn với giả định nào trong assumptions.md.

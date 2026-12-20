@@ -4,8 +4,6 @@
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** AI
 
 **Depends on:** [(2026-12-18) Competitor-list-v4.md](%282026-12-18%29%20Competitor-list-v4.md), [(2026-12-18) Competitor-evaluation-v3.md](%282026-12-18%29%20Competitor-evaluation-v3.md), [(2026-12-18) Competitor-findings-v4.md](%282026-12-18%29%20Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md)
@@ -344,7 +342,7 @@ Chia Tiền Nhóm thuộc nhóm thị trường Việt Nam (optional). Dữ li�
 
 **Ý nghĩa:** tiếng Việt là điều kiện cần nếu nhắm thị trường Việt Nam, nhưng đã có đối thủ Việt làm, nên chưa đủ làm điểm khác biệt.
 
-*Nguồn: [`(2026-12-18) Competitor-findings-v4.md`](%282026-12-18%29%20Competitor-findings-v4.md) (bảng 1, 2, 4, mục "Mâu thuẫn giữa A8 và A13"); [`(2026-12-18) Competitor-evaluation-v2.md`](archive/%282026-12-18%29%20Competitor-evaluation-v2.md) (mục 4a, 4c, dùng lại cho nhóm Việt Nam).*
+*Nguồn: [`(2026-12-18) Competitor-findings-v4.md`](%282026-12-18%29%20Competitor-findings-v4.md) (bảng 1, 2, 4, mục "Mâu thuẫn giữa A8 và A13"); [`(2026-12-18) Competitor-evaluation-v2.md`](../archive/%282026-12-18%29%20Competitor-evaluation-v2.md) (mục 4a, 4c, dùng lại cho nhóm Việt Nam).*
 
 ---
 
@@ -442,8 +440,6 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 
 **Version:** v4
 
-**Status:** Draft
-
 **Written by:** AI
 
 **Depends on:** (2026-12-18) Competitor-list-v3.md
@@ -512,8 +508,6 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 **Type:** Wiki
 
 **Version:** v3
-
-**Status:** Draft
 
 **Written by:** AI
 
@@ -736,8 +730,6 @@ Số đếm mới từ `grep -c` trên Review-coding-v3 (xem cảnh báo). Mẫu
 
 **Version:** v4
 
-**Status:** Draft
-
 **Written by:** AI
 
 **Depends on:** (2026-12-18) Competitor-list-v4.md, (2026-12-18) Competitor-evaluation-v3.md, (2026-12-18) Competitor-findings-v3.md, 02-research/assumptions.md
@@ -849,7 +841,7 @@ Competitor research gợi ý một giả định mà `assumptions.md` chưa có:
 | [Thư mục reviews](reviews/) | Review gốc theo từng app và nền tảng | Phụ lục B (4a) |
 | [Research status](research-status.md) | Nhật ký trạng thái nghiên cứu | Tổng quan |
 | [Assumptions](../assumptions.md) | Giả định A1–A14 dùng để đối chiếu | Mục 5 |
-| [Thư mục archive](archive/) | Các version cũ của list, evaluation, findings, review coding | Tham khảo |
+| [Thư mục archive](../archive/) | Các version cũ của list, evaluation, findings, review coding | Tham khảo |
 
 ### D.2 Link nguồn bên ngoài
 

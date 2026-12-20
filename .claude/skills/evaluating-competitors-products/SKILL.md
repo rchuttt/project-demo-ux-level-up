@@ -7,9 +7,9 @@ description: Compare competitors' products on features, pricing and customer rev
 
 **Type:** Rules
 
-**Version:** v2
+**Version:** v3
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -136,7 +136,7 @@ Each cell, in order: a sentiment sentence, main themes with counts (one per line
 
 ## Saving
 
-Save to `02-research/competitors/(YYYY-MM-DD) Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `(YYYY-MM-DD) Review-coding-vN.md` (same date and version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `(YYYY-MM-DD) Competitor-evaluation-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `(YYYY-MM-DD) Review-coding-vN.md` (same date and version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `(YYYY-MM-DD) Competitor-evaluation-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
 
 ## Rules
 

@@ -2,9 +2,7 @@
 
 **Type:** Rules
 
-**Version:** v1
-
-**Status:** Approved
+**Version:** v3
 
 **Written by:** AI, reviewed by user
 
@@ -12,7 +10,7 @@
 
 **Created:** 12/12/2026
 
-**Last Updated:** 19/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -76,8 +74,6 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 
   **Version:** v1
 
-  **Status:** Draft
-
   **Written by:** AI
 
   **Depends on:** (2026-12-18) Competitor-list-v1.md
@@ -93,7 +89,6 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 
   - `Type`: loại tài liệu, ví dụ `Rules`, `Wiki`, `Skills`, `Agents`, `Lessons`, `Raw Sources`. Chọn loại phù hợp; chưa có thì thêm loại mới và dùng nhất quán.
   - `Version`: `v1`, `v2`... trùng với số version trong tên file. File nền (template ở thư mục `01-` đến `06-`) để `v1` và sửa tại chỗ.
-  - `Status`: `Draft` (mới viết), `In review` (chờ người dùng duyệt), `Approved` (người dùng đã duyệt). Chỉ người dùng được đổi sang `Approved`.
   - `Written by`: `User`, `AI` hoặc `AI, reviewed by user`.
   - `Depends on`: các file mà file này được tạo ra từ đó, để biết khi sửa file gốc thì cập nhật file nào. Ghi đúng tên file (kèm ngày và version), nhiều file cách nhau bằng dấu phẩy; không phụ thuộc file nào thì ghi `None`.
   - `Sources`: chỉ thêm khi file có dữ liệu nghiên cứu; ghi source ID (S01, S02...) hoặc file nguồn. Không có dữ liệu thì bỏ dòng này.
@@ -106,6 +101,7 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 
 - File kết quả do skill hoặc agent tạo (competitor list, evaluation, findings, report, research plan, interview questions, review-coding) đặt tên `(YYYY-MM-DD) Ten-file-vN.md`, ví dụ `(2026-12-18) Competitor-research-report-v1.md`. Ngày là ngày tạo file.
 - Khi bạn yêu cầu làm lại một task, tạo file mới với version kế tiếp (`v2`, `v3`...), không ghi đè file cũ. Chỉ ghi đè khi bạn yêu cầu rõ; khi đó giữ nguyên tên và version, chỉ cập nhật `Last Updated`.
+- **Archive:** khi một version mới của file research được tạo (competitor list, evaluation, findings, report, review-coding, research plan, interview questions), version cũ cùng loại chuyển vào `02-research/archive/` (một thư mục chung, tên file giữ nguyên). Thư mục gốc của file chỉ giữ version mới nhất. Sau khi chuyển, sửa lại link tương đối trong các file đang trỏ tới file cũ. Ngoại lệ: `Review-coding-vN` còn là đầu vào của version sau (xem `research-status.md`) thì giữ ngoài đến khi hết cần. Agent `competitor-researcher` bị hook chặn ngoài `02-research/competitors/` nên không tự chuyển; phiên chính chuyển sau khi agent xong.
 - Bước sau dùng version mới nhất của file đầu vào, trừ khi bạn chỉ định version khác; `Depends on` ghi đúng tên file đã dùng.
 - Ngoại lệ ghi đè: file skill (`SKILL.md`), file agent (`.claude/agents/`) và file trong `lesson-learned/` luôn sửa tại chỗ, không tạo file mới. Mỗi lần sửa nội dung thì tăng `Version` (v1 → v2 → v3...) và cập nhật `Last Updated`; tên file giữ nguyên.
 - Không đổi tên các file nền ở `01-` đến `06-` (README và hub tham chiếu tên cố định); những file này sửa tại chỗ và có `Version: v1`. `research-status.md` là nhật ký, cũng sửa tại chỗ.

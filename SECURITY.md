@@ -4,8 +4,6 @@
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** AI, reviewed by user
 
 **Depends on:** None

@@ -7,9 +7,9 @@ description: Prepare before user interviews and produce one file, a research pla
 
 **Type:** Skills
 
-**Version:** v4
+**Version:** v5
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -113,7 +113,7 @@ And **open unknowns**: what the study should stay open to, with the share kept f
 
 ## Saving
 
-Save to `02-research/(YYYY-MM-DD) Research-plan-vN.md` with the project file header (`# Research plan`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Competitor-findings-vN.md (or None if it does not exist)`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). Use today's date and the next free version number; never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/`: it is for real interview notes (S01.md...), not preparation. Older `Interview-guide` files stay as they are.
+Save to `02-research/(YYYY-MM-DD) Research-plan-vN.md` with the project file header (`# Research plan`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-findings-vN.md (or None if it does not exist)`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). Use today's date and the next free version number; never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/`: it is for real interview notes (S01.md...), not preparation. Older `Interview-guide` files stay as they are.
 
 ## Rules
 

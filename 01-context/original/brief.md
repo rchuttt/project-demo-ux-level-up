@@ -7,8 +7,6 @@ description: Đề tài 6 tuần, một project xuyên suốt
 
 **Version:** v1
 
-**Status:** Approved
-
 **Written by:** User
 
 **Depends on:** None

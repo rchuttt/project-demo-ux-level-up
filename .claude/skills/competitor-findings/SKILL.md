@@ -7,9 +7,9 @@ description: Turn competitor research into findings: what to prioritize or keep,
 
 **Type:** Rules
 
-**Version:** v2
+**Version:** v3
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -98,7 +98,7 @@ If table 3 includes interviews, suggest `user-interview-preparation` next.
 
 ## Saving
 
-Save to `02-research/competitors/(YYYY-MM-DD) Competitor-findings-vN.md` with the project file header: `# Competitor findings`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md, Competitor-evaluation-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-findings-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/` or `02-research/insights.md`: they need real interview source IDs, which competitor findings do not have.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-findings-vN.md` with the project file header: `# Competitor findings`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md, Competitor-evaluation-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-findings-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/` or `02-research/insights.md`: they need real interview source IDs, which competitor findings do not have.
 
 ## Writing rules
 

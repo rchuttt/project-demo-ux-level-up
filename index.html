@@ -34,6 +34,7 @@
     p { margin: 0 0 12px; }
     h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 8px; }
     h2 { font-size: 1.15rem; margin: 36px 0 12px; }
+    h2, h3 { font-weight: 700; }
     .slogan { margin: 0 0 12px; font-size: 1.1rem; font-weight: 500; }
     #overview > h2, #overview .about > h2 { font-weight: 700; margin-top: 56px; }
     .sub { color: var(--muted-foreground); }
@@ -153,7 +154,7 @@
     .links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 8px; }
     .card.link-card { min-height: 190px; justify-content: space-between; color: var(--card-foreground); text-decoration: none; transition: background .15s, transform .15s; }
     a.card.link-card:hover { background: var(--accent); transform: translateY(-2px); }
-    .link-card h2 { margin: 0; font-size: .88rem; }
+    .link-card h2 { margin: 0; font-size: .88rem; font-weight: 700; }
     .link-card p { margin: 0; color: var(--muted-foreground); font-size: .88rem; line-height: 1.45; }
     /* Link hover: underline */
     a:hover, .crumb a:hover, .doc a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -257,7 +258,7 @@
       <div class="links">
         <a class="card link-card" href="#01-context"><header><h2>Context</h2></header><section><p>Đề bài, bối cảnh, data rules</p></section></a>
         <a class="card link-card" href="#02-research/competitors/(2026-12-18) Competitor-research-report-v1.md"><header><h2>Competitor research report</h2></header><section><p>Báo cáo nghiên cứu đối thủ</p></section></a>
-        <a class="card link-card" href="#02-research/(2026-12-19) Research-plan-v2.md"><header><h2>Research plan</h2></header><section><p>Kế hoạch nghiên cứu người dùng</p></section></a>
+        <a class="card link-card" href="#02-research/(2026-12-20) Research-plan-v4.md"><header><h2>Research plan</h2></header><section><p>Kế hoạch nghiên cứu người dùng</p></section></a>
         <div class="card link-card disabled"><header><h2>Interview report</h2></header><footer><span class="badge" data-variant="outline">Updating</span></footer></div>
         <div class="card link-card disabled"><header><h2>Prototypes</h2></header><footer><span class="badge" data-variant="outline">Updating</span></footer></div>
       </div>
@@ -298,17 +299,17 @@
       intro: "Tìm hiểu vấn đề qua phỏng vấn 2–3 người đã từng đi chơi nhóm.",
       groups: [
         { title: "General", files: [
-          ["(2026-12-19) Research-plan-v2.md", "Research plan: mục tiêu, research questions, method, tuyển người, luồng phỏng vấn."],
+          ["(2026-12-20) Research-plan-v4.md", "Research plan: mục tiêu, research questions, method, tuyển người, luồng phỏng vấn."],
           ["assumptions.md", "Giả định cần kiểm tra, kèm trạng thái và nguồn xác nhận."]
         ] },
         { title: "Competitors", files: [
           ["competitors/(2026-12-18) Competitor-research-report-v1.md", "Báo cáo competitor research: tổng hợp đối thủ, so sánh sản phẩm và findings."],
           ["competitors/research-status.md", "Nhật ký tiến độ và trạng thái của competitor research."],
-          ["competitors/archive/", "Các bản trung gian: danh sách đối thủ, evaluation, findings, review coding."],
+          ["archive/", "Các version cũ của research (competitor list, evaluation, findings, review coding, interview questions)."],
           ["competitors/reviews/", "Review thu thập từ App Store, Google Play, Trustpilot."]
         ] },
         { title: "Interviews", files: [
-          ["interviews/(2026-12-19) Interview-questions-v2.md", "Kịch bản và câu hỏi phỏng vấn, kèm bảng coverage."],
+          ["interviews/(2026-12-20) Interview-questions-v3.md", "Kịch bản và câu hỏi phỏng vấn, kèm bảng coverage."],
           ["interviews/(2026-12-19) Pilot-plan-v1.md", "Kế hoạch phỏng vấn thử trước khi phỏng vấn thật."],
           ["interviews/_template.md", "Mẫu ghi chú phỏng vấn. Mỗi buổi phỏng vấn một file (S01, S02...)."],
           ["interviews/transcipt/S01.md", "Transcript phỏng vấn S01."]

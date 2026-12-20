@@ -7,9 +7,9 @@ description: Generate the interview script and the concrete questions asked to p
 
 **Type:** Skills
 
-**Version:** v1
+**Version:** v2
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -101,7 +101,7 @@ One `.md` file in the user's language:
 
 ## Saving
 
-Save to `02-research/(YYYY-MM-DD) Interview-questions-vN.md` with the project file header (`# Interview questions`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** Research-plan-vN.md` (exact name used), `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). Today's date, next free version; never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
+Save to `02-research/(YYYY-MM-DD) Interview-questions-vN.md` with the project file header (`# Interview questions`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Research-plan-vN.md` (exact name used), `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). Today's date, next free version; never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
 
 ## Rules
 

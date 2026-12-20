@@ -7,9 +7,9 @@ description: Find and select direct and indirect competitors for product analysi
 
 **Type:** Rules
 
-**Version:** v2
+**Version:** v3
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 20/12/2026
 
 ---
 
@@ -45,7 +45,7 @@ End with a short **Notes** section defining only the terms used in the tables (f
 
 ## Saving
 
-Save to `02-research/competitors/(YYYY-MM-DD) Competitor-list-vN.md` with the project file header: `# Competitor list`, `**Type:** Wiki`, `**Version:** vN`, `**Status:** Draft`, `**Written by:** AI`, `**Depends on:** None`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-list-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used.
+Save to `02-research/competitors/(YYYY-MM-DD) Competitor-list-vN.md` with the project file header: `# Competitor list`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** None`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `(YYYY-MM-DD) Competitor-list-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used.
 
 ## Rules
 
