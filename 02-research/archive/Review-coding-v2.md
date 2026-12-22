@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** (2026-12-18) Competitor-list-v1.md, (2026-12-18) Review-coding-v1.md
+**Depends on:** Competitor-list-v1.md, Review-coding-v1.md
 
 **Created:** 18/12/2026
 

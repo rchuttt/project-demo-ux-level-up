@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** (2026-12-18) Competitor-list-v4.md, (2026-12-18) Review-coding-v2.md
+**Depends on:** Competitor-list-v4.md, Review-coding-v2.md
 
 **Created:** 18/12/2026
 
@@ -14,7 +14,7 @@
 
 ---
 
-v3 chỉ chứa 221 review của 11 nguồn mới (Settle Up, Splitkaro, Kittysplit, Splitser, Splittr trên Google Play và App Store; Splitwise, Tricount, Splid trên Google Play Mỹ). 219 review cũ nằm ở `(2026-12-18) Review-coding-v2.md`; để giữ token, không chép lại. Chạy `count_themes.py` riêng cho từng file rồi cộng theo nguồn (các nguồn của v2 và v3 không trùng). Mỗi review mã hóa một lần.
+v3 chỉ chứa 221 review của 11 nguồn mới (Settle Up, Splitkaro, Kittysplit, Splitser, Splittr trên Google Play và App Store; Splitwise, Tricount, Splid trên Google Play Mỹ). 219 review cũ nằm ở `Review-coding-v2.md`; để giữ token, không chép lại. Chạy `count_themes.py` riêng cho từng file rồi cộng theo nguồn (các nguồn của v2 và v3 không trùng). Mỗi review mã hóa một lần.
 
 Stratum: `recent` = mẫu core, sắp xếp Newest đã xác nhận (Settle Up GP, Splitwise GP Mỹ, Splid GP Mỹ). `relevance` = thứ tự "liên quan" hoặc thứ tự mặc định của trang công khai, không dùng làm core (Splitkaro, Kittysplit, Splitser trên Google Play; mọi danh sách App Store công khai). `low` / `high` = extra. Tricount GP Mỹ: 3 review `low` (xem trước, số sao suy ra từ nội dung) và 20 review `high` (sắp xếp nhầm, không đại diện).
 

@@ -256,9 +256,10 @@
 
       <h2>Quick links</h2>
       <div class="links">
-        <a class="card link-card" href="#01-context"><header><h2>Context</h2></header><section><p>Đề bài, bối cảnh, data rules</p></section></a>
-        <a class="card link-card" href="#02-research/competitors/(2026-12-18) Competitor-research-report-v1.md"><header><h2>Competitor research report</h2></header><section><p>Báo cáo nghiên cứu đối thủ</p></section></a>
-        <a class="card link-card" href="#02-research/(2026-12-20) Research-plan-v4.md"><header><h2>Research plan</h2></header><section><p>Kế hoạch nghiên cứu người dùng</p></section></a>
+        <a class="card link-card" href="#standard"><header><h2>Standard</h2></header><section><p>Principles & data rules</p></section></a>
+        <a class="card link-card" href="#01-context"><header><h2>Context</h2></header><section><p>Project's context</p></section></a>
+        <a class="card link-card" href="#02-research/competitors/Competitor-research-report-v1.md"><header><h2>Competitor research report</h2></header><section><p>Direct & indirect competitor analysis</p></section></a>
+        <a class="card link-card" href="#02-research/Research-plan-v4.md"><header><h2>Research plan</h2></header><section><p>User research goals & methods</p></section></a>
         <div class="card link-card disabled"><header><h2>Interview report</h2></header><footer><span class="badge" data-variant="outline">Updating</span></footer></div>
         <div class="card link-card disabled"><header><h2>Prototypes</h2></header><footer><span class="badge" data-variant="outline">Updating</span></footer></div>
       </div>
@@ -288,35 +289,34 @@
   var REPO = "https://github.com/rchuttt/project-demo-ux-level-up";
   var FOLDERS = [
     { id: "01-context", label: "01-context", week: "Week 1 · Context",
-      intro: "Chuẩn bị: đề bài gốc, bản nháp sản phẩm và các quy tắc dữ liệu.",
+      intro: "Đề bài gốc của project và bối cảnh về cách các nhóm đang chia tiền khi đi chơi.",
       files: [
         ["original/brief.md", "Đề bài gốc của project. Chỉ đọc, không sửa."],
-        ["original/context.md", "Bối cảnh, cách mọi người đang làm, các tình huống khó, câu hỏi nên khám phá."],
-        ["product-draft.md", "Bản nháp: nhóm người dùng, sản phẩm là gì, job chính, phạm vi, giả định lớn nhất."],
-        ["data-rules.md", "Dữ liệu nào được thu thập, lưu ở đâu, ai được xem."]
+        ["original/context.md", "Bối cảnh, cách mọi người đang làm, các tình huống khó, câu hỏi nên khám phá."]
       ] },
     { id: "02-research", label: "02-research", week: "Week 2 · Empathize",
-      intro: "Tìm hiểu vấn đề qua phỏng vấn 2–3 người đã từng đi chơi nhóm.",
+      intro: "Kế hoạch nghiên cứu, giả định cần kiểm tra, nghiên cứu đối thủ và phỏng vấn 3 người đã từng đi chơi nhóm.",
       groups: [
         { title: "General", files: [
-          ["(2026-12-20) Research-plan-v4.md", "Research plan: mục tiêu, research questions, method, tuyển người, luồng phỏng vấn."],
+          ["Research-plan-v4.md", "Research plan: mục tiêu, research questions, method, tuyển người, luồng phỏng vấn."],
           ["assumptions.md", "Giả định cần kiểm tra, kèm trạng thái và nguồn xác nhận."]
         ] },
         { title: "Competitors", files: [
-          ["competitors/(2026-12-18) Competitor-research-report-v1.md", "Báo cáo competitor research: tổng hợp đối thủ, so sánh sản phẩm và findings."],
-          ["competitors/research-status.md", "Nhật ký tiến độ và trạng thái của competitor research."],
-          ["archive/", "Các version cũ của research (competitor list, evaluation, findings, review coding, interview questions)."],
+          ["competitors/Competitor-research-report-v1.md", "Báo cáo competitor research: tổng hợp đối thủ, so sánh sản phẩm và findings."],
           ["competitors/reviews/", "Review thu thập từ App Store, Google Play, Trustpilot."]
         ] },
         { title: "Interviews", files: [
-          ["interviews/(2026-12-20) Interview-questions-v3.md", "Kịch bản và câu hỏi phỏng vấn, kèm bảng coverage."],
-          ["interviews/(2026-12-19) Pilot-plan-v1.md", "Kế hoạch phỏng vấn thử trước khi phỏng vấn thật."],
-          ["interviews/_template.md", "Mẫu ghi chú phỏng vấn. Mỗi buổi phỏng vấn một file (S01, S02...)."],
-          ["interviews/transcipt/S01.md", "Transcript phỏng vấn S01."]
+          ["interviews/Interview-questions-v3.md", "Kịch bản và câu hỏi phỏng vấn, kèm bảng coverage."],
+          ["interviews/Pilot-plan-v1.md", "Kế hoạch phỏng vấn thử trước khi phỏng vấn thật."],
+          ["interviews/transcipt/", "Ghi chú gốc đã ẩn danh của các buổi phỏng vấn, mỗi người một file.", { title: "Transcripts", transcripts: [
+            ["S01", "19/12/2026"],
+            ["S02", "20/12/2026"],
+            ["S03", "21/12/2026"]
+          ] }]
         ] }
       ] },
     { id: "03-define", label: "03-define", week: "Week 3 · Define",
-      intro: "Chuyển dữ liệu nghiên cứu thành vấn đề rõ ràng để giải.",
+      intro: "Persona, journey map, cơ hội và problem brief để xác định vấn đề cần giải. Nội dung đang chờ cập nhật.",
       files: [
         ["persona.md", "Chân dung người dùng, dựa trên phỏng vấn."],
         ["journey-map.md", "Hành trình từ lúc ứng tiền đến lúc chốt tiền."],
@@ -324,7 +324,7 @@
         ["problem-brief.md", "Tóm tắt vấn đề sẽ giải."]
       ] },
     { id: "04-ideate", label: "04-ideate", week: "Week 4 · Ideate",
-      intro: "Nghĩ ra nhiều hướng giải, chọn một hướng và vẽ flow.",
+      intro: "Các solution, hai concept, hướng được chọn và user flow. Nội dung đang chờ cập nhật.",
       files: [
         ["solutions.md", "Ít nhất 3 solution cho một opportunity."],
         ["concepts/concept-a.md", "Concept A."],
@@ -333,14 +333,14 @@
         ["user-flow.md", "Flow 5–7 màn hình của hướng được chọn."]
       ] },
     { id: "05-prototype", label: "05-prototype", week: "Week 5 · Prototype",
-      intro: "Tài liệu cho prototype chạy trên trình duyệt.",
+      intro: "Design system và quy tắc dựng prototype. Prototype chưa được dựng.",
       files: [
         ["design-system.md", "Màu, typography, spacing, component chính, các trạng thái."],
         ["rules.md", "Quy tắc cho AI khi dựng prototype."],
         ["assets/", "Hình ảnh, icon dùng trong prototype."]
       ] },
     { id: "06-test", label: "06-test", week: "Week 6 · Test",
-      intro: "Kiểm tra prototype với người thật, sửa và bàn giao.",
+      intro: "Audit, kế hoạch test, ghi chú các buổi test, danh sách sửa và gói bàn giao. Chưa có kết quả test.",
       files: [
         ["audit.md", "Audit prototype cùng AI."],
         ["test-plan.md", "Kế hoạch test với 3–5 người thật."],
@@ -348,6 +348,13 @@
         ["fixes.md", "Các chỗ đã sửa và sửa ở layer nào."],
         ["handoff/spec.md", "Spec bàn giao cho người triển khai."],
         ["handoff/edge-cases.md", "Các trường hợp biên."]
+      ] },
+    { id: "standard", label: "standard", week: "Dùng chung",
+      intro: "Design principles, business principles và data rules mà mọi quyết định về sản phẩm cần tuân theo.",
+      files: [
+        ["Design-principles-v3.md", "Design principles: 5 nguyên tắc thiết kế, xếp theo thứ tự ưu tiên."],
+        ["Business-principles-v1.md", "Business principles: các giới hạn và ưu tiên thiết kế không được phá."],
+        ["data-rules.md", "Dữ liệu nào được thu thập, lưu ở đâu, ai được xem."]
       ] }
   ];
 
@@ -369,7 +376,8 @@
     "03-define": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     "04-ideate": '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.5h6c0-1.1.4-1.9 1-2.5A6 6 0 0 0 12 3z"/>',
     "05-prototype": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
-    "06-test": '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10"/>'
+    "06-test": '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10"/>',
+    "standard": '<path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.8-1.2-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/>'
   };
   var ICON_DEFAULT = '<path d="M4 7a1 1 0 0 1 1-1h4l2 2h8a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/>';
 
@@ -378,28 +386,49 @@
     a.href = "#" + f.id;
     a.setAttribute("data-page", f.id);
     a.innerHTML = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[f.id] || ICON_DEFAULT) + '</svg><span>' + esc(navLabel(f.id)) + '</span>';
-    nav.insertBefore(a, document.getElementById("gh"));
+    // Context and Standard sit with Overview, above the divider; the weekly folders go below it
+    var top = f.id === "01-context" || f.id === "standard";
+    nav.insertBefore(a, top ? nav.querySelector(".sep") : document.getElementById("gh"));
 
     var groups = f.groups || [{ title: "Contents", files: f.files }];
+    var noVersion = f.id === "01-context";
     function tableRows(files) { return files.map(function (x) {
       var isMd = /\.md$/.test(x[0]);
       var isDir = x[0].slice(-1) === "/";
-      var url = isMd ? "#" + f.id + "/" + x[0] : REPO + (isDir ? "/tree/main/" : "/blob/main/") + f.id + "/" + x[0];
-      return "<tr><td><a href=\"" + url + "\"><code>" + esc(x[0].replace(/\/$/, "").split("/").pop().replace(/^\(\d{4}-\d{2}-\d{2}\)\s*/, "").replace(/\.md$/, "").replace(/-v\d+$/, "") + (isDir ? "/" : "")) + "</code></a></td><td>" + esc(x[1]) + "</td><td class=\"ver\"" + (isMd ? " data-path=\"" + esc(f.id + "/" + x[0]) + "\"" : "") + ">" + (isMd ? "..." : "—") + "</td></tr>";
+      var url = x[2] ? "#" + f.id + "/" + x[0].slice(0, -1) : isMd ? "#" + f.id + "/" + x[0] : REPO + (isDir ? "/tree/main/" : "/blob/main/") + f.id + "/" + x[0];
+      return "<tr><td><a href=\"" + url + "\"><code>" + esc(x[0].replace(/\/$/, "").split("/").pop().replace(/^\(\d{4}-\d{2}-\d{2}\)\s*/, "").replace(/\.md$/, "").replace(/-v\d+$/, "") + (isDir ? "/" : "")) + "</code></a></td><td>" + esc(x[1]) + "</td>" + (noVersion ? "" : "<td class=\"ver\"" + (isMd ? " data-path=\"" + esc(f.id + "/" + x[0]) + "\"" : "") + ">" + (isMd ? "..." : "—") + "</td>") + "</tr>";
     }).join(""); }
     var rows = groups.map(function (g) {
-      return "<h2>" + esc(g.title) + "</h2><div class=\"table-container\"><table class=\"table files\"><thead><tr><th>File</th><th>Purpose</th><th>Version</th></tr></thead><tbody>" + tableRows(g.files) + "</tbody></table></div>";
+      return "<h2>" + esc(g.title) + "</h2><div class=\"table-container\"><table class=\"table files\"><thead><tr><th>File</th><th>Purpose</th>" + (noVersion ? "" : "<th>Version</th>") + "</tr></thead><tbody>" + tableRows(g.files) + "</tbody></table></div>";
     }).join("");
 
     var s = document.createElement("section");
     s.id = f.id;
     s.innerHTML =
-      "<span class=\"badge tag\" data-variant=\"outline\">" + esc(f.week) + "</span>" +
       "<h1>" + esc(navLabel(f.id)) + "</h1>" +
       "<p class=\"sub\">" + esc(f.intro) + "</p>" +
       (rows || "<p class=\"sub\">No files yet.</p>") +
       "";
     main.appendChild(s);
+
+    // A folder entry with a third item gets its own page listing what is inside
+    groups.forEach(function (g) { g.files.forEach(function (x) {
+      if (!x[2]) return;
+      var dir = f.id + "/" + x[0];
+      var page = document.createElement("section");
+      page.id = dir.slice(0, -1);
+      page.setAttribute("data-page", f.id);
+      page.innerHTML =
+        "<div class=\"crumb\"><a href=\"#overview\">Overview</a> / <a href=\"#" + f.id + "\">" + esc(navLabel(f.id)) + "</a> / " + esc(x[0]) + "</div>" +
+        "<h1>" + esc(x[2].title) + "</h1>" +
+        "<p class=\"sub\">" + esc(x[1]) + "</p>" +
+        "<div class=\"table-container\"><table class=\"table files\"><thead><tr><th>Tên</th><th>Ngày phỏng vấn</th></tr></thead><tbody>" +
+        x[2].transcripts.map(function (t) {
+          return "<tr><td><a href=\"#" + dir + t[0] + ".md\"><code>" + esc(t[0]) + "</code></a></td><td>" + esc(t[1]) + "</td></tr>";
+        }).join("") +
+        "</tbody></table></div>";
+      main.appendChild(page);
+    }); });
   });
 
   /* ---------- Markdown viewer ---------- */
@@ -544,7 +573,7 @@
     var active;
     var sec = document.getElementById(id);
     if (sec && id !== "viewer") {
-      active = id;
+      active = sec.getAttribute("data-page") || id;
     } else if (/\.md$/.test(id) && !/\.\./.test(id)) {
       active = openDoc(id);
       sec = viewer;
@@ -562,6 +591,26 @@
     burger.setAttribute("aria-expanded", open);
     burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   }
+  /* ---------- Progress: follows the calendar ---------- */
+  // Monday of Week 1 (months count from 0, so 11 is December). Week 3 is 21-27/12/2026.
+  var PROJECT_START = new Date(2026, 11, 7);
+  var STATUS_LABEL = { done: "Done", doing: "In progress", todo: "Not started" };
+
+  function renderProgress(now) {
+    var day = function (d) { return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5; };
+    var week = Math.floor((day(now) - day(PROJECT_START)) / 7) + 1;
+    document.querySelectorAll(".ms-step").forEach(function (li, i) {
+      var status = i + 1 < week ? "done" : i + 1 === week ? "doing" : "todo";
+      li.setAttribute("data-status", status);
+      if (status === "doing") li.setAttribute("aria-current", "step");
+      else li.removeAttribute("aria-current");
+      li.querySelector(".ms-dot").textContent = status === "done" ? "✓" : "";
+      li.querySelector(".ms-wk").textContent = STATUS_LABEL[status];
+    });
+  }
+  renderProgress(new Date());
+  setInterval(function () { renderProgress(new Date()); }, 60 * 60 * 1000);
+
   burger.addEventListener("click", function () { setMenu(!nav.classList.contains("menu-open")); });
   nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
   window.addEventListener("hashchange", show);

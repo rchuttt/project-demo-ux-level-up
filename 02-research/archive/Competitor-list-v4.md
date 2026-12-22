@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** (2026-12-18) Competitor-list-v3.md
+**Depends on:** Competitor-list-v3.md
 
 **Created:** 18/12/2026
 
@@ -18,7 +18,7 @@
 
 **Phạm vi:** toàn cầu, tập trung vào app chuyên chia tiền nhóm. Việt Nam là nhóm thị trường tùy chọn (optional) trong báo cáo.
 
-**v4 khác v3:** theo skill mới, bỏ cột Tier (Deep/Watch) và dùng cột Group, không xếp hạng hay cắt danh sách. Danh sách đối thủ và số liệu xác minh giữ nguyên từ v3 (bảng xác minh đầy đủ với nền tảng, giá, lượng đánh giá, nguồn nằm trong `(2026-12-18) Competitor-list-v3.md`). Mục này thêm: nhóm được người dùng chọn phân tích sâu.
+**v4 khác v3:** theo skill mới, bỏ cột Tier (Deep/Watch) và dùng cột Group, không xếp hạng hay cắt danh sách. Danh sách đối thủ và số liệu xác minh giữ nguyên từ v3 (bảng xác minh đầy đủ với nền tảng, giá, lượng đánh giá, nguồn nằm trong `Competitor-list-v3.md`). Mục này thêm: nhóm được người dùng chọn phân tích sâu.
 
 **Nhóm được chọn phân tích sâu (người dùng quyết định 18/12/2026):**
 - **Direct (toàn cầu)**: toàn bộ 11 app, không giới hạn 5 app.

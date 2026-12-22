@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** [(2026-12-19) Research-plan-v2.md](../archive/%282026-12-19%29%20Research-plan-v2.md), [(2026-12-19) Interview-questions-v1.md](%282026-12-19%29%20Interview-questions-v1.md)
+**Depends on:** [Research-plan-v2.md](../archive/Research-plan-v2.md), [Interview-questions-v1.md](Interview-questions-v1.md)
 
 **Created:** 19/12/2026
 
@@ -36,7 +36,7 @@ Mục tiêu nghiên cứu không đổi trong và sau pilot.
 
 ## 3. Chuẩn bị
 
-- Bản [câu hỏi](%282026-12-19%29%20Interview-questions-v1.md) và [mẫu ghi chú](_template.md).
+- Bản [câu hỏi](Interview-questions-v1.md) và [mẫu ghi chú](_template.md).
 - Công cụ ghi âm đã thử (có tiếng, đủ dung lượng) và đồng hồ bấm giờ.
 - Vai: một người phỏng vấn, một người ghi chú. Nếu làm một mình, ghi âm.
 - Chọn trước vai người pilot (người giữ sổ hoặc thành viên) để dùng đúng phiên bản câu hỏi.
@@ -85,7 +85,7 @@ Mục tiêu nghiên cứu không đổi trong và sau pilot.
 1. Điền bảng bấm giờ và bảng kiểm tra trong vòng một ngày.
 2. Ghi các thay đổi vào bảng dưới.
 3. Sửa bộ câu hỏi thành version mới (`Interview-questions-v2`), không ghi đè v1. Nếu phần lớn thay đổi nhỏ và bạn đồng ý, có thể sửa tại chỗ.
-4. Xóa ghi âm pilot sau khi chép xong (tối đa 30 ngày), theo [data-rules.md](../../01-context/data-rules.md).
+4. Xóa ghi âm pilot sau khi chép xong (tối đa 30 ngày), theo [data-rules.md](../../standard/data-rules.md).
 
 | # | Vấn đề gặp | Câu hỏi hoặc phần bị ảnh hưởng | Thay đổi | Đã sửa? |
 |---|---|---|---|---|
@@ -100,4 +100,4 @@ Mục tiêu nghiên cứu không đổi trong và sau pilot.
 - [ ] Step card điền được trong lúc nghe.
 - [ ] Script đồng ý và ghi âm dùng được.
 - [ ] Bộ câu hỏi version mới đã lưu, hoặc đã xác nhận không cần sửa.
-- [ ] Mục "pilot" trong readiness check của [Interview-questions](%282026-12-19%29%20Interview-questions-v1.md) đã được cập nhật.
+- [ ] Mục "pilot" trong readiness check của [Interview-questions](Interview-questions-v1.md) đã được cập nhật.

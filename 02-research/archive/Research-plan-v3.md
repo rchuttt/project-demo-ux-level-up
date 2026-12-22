@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** [(2026-12-19) Research-plan-v2.md](%282026-12-19%29%20Research-plan-v2.md), [(2026-12-18) Competitor-findings-v4.md](competitors/%282026-12-18%29%20Competitor-findings-v4.md), [(2026-12-18) Competitor-evaluation-v3.md](competitors/%282026-12-18%29%20Competitor-evaluation-v3.md), [(2026-12-18) Competitor-list-v4.md](competitors/%282026-12-18%29%20Competitor-list-v4.md), [(2026-12-18) Competitor-research-report-v1.md](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), [assumptions.md](assumptions.md), [brief.md](../01-context/original/brief.md), [context.md](../01-context/original/context.md), [product-draft.md](../01-context/product-draft.md), [data-rules.md](../01-context/data-rules.md)
+**Depends on:** [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](competitors/Competitor-findings-v4.md), [Competitor-evaluation-v3.md](competitors/Competitor-evaluation-v3.md), [Competitor-list-v4.md](competitors/Competitor-list-v4.md), [Competitor-research-report-v1.md](competitors/Competitor-research-report-v1.md), [assumptions.md](assumptions.md), [brief.md](../01-context/original/brief.md), [context.md](../01-context/original/context.md), [product-draft.md](../01-context/product-draft.md), [data-rules.md](../../standard/data-rules.md)
 
 **Created:** 20/12/2026
 
@@ -32,7 +32,7 @@
 
 ### Research questions
 
-Competitor research chỉ cho giả thuyết từ review công khai, không phải bằng chứng ([báo cáo](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), mục 5). Cột "Giả định" trỏ về mã trong [assumptions.md](assumptions.md). Mỗi research question là một câu hỏi lớn; các câu hỏi nhỏ (hoàn cảnh, thời gian, số vòng nhắn, số lần chuyển, bỏ ở bước nào...) nằm ở interview questions.
+Competitor research chỉ cho giả thuyết từ review công khai, không phải bằng chứng ([báo cáo](competitors/Competitor-research-report-v1.md), mục 5). Cột "Giả định" trỏ về mã trong [assumptions.md](assumptions.md). Mỗi research question là một câu hỏi lớn; các câu hỏi nhỏ (hoàn cảnh, thời gian, số vòng nhắn, số lần chuyển, bỏ ở bước nào...) nằm ở interview questions.
 
 | # | Research question | Phase | Priority | Method | Deliverable data it feeds | Decision it informs | Competitor finding (hypothesis) | Giả định |
 |---|---|---|---|---|---|---|---|---|
@@ -224,7 +224,7 @@ Mọi mục trong phần này là gợi ý, cần xác nhận. Nhóm người d�
 
 Nếu chỉ có 1 ngày: làm heuristic evaluation và 2 buổi phỏng vấn, tổng hợp ghi "tạm thời".
 
-**Đồng ý và dữ liệu** (theo [data-rules.md](../01-context/data-rules.md)):
+**Đồng ý và dữ liệu** (theo [data-rules.md](../../standard/data-rules.md)):
 - Trước buổi, nói rõ: mục đích nghiên cứu; sẽ ghi chú và ghi âm, xin phép trước; quyền bỏ qua câu hỏi hoặc dừng bất cứ lúc nào; ghi chú đã ẩn danh có thể được xử lý bằng công cụ AI.
 - Không thu thập tên thật, số điện thoại, số tài khoản, tên ngân hàng hoặc ví, địa chỉ, ảnh khuôn mặt. Khi nhắc người khác trong nhóm, ghi "bạn A", "đồng nghiệp B".
 - Khi cần cho xem ví dụ, dùng dữ liệu bịa. Không chụp hoặc quay sổ chi tiêu, tin nhắn hay màn hình thật.

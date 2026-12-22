@@ -7,9 +7,9 @@ description: Compare competitors' products on features, pricing and customer rev
 
 **Type:** Rules
 
-**Version:** v3
+**Version:** v4
 
-**Last Updated:** 20/12/2026
+**Last Updated:** 22/12/2026
 
 ---
 
@@ -69,7 +69,7 @@ Raw reviews are stored so every count and quote can be checked, and kept small s
 
 **Reading and counting**
 - Read each sample once to write `Review-coding-vN.md`. Afterwards use only `Review-coding-vN.md` and the script; reopen raw files only when the user asks or to verify one quote.
-- Count with `python3 .claude/skills/evaluating-competitors-products/scripts/count_themes.py "02-research/competitors/(YYYY-MM-DD) Review-coding-vN.md"`. It prints distinct-review counts per factor, sentiment and specific feature, for each source and stratum.
+- Count with `python3 .claude/skills/evaluating-competitors-products/scripts/count_themes.py "02-research/competitors/Review-coding-vN.md"`. It prints distinct-review counts per factor, sentiment and specific feature, for each source and stratum.
 - Cite review IDs next to quotes, e.g. `"…" (tricount-appstore#R014)`.
 
 ## Output
@@ -136,7 +136,7 @@ Each cell, in order: a sentiment sentence, main themes with counts (one per line
 
 ## Saving
 
-Save to `02-research/competitors/(YYYY-MM-DD) Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `(YYYY-MM-DD) Review-coding-vN.md` (same date and version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `(YYYY-MM-DD) Competitor-evaluation-vN.md` (today's date, next free version number); never overwrite an existing file unless the user says to, see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
+Save to `02-research/competitors/Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `Review-coding-vN.md` (same version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `Competitor-evaluation-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
 
 ## Rules
 

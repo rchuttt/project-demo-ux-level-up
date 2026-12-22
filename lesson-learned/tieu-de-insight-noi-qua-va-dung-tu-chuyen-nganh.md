@@ -10,7 +10,7 @@
 
 ## Chuyện gì đã xảy ra
 
-Trong `02-research/competitors/(2026-12-18) Competitor-research-report-v1.md`, AI đặt tiêu đề Insight 1: "Các app chuyên chia tiền nhóm giống nhau ở phần lõi, nên phần lõi chỉ là mức vào cửa". Người dùng đọc không hiểu câu này.
+Trong `02-research/competitors/Competitor-research-report-v1.md`, AI đặt tiêu đề Insight 1: "Các app chuyên chia tiền nhóm giống nhau ở phần lõi, nên phần lõi chỉ là mức vào cửa". Người dùng đọc không hiểu câu này.
 
 ## Vì sao khó hiểu
 
@@ -30,4 +30,4 @@ Trong `02-research/competitors/(2026-12-18) Competitor-research-report-v1.md`, A
 
 ## Áp dụng cho
 
-Mọi tiêu đề insight và câu kết luận trong `competitor-research-report`, `competitor-findings` và `evaluating-competitors-products`. Xem thêm [2026-12-15-viet-kho-hieu-trong-md.md](2026-12-15-viet-kho-hieu-trong-md.md).
+Mọi tiêu đề insight và câu kết luận trong `competitor-research-report`, `competitor-findings` và `evaluating-competitors-products`. Xem thêm [viet-kho-hieu-trong-md.md](viet-kho-hieu-trong-md.md).

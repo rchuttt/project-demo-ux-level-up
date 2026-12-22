@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** [(2026-12-20) Research-plan-v3.md](archive/%282026-12-20%29%20Research-plan-v3.md), [assumptions.md](assumptions.md)
+**Depends on:** [Research-plan-v3.md](archive/Research-plan-v3.md), [assumptions.md](assumptions.md)
 
 **Created:** 20/12/2026
 
@@ -40,10 +40,10 @@ Mỗi câu phục vụ ít nhất một giả định High trong [assumptions.md
 
 ## 3. Methodology
 
-- **Phỏng vấn (chính):** mỗi buổi khoảng 45 đến 60 phút, nhờ người tham gia kể lại chuyến đi gần nhất theo thứ tự thời gian (trước, trong, sau chuyến). Có ghi âm nếu được đồng ý, ghi chú ẩn danh (S01, S02...). Câu hỏi cụ thể xem [Interview questions](interviews/(2026-12-20) Interview-questions-v3.md).
+- **Phỏng vấn (chính):** mỗi buổi khoảng 45 đến 60 phút, nhờ người tham gia kể lại chuyến đi gần nhất theo thứ tự thời gian (trước, trong, sau chuyến). Có ghi âm nếu được đồng ý, ghi chú ẩn danh (S01, S02...). Câu hỏi cụ thể xem [Interview questions](interviews/Interview-questions-v3.md).
 - **Dùng thử app có sẵn (bổ sung):** tự dùng thử 3 đến 4 app chia tiền trên điện thoại (cần xác nhận: Spliit, Kittysplit, Settle Up, Splitwise), khoảng 2 đến 3 giờ. Xem app làm gì với nợ chéo, ai thấy gì, mất mạng, và có dùng được qua link không cần cài. Chỉ cho "có tín hiệu từ dùng thử", không kết luận Đúng hoặc Sai.
 - **Chưa làm lượt này:** usability test (cần prototype), survey, quan sát một chuyến thật. Các giả định cần những cách này (tốc độ ghi "vài giây", niềm tin vào số cuối) giữ trạng thái "chưa kiểm tra".
-- **Dữ liệu:** không thu thập tên thật, số điện thoại, số tài khoản; ví dụ dùng số liệu bịa (theo [data-rules.md](../01-context/data-rules.md)).
+- **Dữ liệu:** không thu thập tên thật, số điện thoại, số tài khoản; ví dụ dùng số liệu bịa (theo [data-rules.md](../standard/data-rules.md)).
 
 ## 4. Who
 

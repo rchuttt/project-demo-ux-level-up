@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** [(2026-12-19) Interview-questions-v1.md](%282026-12-19%29%20Interview-questions-v1.md), [(2026-12-19) Research-plan-v2.md](%282026-12-19%29%20Research-plan-v2.md), [(2026-12-18) Competitor-findings-v4.md](../competitors/%282026-12-18%29%20Competitor-findings-v4.md)
+**Depends on:** [Interview-questions-v1.md](Interview-questions-v1.md), [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](../competitors/Competitor-findings-v4.md)
 
 **Created:** 19/12/2026
 
@@ -159,4 +159,4 @@ Cắt theo thứ tự này nếu hết giờ (cắt từ trên xuống):
 - [x] Mỗi câu một chủ đề, có cột "Bỏ qua nếu" để không hỏi lại điều người tham gia đã trả lời
 - [ ] Chưa pilot lại với bản v2. Cần chạy, bấm giờ và kiểm tra step card điền được
 - [ ] Chưa xác nhận: số người và vai tham gia (xem research plan, mục 4); phần demonstration tùy chọn
-- [ ] [Pilot-plan-v1](../interviews/%282026-12-19%29%20Pilot-plan-v1.md) còn bảng thời gian theo Q1 đến Q18 của v1, cần cập nhật theo v2
+- [ ] [Pilot-plan-v1](../interviews/Pilot-plan-v1.md) còn bảng thời gian theo Q1 đến Q18 của v1, cần cập nhật theo v2

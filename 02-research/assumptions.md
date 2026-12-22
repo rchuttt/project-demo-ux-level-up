@@ -6,7 +6,7 @@
 
 **Written by:** AI
 
-**Depends on:** 01-context/original/context.md, 01-context/original/brief.md, [(2026-12-18) Competitor-research-report-v1.md](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), [(2026-12-18) Competitor-findings-v4.md](archive/%282026-12-18%29%20Competitor-findings-v4.md), [(2026-12-18) Competitor-evaluation-v3.md](archive/%282026-12-18%29%20Competitor-evaluation-v3.md)
+**Depends on:** 01-context/original/context.md, 01-context/original/brief.md, [Competitor-research-report-v1.md](competitors/Competitor-research-report-v1.md), [Competitor-findings-v4.md](archive/Competitor-findings-v4.md), [Competitor-evaluation-v3.md](archive/Competitor-evaluation-v3.md)
 
 **Created:** 12/12/2026
 
@@ -81,17 +81,17 @@ Câu hỏi để chấm: nếu giả định này sai thì điều gì phải đ
 
 ## Giả định mới từ competitor research
 
-Đề xuất từ [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), mục 5.2 (mã N1 đến N5 trong report). Tín hiệu lấy từ review công khai của app chia tiền nhóm, chưa phải bằng chứng từ người dùng của project, nên điểm Bằng chứng là 2. Report chỉ ghi số lượng review, không có câu trích nguyên văn, nên cột Quote để trống.
+Đề xuất từ [Competitor research report](competitors/Competitor-research-report-v1.md), mục 5.2 (mã N1 đến N5 trong report). Tín hiệu lấy từ review công khai của app chia tiền nhóm, chưa phải bằng chứng từ người dùng của project, nên điểm Bằng chứng là 2. Report chỉ ghi số lượng review, không có câu trích nguyên văn, nên cột Quote để trống.
 
 | # | Giả định | Impact | Bằng chứng | Priority | Nguồn giả định | Quote từ tài liệu gốc | Phương pháp / cách kiểm tra |
 |---|---|---|---|---|---|---|---|
-| A15 | Nhóm trả nhau bằng tiền mặt hoặc chuyển khoản ngoài app, nên cần ghi "đã trả" mà không đi qua thanh toán trong app | 2 | 2 | Medium (4) | [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), N1: Splitser 4/20 review, Splitwise 2/40 | Chưa có quote | Phỏng vấn: hỏi trả nhau bằng cách nào, có nhờ app thanh toán không |
-| A16 | Người dùng sẽ bỏ app khi bị giới hạn ghi chi tiêu và chuyển sang app miễn phí | 1 | 2 | Low (3) | [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), N2: Splitwise 6/40 review Google Play Mỹ, 19/60 review Trustpilot | Chưa có quote | Phỏng vấn: có từng bỏ app vì giới hạn hoặc quảng cáo không; chỉ hỏi với người đã dùng app chia tiền |
-| A17 | Người dùng thích trả một lần cho cả nhóm hơn thuê bao | 1 | 2 | Low (3) | [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), N3: review của Splid, Kittysplit, Settle Up | Chưa có quote | Phỏng vấn hoặc survey ngắn về mức sẵn lòng trả và cách trả; có thể để sau khi chốt hướng sản phẩm |
-| A18 | Nhóm muốn kiểm soát ai được sửa hoặc xóa khoản đã ghi (có thể chỉ người ghi hoặc người giữ sổ) | 2 | 2 | Medium (4) | [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), N4: 6 review ở 4 đối thủ chê cả quá mở lẫn khóa quá chặt | Chưa có quote | Phỏng vấn tình huống: có từng ghi sai hoặc bị sửa khoản không, ai nên được sửa; concept test các mức quyền |
-| A19 | Người dùng chỉ tin số cuối khi xem được vì sao mình phải trả cho người đó | 3 | 2 | High (5) | [Competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md), N5: Tricount 3/17 và Splitwise 4/40 review nói số sai gây nghi ngờ | Chưa có quote | Phỏng vấn: có từng nghi ngờ số tiền phải trả không, làm gì để kiểm lại; usability test màn chi tiết khoản nợ |
+| A15 | Nhóm trả nhau bằng tiền mặt hoặc chuyển khoản ngoài app, nên cần ghi "đã trả" mà không đi qua thanh toán trong app | 2 | 2 | Medium (4) | [Competitor research report](competitors/Competitor-research-report-v1.md), N1: Splitser 4/20 review, Splitwise 2/40 | Chưa có quote | Phỏng vấn: hỏi trả nhau bằng cách nào, có nhờ app thanh toán không |
+| A16 | Người dùng sẽ bỏ app khi bị giới hạn ghi chi tiêu và chuyển sang app miễn phí | 1 | 2 | Low (3) | [Competitor research report](competitors/Competitor-research-report-v1.md), N2: Splitwise 6/40 review Google Play Mỹ, 19/60 review Trustpilot | Chưa có quote | Phỏng vấn: có từng bỏ app vì giới hạn hoặc quảng cáo không; chỉ hỏi với người đã dùng app chia tiền |
+| A17 | Người dùng thích trả một lần cho cả nhóm hơn thuê bao | 1 | 2 | Low (3) | [Competitor research report](competitors/Competitor-research-report-v1.md), N3: review của Splid, Kittysplit, Settle Up | Chưa có quote | Phỏng vấn hoặc survey ngắn về mức sẵn lòng trả và cách trả; có thể để sau khi chốt hướng sản phẩm |
+| A18 | Nhóm muốn kiểm soát ai được sửa hoặc xóa khoản đã ghi (có thể chỉ người ghi hoặc người giữ sổ) | 2 | 2 | Medium (4) | [Competitor research report](competitors/Competitor-research-report-v1.md), N4: 6 review ở 4 đối thủ chê cả quá mở lẫn khóa quá chặt | Chưa có quote | Phỏng vấn tình huống: có từng ghi sai hoặc bị sửa khoản không, ai nên được sửa; concept test các mức quyền |
+| A19 | Người dùng chỉ tin số cuối khi xem được vì sao mình phải trả cho người đó | 3 | 2 | High (5) | [Competitor research report](competitors/Competitor-research-report-v1.md), N5: Tricount 3/17 và Splitwise 4/40 review nói số sai gây nghi ngờ | Chưa có quote | Phỏng vấn: có từng nghi ngờ số tiền phải trả không, làm gì để kiểm lại; usability test màn chi tiết khoản nợ |
 
-Nguồn giả định: [context.md](../01-context/original/context.md) / [brief.md](../01-context/original/brief.md) / [competitor research report](competitors/%282026-12-18%29%20Competitor-research-report-v1.md).
+Nguồn giả định: [context.md](../01-context/original/context.md) / [brief.md](../01-context/original/brief.md) / [competitor research report](competitors/Competitor-research-report-v1.md).
 
 ## Bảng priority để nghiên cứu trước
 

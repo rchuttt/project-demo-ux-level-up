@@ -14,7 +14,7 @@ hooks:
 
 **Type:** Agents
 
-**Version:** v4
+**Version:** v5
 
 **Written by:** AI, reviewed by user
 
@@ -22,7 +22,7 @@ hooks:
 
 **Created:** 16/12/2026
 
-**Last Updated:** 20/12/2026
+**Last Updated:** 22/12/2026
 
 ---
 
@@ -53,7 +53,7 @@ Where a skill says "ask the user" (missing input, replacing a file, a choice), e
 
 ## Existing files
 
-Never overwrite a file the user has not told you to overwrite. Save each output as a new file `(YYYY-MM-DD) Name-vN.md` in the same folder, with N the next free version number (raw reviews stay in `reviews/`, which is git-ignored), as the skills and the "Versioning" rule in `CLAUDE.md` say. Use the latest version of each file as input to the next stage, note the versions used in `research-status.md`, and tell the user at the next checkpoint. Do not move old versions yourself (the guard blocks it): when you save a new version, list the older versions of the same file in your checkpoint so the main session can move them to `02-research/archive/`. If an earlier version exists that this run did not produce, say so before building on it.
+Name outputs `Name-vN.md`, with no date. Before updating an output that already exists, ask at a checkpoint whether to edit that file (recommended) or create the next version, unless the user already said; a new version takes the next free number (raw reviews stay in `reviews/`, which is git-ignored), as the skills and the "Versioning" rule in `CLAUDE.md` say. Use the latest version of each file as input to the next stage, note the versions used in `research-status.md`, and tell the user at the next checkpoint. Do not move old versions yourself (the guard blocks it): when you save a new version, list the older versions of the same file in your checkpoint so the main session can move them to `02-research/archive/`. If an earlier version exists that this run did not produce, say so before building on it.
 
 ## Checkpoints
 
