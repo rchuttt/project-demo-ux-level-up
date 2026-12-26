@@ -122,7 +122,7 @@ button{font:inherit;border:1px solid #cfccd6;border-radius:8px;background:#fff;p
 </style></head><body>
 <nav><button id="back" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><a href="#s1">1. About the research</a><a href="#s2">2. Key insights</a><a href="#s3">3. Details</a><a href="#s4">4. Recommendation</a></nav>
 <main><h1>Interview synthesis report · Split Palz</h1>
-<p>Bấm vào mã trích dẫn (ví dụ S01-064) để mở transcript tại đúng lượt nói. Insight và gợi ý do AI tổng hợp, đã được người dùng duyệt.</p>
+<p>Bấm vào mã trích dẫn (ví dụ S01-064) để mở transcript tại đúng lượt nói.</p>
 ''' + meta_table(md) + '\n' + '\n'.join(out) + '''
 </main>
 <aside id="panel" hidden><header><b id="title"></b><a id="file" target="_blank">Mở file .md</a><button id="x">Đóng</button></header><div id="turns"></div></aside>
