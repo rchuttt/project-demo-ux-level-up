@@ -81,7 +81,7 @@ small{color:#85818e}
 <div class="top"><button id="back" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><h1>Interview themes · S01–S08</h1>
 <input id="q" type="search" placeholder="Tìm trong quote hoặc mã (S03-012)">
 <button id="open">Mở tất cả</button><button id="close">Đóng tất cả</button></div>
-<p class="desc">Quote là lời người tham gia, nguyên văn theo file transcript. Tên nhóm, tóm tắt và cách xếp nhóm do AI làm, đã được người dùng duyệt. Một quote có thể nằm ở nhiều nhóm.</p>
+<p class="desc">Quote là lời người tham gia, nguyên văn theo file transcript. Một quote có thể nằm ở nhiều nhóm.</p>
 '''+meta_table(md)+'''
 '''+'\n'.join(out)+'''
 <script>
