@@ -2,9 +2,9 @@
 
 **Type:** Lessons
 
-**Version:** v1
+**Version:** v2
 
-**Last Updated:** 19/12/2026
+**Last Updated:** 23/12/2026
 
 ---
 
@@ -34,8 +34,7 @@ Khi chuyển bản gỡ băng phỏng vấn (S01) từ Notion sang file `.md`, b
    - bỏ tiếng đệm đứng một mình và tên người (ẩn danh).
 3. **Chỗ không chắc thì đánh dấu `[?]`,** không tự chọn một nghĩa.
 4. **Không thêm thông tin không có trong bản gốc** vào phần metadata. Chỉ ghi điều chính transcript nói, hoặc ghi "chưa có dữ liệu".
-5. **Để trống phần phân tích** ("Hành vi quan sát được", "Điều bất ngờ") cho tới bước phân tích, ghi "Chưa điền".
-6. **Rà trước khi báo xong:** đối chiếu thứ tự các đoạn và số lượt hỏi–đáp với file gốc. Khi báo cáo cho người dùng, nói rõ chỗ nào còn khác nguyên bản.
+5. **Rà trước khi báo xong:** đối chiếu thứ tự các đoạn và số lượt hỏi–đáp với file gốc. Khi báo cáo cho người dùng, nói rõ chỗ nào còn khác nguyên bản.
 
 ## Áp dụng cho
 

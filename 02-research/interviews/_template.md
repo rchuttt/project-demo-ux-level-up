@@ -10,7 +10,7 @@
 
 **Created:** 12/12/2026
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 23/12/2026
 
 ---
 
@@ -22,7 +22,3 @@
 
 ## Ghi chú gốc
 <!-- Trích dẫn nguyên văn khi có thể. Đánh dấu bằng dấu ">" -->
-
-## Hành vi quan sát được
-
-## Điều bất ngờ

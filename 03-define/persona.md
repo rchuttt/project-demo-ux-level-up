@@ -10,11 +10,11 @@
 
 **Created:** 12/12/2026
 
-**Last Updated:** 18/12/2026
+**Last Updated:** 26/12/2026
 
 ---
 
-> Dựa trên insight trong `02-research/insights.md`, không bịa.
+> Dựa trên insight trong `02-research/interviews/Interview-insights-v1.md`, không bịa.
 
 ## Tên và bối cảnh
 

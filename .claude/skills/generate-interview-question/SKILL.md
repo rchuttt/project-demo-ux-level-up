@@ -7,9 +7,9 @@ description: Generate the interview script and the concrete questions asked to p
 
 **Type:** Skills
 
-**Version:** v3
+**Version:** v4
 
-**Last Updated:** 22/12/2026
+**Last Updated:** 26/12/2026
 
 ---
 
@@ -17,7 +17,7 @@ Turns the *research questions* in the research plan (what the team wants to lear
 
 ## Inputs
 
-Latest versions in `02-research/` unless the user names others:
+Latest versions in `02-research/interviews/` unless the user names others:
 
 - `Research-plan-vN.md` (required): research questions, researched activity, phases, roles, interview flow and timing, consent and anonymization plan. If missing, stop and suggest running `user-interview-preparation` first.
 - `Competitor-findings-vN.md` (optional), as hypotheses only.
@@ -101,7 +101,7 @@ One `.md` file in the user's language:
 
 ## Saving
 
-Save to `02-research/Interview-questions-vN.md` with the project file header (`# Interview questions`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Research-plan-vN.md` (exact name used), `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
+Save to `02-research/interviews/Interview-questions-vN.md` with the project file header (`# Interview questions`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Research-plan-vN.md` (exact name used), `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
 
 ## Rules
 
