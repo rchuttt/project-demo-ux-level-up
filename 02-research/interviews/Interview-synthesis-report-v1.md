@@ -255,7 +255,7 @@ Insight statement dùng lại cách nói của người tham gia, ghép và rút
 
 | Ưu tiên | Gợi ý cho sản phẩm | Dựa trên | Cần kiểm chứng |
 |---|---|---|---|
-| 1 | Tự cộng và chia từ các khoản đã nhập, không cần công thức; mỗi khoản chỉ nhập một lần | I1 (High) | Người không giỏi tính có tự chốt được một chuyến không |
+| 1 | Tự cộng và chia từ các khoản đã nhập, không cần phải nhập công thức tính toán; mỗi khoản chỉ nhập một lần | I1 (High) | Người không giỏi tính có tự chốt được một chuyến không |
 | 1 | Bấm vào số phải trả thì thấy từng khoản và cách tính | I2 (Medium) | Người xem có hiểu cách tính khi nhiều người cùng ứng |
 | 1 | Ai trong nhóm cũng ghi được khoản mình trả | I4 (Medium) | Cả nhóm có chịu ghi hay vẫn dồn cho một người |
 | 2 | Đánh dấu đã trả hay chưa | I3 (Medium) | Trạng thái này do ai cập nhật, có đúng thực tế không |
