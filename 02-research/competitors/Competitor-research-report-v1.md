@@ -4,13 +4,13 @@
 
 **Version:** v1
 
-**Written by:** AI
+**Written by:** AI, reviewed by user
 
 **Depends on:** [Competitor-list-v4.md](Competitor-list-v4.md), [Competitor-evaluation-v3.md](Competitor-evaluation-v3.md), [Competitor-findings-v4.md](Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md)
 
 **Created:** 18/12/2026
 
-**Last Updated:** 19/12/2026
+**Last Updated:** 26/12/2026
 
 ---
 

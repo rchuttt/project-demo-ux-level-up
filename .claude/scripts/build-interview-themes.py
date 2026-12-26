@@ -1,5 +1,12 @@
 import re, html
 md=open('02-research/interviews/Interview-themes-v1.md').read()
+# bảng metadata lấy từ phần đầu file .md (trước dòng ---)
+def meta_table(md):
+    out=''
+    for k,v in re.findall(r'^\*\*([^*:]+):\*\* (.*)$',md.split('\n---\n',1)[0],re.M):
+        v=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',v)   # bỏ link markdown, giữ chữ
+        out+='<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>'
+    return '<table class="meta"><tbody>'+out+'</tbody></table>'
 themes=[]; cur=None; grp=None
 for l in md.split('\n'):
     if l.startswith('## '):
@@ -66,12 +73,16 @@ small{color:#85818e}
 .board.wrap .col header,.board.wrap .sum{display:none}
 .board.wrap .notes{display:block;columns:280px;column-gap:16px}
 .board.wrap .note{break-inside:avoid;margin-bottom:16px;min-height:0;background:#fffbd1}
+.meta{width:auto;max-width:100%;border-collapse:collapse;font-size:13px;margin:0 20px 16px}
+.meta th,.meta td{border:1px solid #e1e6ea;padding:4px 10px;text-align:left;vertical-align:top;background:#fff}
+.meta th{background:#f7fafc;font-weight:600;white-space:nowrap}
 [hidden]{display:none!important}
 </style></head><body>
-<div class="top"><h1>Interview themes · S01–S08</h1>
+<div class="top"><button id="back" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><h1>Interview themes · S01–S08</h1>
 <input id="q" type="search" placeholder="Tìm trong quote hoặc mã (S03-012)">
 <button id="open">Mở tất cả</button><button id="close">Đóng tất cả</button></div>
-<p class="desc">Quote là lời người tham gia, nguyên văn theo file transcript. Tên nhóm, tóm tắt và cách xếp nhóm do AI làm, chưa được duyệt. Một quote có thể nằm ở nhiều nhóm.</p>
+<p class="desc">Quote là lời người tham gia, nguyên văn theo file transcript. Tên nhóm, tóm tắt và cách xếp nhóm do AI làm, đã được người dùng duyệt. Một quote có thể nằm ở nhiều nhóm.</p>
+'''+meta_table(md)+'''
 '''+'\n'.join(out)+'''
 <script>
 const themes=[...document.querySelectorAll('.theme')];

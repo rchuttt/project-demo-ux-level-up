@@ -4,7 +4,7 @@
 
 **Version:** v4
 
-**Written by:** AI
+**Written by:** AI, reviewed by user
 
 **Depends on:** [Research-plan-v3.md](../archive/Research-plan-v3.md), [assumptions.md](../assumptions.md)
 

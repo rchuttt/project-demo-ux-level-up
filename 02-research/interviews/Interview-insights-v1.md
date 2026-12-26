@@ -4,7 +4,7 @@
 
 **Version:** v1
 
-**Written by:** AI
+**Written by:** AI, reviewed by user
 
 **Depends on:** Interview-synthesis-report-v1.md, S01.md, S02.md, S03.md, S04.md, S05.md, S06.md, S07.md, S08.md
 
@@ -21,7 +21,7 @@
 - **Insight statement** dùng lại cách nói của người tham gia, không phải trích dẫn nguyên văn. Quote trong bảng là trọn một lượt nói, nguyên văn theo transcript.
 - **Loại quote:** *Ủng hộ* (nói ra khó khăn hoặc nhu cầu) được tính vào số người; *Ngược lại* cho thấy điều trái với insight; *Bối cảnh* (kể cách làm, có liên quan) không được tính.
 - **Evidence strength** theo số người trong 8 người nói ra khó khăn hoặc nhu cầu: High từ 6, Medium 3–5, Weak 1–2.
-- **Severity** là mức ảnh hưởng tới người gặp: Cao (mất nhiều công hoặc bỏ công cụ), Trung bình (chậm, khó xử, phải làm lại), Thấp (bất tiện nhỏ hoặc mới là lo ngại). Đây là đánh giá của AI, chưa được duyệt.
+- **Severity** là mức ảnh hưởng tới người gặp: Cao (mất nhiều công hoặc bỏ công cụ), Trung bình (chậm, khó xử, phải làm lại), Thấp (bất tiện nhỏ hoặc mới là lo ngại). Đây là đánh giá của AI, đã được người dùng duyệt.
 - **Giới hạn chung:** bản gỡ băng chưa đối chiếu với ghi âm; mẫu 8 người; một số chuyến nằm ngoài tiêu chí 4–8 người; S05 từ lượt 043 được nghe kể lại buổi S04.
 
 ## Tổng quan

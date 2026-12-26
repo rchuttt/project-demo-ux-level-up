@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:#fff;color:#1c1b22;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e6e4ea;padding:12px 24px;display:flex;gap:6px 20px;flex-wrap:wrap;font-size:14px}
+nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e6e4ea;padding:12px 24px;display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;font-size:14px}
 a{color:#1d5fbf;text-decoration:none}a:hover{text-decoration:underline}
 main{max-width:980px;margin:0 auto;padding:8px 24px 80px}
 h1{font-size:26px;margin:20px 0 0}h2{font-size:20px;margin:36px 0 12px;padding-bottom:6px;border-bottom:3px solid #ffcf7a}
@@ -33,10 +33,14 @@ button{font:inherit;border:1px solid #cfccd6;border-radius:8px;background:#fff;p
 .t.pv{color:#77737f}
 .t span{flex:none;width:64px;font:12px/1.9 ui-monospace,Menlo,monospace}
 .t.on{background:#fff07a;color:#1c1b22}
+.meta{width:auto;max-width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
+.meta th,.meta td{border:1px solid #e1e6ea;padding:4px 10px;text-align:left;vertical-align:top;background:#fff}
+.meta th{background:#f7fafc;font-weight:600;white-space:nowrap}
 </style></head><body>
-<nav><a href="#s1">1. About the research</a><a href="#s2">2. Key insights</a><a href="#s3">3. Details</a><a href="#s4">4. Recommendation</a></nav>
+<nav><button id="back" type="button" onclick="history.length>1?history.back():location.href='../../index.html'">← Back</button><a href="#s1">1. About the research</a><a href="#s2">2. Key insights</a><a href="#s3">3. Details</a><a href="#s4">4. Recommendation</a></nav>
 <main><h1>Interview synthesis report · Split Palz</h1>
-<p>Bấm vào mã trích dẫn (ví dụ S01-064) để mở transcript tại đúng lượt nói. Insight và gợi ý do AI tổng hợp, chưa được duyệt.</p>
+<p>Bấm vào mã trích dẫn (ví dụ S01-064) để mở transcript tại đúng lượt nói. Insight và gợi ý do AI tổng hợp, đã được người dùng duyệt.</p>
+<table class="meta"><tbody><tr><th>Type</th><td>Wiki</td></tr><tr><th>Version</th><td>v1</td></tr><tr><th>Written by</th><td>AI, reviewed by user</td></tr><tr><th>Depends on</th><td>Interview-themes-v1.md, Research-plan-v4.md, S01.md, S02.md, S03.md, S04.md, S05.md, S06.md, S07.md, S08.md</td></tr><tr><th>Created</th><td>26/12/2026</td></tr><tr><th>Sources</th><td>S01, S02, S03, S04, S05, S06, S07, S08</td></tr><tr><th>Last Updated</th><td>26/12/2026</td></tr></tbody></table>
 <h2 id="s1">1. About the interview research</h2>
 <p><b>Goal:</b> Hiểu cách nhóm bạn đi chơi vài ngày đang ghi, tính và chốt tiền, từ lúc ứng tiền đến lúc chuyển xong: làm gì, vì sao, chỗ nào khó, muốn khác điều gì.</p>
 <p><b>Objectives:</b></p>

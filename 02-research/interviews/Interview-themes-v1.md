@@ -4,7 +4,7 @@
 
 **Version:** v1
 
-**Written by:** AI
+**Written by:** AI, reviewed by user
 
 **Depends on:** [S01.md](transcipt/S01.md), [S02.md](transcipt/S02.md), [S03.md](transcipt/S03.md), [S04.md](transcipt/S04.md), [S05.md](transcipt/S05.md), [S06.md](transcipt/S06.md), [S07.md](transcipt/S07.md), [S08.md](transcipt/S08.md), [Research-plan-v4.md](Research-plan-v4.md)
 
@@ -21,7 +21,7 @@
 > - Một lượt nói về nhiều chuyện thì xuất hiện ở nhiều chủ đề.
 > - Lượt đáp ngắn không mang thông tin (chào hỏi, "Ok", "Dạ", "Đúng rồi"…) và lượt nói về thủ tục buổi phỏng vấn không được liệt kê. Xem trong file transcript.
 > - Nhóm theo hành vi cụ thể và theo công cụ; mã nguồn trong tóm tắt chỉ người có lượt nói trong nhóm.
-> - Việc xếp lượt vào chủ đề, chia nhóm nhỏ và viết tóm tắt là của AI, chưa được duyệt. Tóm tắt không phải lời người tham gia, không dùng làm trích dẫn.
+> - Việc xếp lượt vào chủ đề, chia nhóm nhỏ và viết tóm tắt là của AI, đã được người dùng duyệt. Tóm tắt không phải lời người tham gia, không dùng làm trích dẫn.
 > - Trong một chủ đề, một lượt nói nhiều ý có thể nằm ở nhiều nhóm nhỏ.
 > - Nguyên văn ở đây là nguyên văn **của file transcript**. S01 và S03 đã được AI sửa lỗi nhận dạng giọng nói ở mức từ. Chưa file nào đối chiếu với ghi âm.
 > - S05: từ lượt 043, người phỏng vấn kể lại nội dung buổi S04, nên các lượt sau đó có thể bị ảnh hưởng.

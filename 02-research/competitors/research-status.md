@@ -4,13 +4,13 @@
 
 **Version:** v1
 
-**Written by:** AI
+**Written by:** AI, reviewed by user
 
 **Depends on:** None
 
 **Created:** 18/12/2026
 
-**Last Updated:** 19/12/2026
+**Last Updated:** 26/12/2026
 
 ---
 
