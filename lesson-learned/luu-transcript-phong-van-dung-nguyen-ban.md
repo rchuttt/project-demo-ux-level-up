@@ -1,10 +1,10 @@
 # Lưu transcript phỏng vấn phải đúng nguyên bản
 
-**Type:** Lessons
-
-**Version:** v2
-
-**Last Updated:** 23/12/2026
+| Field | Value |
+|---|---|
+| Type | Lessons |
+| Version | v2 |
+| Last Updated | 23/12/2026 |
 
 ---
 

@@ -3,10 +3,10 @@ md=open('02-research/interviews/Interview-themes-v1.md').read()
 # bảng metadata lấy từ phần đầu file .md (trước dòng ---)
 def meta_table(md):
     out=''
-    for k,v in re.findall(r'^\*\*([^*:]+):\*\* (.*)$',md.split('\n---\n',1)[0],re.M):
+    for k,v in re.findall(r'^\| (Type|Version|Written by|Depends on|Created|Sources|Last Updated) \| (.*) \|$',md.split('\n---\n',1)[0],re.M):
         v=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',v)   # bỏ link markdown, giữ chữ
         out+='<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>'
-    return '<table class="meta"><tbody>'+out+'</tbody></table>'
+    return '<div class="table-wrap meta"><table class="table"><tbody>'+out+'</tbody></table></div>'
 themes=[]; cur=None; grp=None
 for l in md.split('\n'):
     if l.startswith('## '):
@@ -42,48 +42,22 @@ for i,t in enumerate(themes):
 page='''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Interview themes</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basecoat-css@1.4.7/dist/basecoat.cdn.min.css">
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#fff;color:#1c1b22;font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #e6e4ea;padding:12px 20px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
-h1{font-size:18px;margin:0 auto 0 0}
-input,button{font:inherit;border:1px solid #cfccd6;border-radius:8px;background:#fff;padding:6px 12px}
-input{width:280px;max-width:100%}
-button{cursor:pointer}
-.note{margin:0;padding:10px 20px;color:#66636f;font-size:13px}
-.theme{margin:0 20px 12px;border:1px solid #e6e4ea;border-radius:12px;background:#f7fafc}
-.theme>summary{cursor:pointer;padding:12px 16px;font-size:16px;font-weight:700;background:#ffcf7a;border-radius:12px}
-.theme[open]>summary{border-radius:12px 12px 0 0}
-.theme>summary small{font-weight:400;color:#5c4a22;margin-left:10px;font-size:13px}
-.desc{margin:0;padding:10px 20px;color:#66636f;font-size:13px}
-.board{display:grid;grid-auto-flow:column;grid-auto-columns:300px;grid-template-rows:auto auto auto;column-gap:20px;justify-content:start;overflow-x:auto;padding:16px 16px 20px}
-.col{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:12px;min-width:0}
-.col header{background:#9fe3f5;border-radius:2px;padding:14px;box-shadow:0 6px 10px -6px rgba(30,30,50,.35)}
-h3{font-size:15px;line-height:1.35;margin:0}
-.sum{display:flex;flex-direction:column;justify-content:space-between;gap:8px;background:#fff;border:1px solid #e1e6ea;border-radius:6px;padding:10px 12px;font-size:13px;color:#45424d}
-.sum p{margin:0}
-small{color:#85818e}
-.notes{display:flex;flex-direction:column;gap:16px}
-.note{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:150px;background:linear-gradient(160deg,#fff07a,#ffe34d);padding:22px 16px 12px;box-shadow:0 10px 14px -10px rgba(60,50,0,.55),0 1px 2px rgba(0,0,0,.08);border-radius:1px 1px 14px 1px/1px 1px 4px 1px;overflow-wrap:anywhere}
-.note::before{content:"";position:absolute;inset:0 0 auto;height:10px;background:rgba(190,150,0,.14)}
-.note p{margin:0}
-.note footer{text-align:right;font:11px ui-monospace,Menlo,monospace;color:#6b5e1c}
-.board.wrap{display:block}
-.board.wrap .col{display:block}
-.board.wrap .col header,.board.wrap .sum{display:none}
-.board.wrap .notes{display:block;columns:280px;column-gap:16px}
-.board.wrap .note{break-inside:avoid;margin-bottom:16px;min-height:0;background:#fffbd1}
-.meta{width:auto;max-width:100%;border-collapse:collapse;font-size:13px;margin:0 20px 16px}
-.meta th,.meta td{border:1px solid #e1e6ea;padding:4px 10px;text-align:left;vertical-align:top;background:#fff}
-.meta th{background:#f7fafc;font-weight:600;white-space:nowrap}
-[hidden]{display:none!important}
-</style></head><body>
-<div class="top"><button id="back" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><h1>Interview themes · S01–S08</h1>
-<input id="q" type="search" placeholder="Tìm trong quote hoặc mã (S03-012)">
-<button id="open">Mở tất cả</button><button id="close">Đóng tất cả</button></div>
+'''+open('02-research/research.css',encoding='utf-8').read()+'''</style>
+<style>
+'''+open('theme.css',encoding='utf-8').read()+'''</style>
+<script>
+'''+open('theme.js',encoding='utf-8').read()+'''</script>
+</head><body>
+<div class="top"><button id="back" class="btn" data-variant="outline" data-size="sm" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><h1>Interview themes · S01–S08</h1>
+<input id="q" class="input" type="search" placeholder="Tìm trong quote hoặc mã (S03-012)">
+<button id="open" class="btn" data-variant="outline" data-size="sm">Mở tất cả</button><button id="close" class="btn" data-variant="outline" data-size="sm">Đóng tất cả</button><button class="icon-btn" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></div>
+<main>
 <p class="desc">Quote là lời người tham gia, nguyên văn theo file transcript. Một quote có thể nằm ở nhiều nhóm.</p>
 '''+meta_table(md)+'''
 '''+'\n'.join(out)+'''
+</main>
 <script>
 const themes=[...document.querySelectorAll('.theme')];
 document.getElementById('open').onclick=()=>themes.forEach(t=>t.open=true);

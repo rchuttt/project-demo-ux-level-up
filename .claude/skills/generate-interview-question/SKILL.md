@@ -5,11 +5,11 @@ description: Generate the interview script and the concrete questions asked to p
 
 # Generate interview question
 
-**Type:** Skills
-
-**Version:** v4
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Skills |
+| Version | v5 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -101,7 +101,7 @@ One `.md` file in the user's language:
 
 ## Saving
 
-Save to `02-research/interviews/Interview-questions-vN.md` with the project file header (`# Interview questions`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Research-plan-vN.md` (exact name used), `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
+Save to `02-research/interviews/Interview-questions-vN.md` with the project file header (metadata as a `| Field | Value |` table with a `|---|---|` row) (`# Interview questions`, `| Type | Wiki |`, `| Version | vN |`, `| Written by | AI |`, `| Depends on | Research-plan-vN.md |` (exact name used), `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Never write into `02-research/interviews/`.
 
 ## Rules
 

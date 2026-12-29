@@ -5,11 +5,11 @@ description: Compile competitor research outputs into a report organized by sect
 
 # Competitor research report
 
-**Type:** Rules
-
-**Version:** v8
-
-**Last Updated:** 22/12/2026
+| Field | Value |
+|---|---|
+| Type | Rules |
+| Version | v9 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -115,7 +115,7 @@ A markdown report in the user's language following "Structure". After saving, te
 
 ## Saving
 
-Save to `02-research/competitors/Competitor-research-report-vN.md` with the project file header: `# Competitor research report`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md, Competitor-evaluation-vN.md, Competitor-findings-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `Competitor-research-report-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used.
+Save to `02-research/competitors/Competitor-research-report-vN.md` with the project file header (metadata as a `| Field | Value |` table with a `|---|---|` row): `# Competitor research report`, `| Type | Wiki |`, `| Version | vN |`, `| Written by | AI |`, `| Depends on | Competitor-list-vN.md, Competitor-evaluation-vN.md, Competitor-findings-vN.md |`, `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`. Name the file `Competitor-research-report-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used.
 
 ## Rules
 

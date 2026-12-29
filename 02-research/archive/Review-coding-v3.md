@@ -1,16 +1,13 @@
 # Review coding
 
-**Type:** Wiki
-
-**Version:** v3
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** Competitor-list-v4.md, Review-coding-v2.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v3 |
+| Written by | AI, reviewed by user |
+| Depends on | Competitor-list-v4.md, Review-coding-v2.md |
+| Created | 18/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

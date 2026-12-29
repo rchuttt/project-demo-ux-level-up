@@ -3,17 +3,14 @@ title: "Project brief: Chia tiền nhóm đi chơi"
 description: Đề tài 6 tuần, một project xuyên suốt
 ---
 
-**Type:** Raw Sources
-
-**Version:** v1
-
-**Written by:** User
-
-**Depends on:** None
-
-**Created:** 12/12/2026
-
-**Last Updated:** 18/12/2026
+| Field | Value |
+|---|---|
+| Type | Raw Sources |
+| Version | v1 |
+| Written by | User |
+| Depends on | None |
+| Created | 12/12/2026 |
+| Last Updated | 18/12/2026 |
 
 ---
 

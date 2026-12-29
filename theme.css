@@ -1,0 +1,29 @@
+/* Màu, font và thanh trên cùng theo basecoatui.com, dùng chung cho index.html và mọi trang con. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Geist+Mono:wght@100..900&display=swap");
+
+:root { --ui-bg: oklch(1 0 0); --ui-side: oklch(.985 0 0); --ui-fg: oklch(.145 0 0); --ui-muted: oklch(.97 0 0); --ui-mfg: oklch(.556 0 0); --ui-border: oklch(.922 0 0); }
+:root.dark { --ui-bg: oklch(.145 0 0); --ui-side: oklch(.205 0 0); --ui-fg: oklch(.985 0 0); --ui-muted: oklch(.269 0 0); --ui-mfg: oklch(.708 0 0); --ui-border: oklch(1 0 0 / 10%); color-scheme: dark; }
+
+html { font-size: 16px; }
+
+/* Lề trang như basecoatui.com/installation: 16px, từ 768px là 24px, từ 1280px là 48px; cột chữ rộng tối đa 672px */
+:root { --page-pad: 16px; --page-text: 672px; }
+@media (min-width: 768px) { :root { --page-pad: 24px; } }
+@media (min-width: 1280px) { :root { --page-pad: 48px; } }
+main { padding: var(--page-pad); }
+main > :first-child { margin-top: 0; }
+/* Mọi trang con dùng cùng cột nội dung như index; bảng và sơ đồ rộng hơn thì cuộn ngang trong khung */
+@media screen { main { max-width: calc(var(--page-text) + 2 * var(--page-pad)); margin-left: auto; margin-right: auto; } }
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: var(--ui-bg); color: var(--ui-fg); -webkit-font-smoothing: antialiased; }
+code, pre, kbd { font-family: "Geist Mono", ui-monospace, Menlo, monospace; }
+
+.ui-top { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; background: var(--ui-bg); border-bottom: 1px solid var(--ui-border); }
+.ui-top .grow { flex: 1; }
+.ui-top .back.ui-back { margin: 0; padding: 4px 10px; font: 500 .875rem/1.25rem Inter, sans-serif; color: var(--ui-fg); background: var(--ui-bg); border: 1px solid var(--ui-border); border-radius: 8px; cursor: pointer; }
+.icon-btn { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0; margin: 0; border: 0; border-radius: 8px; background: none; color: var(--ui-fg); cursor: pointer; }
+.icon-btn:hover { background: var(--ui-muted); }
+.icon-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn .sun, .dark .icon-btn .moon { display: none; }
+.dark .icon-btn .sun { display: block; }
+.label small, .face.empty, input, select, button { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+@media print { .ui-top { display: none; } }

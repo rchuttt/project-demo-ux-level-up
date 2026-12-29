@@ -1,16 +1,13 @@
 # Competitor list
 
-**Type:** Wiki
-
-**Version:** v4
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** Competitor-list-v3.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v4 |
+| Written by | AI, reviewed by user |
+| Depends on | Competitor-list-v3.md |
+| Created | 18/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

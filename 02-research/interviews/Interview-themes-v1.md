@@ -1,18 +1,14 @@
 # Trích dẫn phỏng vấn theo chủ đề
 
-**Type:** Wiki
-
-**Version:** v1
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** [S01.md](transcipt/S01.md), [S02.md](transcipt/S02.md), [S03.md](transcipt/S03.md), [S04.md](transcipt/S04.md), [S05.md](transcipt/S05.md), [S06.md](transcipt/S06.md), [S07.md](transcipt/S07.md), [S08.md](transcipt/S08.md), [Research-plan-v4.md](Research-plan-v4.md)
-
-**Created:** 26/12/2026
-
-**Sources:** S01, S02, S03, S04, S05, S06, S07, S08
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | [S01.md](transcipt/S01.md), [S02.md](transcipt/S02.md), [S03.md](transcipt/S03.md), [S04.md](transcipt/S04.md), [S05.md](transcipt/S05.md), [S06.md](transcipt/S06.md), [S07.md](transcipt/S07.md), [S08.md](transcipt/S08.md), [Research-plan-v4.md](Research-plan-v4.md) |
+| Created | 26/12/2026 |
+| Sources | S01, S02, S03, S04, S05, S06, S07, S08 |
+| Last Updated | 26/12/2026 |
 
 ---
 

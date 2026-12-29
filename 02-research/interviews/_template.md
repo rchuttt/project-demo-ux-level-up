@@ -1,16 +1,13 @@
 # S0X – Ghi chú phỏng vấn
 
-**Type:** Raw Sources
-
-**Version:** v1
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** None
-
-**Created:** 12/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Raw Sources |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | None |
+| Created | 12/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

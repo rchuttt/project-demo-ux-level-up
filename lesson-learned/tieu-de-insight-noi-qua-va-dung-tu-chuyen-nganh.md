@@ -1,10 +1,10 @@
 # Tiêu đề insight nói quá và dùng từ chuyên ngành
 
-**Type:** Lessons
-
-**Version:** v1
-
-**Last Updated:** 18/12/2026
+| Field | Value |
+|---|---|
+| Type | Lessons |
+| Version | v1 |
+| Last Updated | 18/12/2026 |
 
 ---
 

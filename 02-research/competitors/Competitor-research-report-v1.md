@@ -1,16 +1,16 @@
 # Competitor research report
 
-**Type:** Wiki
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | [Competitor-list-v4.md](Competitor-list-v4.md), [Competitor-evaluation-v3.md](Competitor-evaluation-v3.md), [Competitor-findings-v4.md](Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md) |
+| Created | 18/12/2026 |
+| Last Updated | 26/12/2026 |
 
-**Version:** v1
 
-**Written by:** AI, reviewed by user
 
-**Depends on:** [Competitor-list-v4.md](Competitor-list-v4.md), [Competitor-evaluation-v3.md](Competitor-evaluation-v3.md), [Competitor-findings-v4.md](Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md)
-
-**Created:** 18/12/2026
-
-**Last Updated:** 26/12/2026
 
 ---
 
@@ -436,17 +436,17 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 
 ### Competitor list
 
-**Type:** Wiki
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v4 |
+| Written by | AI |
+| Depends on | Competitor-list-v3.md |
+| Created | 18/12/2026 |
+| Last Updated | 18/12/2026 |
 
-**Version:** v4
 
-**Written by:** AI
 
-**Depends on:** Competitor-list-v3.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 18/12/2026
 
 ---
 
@@ -505,17 +505,17 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 
 ### Competitor evaluation
 
-**Type:** Wiki
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v3 |
+| Written by | AI |
+| Depends on | Competitor-list-v4.md, Review-coding-v3.md, Competitor-evaluation-v2.md, Review-coding-v2.md |
+| Created | 18/12/2026 |
+| Last Updated | 18/12/2026 |
 
-**Version:** v3
 
-**Written by:** AI
 
-**Depends on:** Competitor-list-v4.md, Review-coding-v3.md, Competitor-evaluation-v2.md, Review-coding-v2.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 18/12/2026
 
 ---
 
@@ -726,17 +726,17 @@ Số đếm mới từ `grep -c` trên Review-coding-v3 (xem cảnh báo). Mẫu
 
 ### Competitor findings
 
-**Type:** Wiki
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v4 |
+| Written by | AI |
+| Depends on | Competitor-list-v4.md, Competitor-evaluation-v3.md, Competitor-findings-v3.md, 02-research/assumptions.md |
+| Created | 18/12/2026 |
+| Last Updated | 18/12/2026 |
 
-**Version:** v4
 
-**Written by:** AI
 
-**Depends on:** Competitor-list-v4.md, Competitor-evaluation-v3.md, Competitor-findings-v3.md, 02-research/assumptions.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 18/12/2026
 
 ---
 

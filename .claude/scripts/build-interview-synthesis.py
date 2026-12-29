@@ -7,10 +7,10 @@ CODE=r'S0\d-\d{3}'
 # bảng metadata lấy từ phần đầu file .md (trước dòng ---)
 def meta_table(md):
     out=''
-    for k,v in re.findall(r'^\*\*([^*:]+):\*\* (.*)$',md.split('\n---\n',1)[0],re.M):
+    for k,v in re.findall(r'^\| (Type|Version|Written by|Depends on|Created|Sources|Last Updated) \| (.*) \|$',md.split('\n---\n',1)[0],re.M):
         v=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',v)   # bỏ link markdown, giữ chữ
         out+='<tr><th>'+html.escape(k)+'</th><td>'+html.escape(v)+'</td></tr>'
-    return '<table class="meta"><tbody>'+out+'</tbody></table>'
+    return '<div class="table-wrap meta"><table class="table"><tbody>'+out+'</tbody></table></div>'
 e=html.escape
 T={}; turns={}
 for i in range(1,9):
@@ -51,7 +51,7 @@ def inline(s):
             p=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',e(p))
             out.append(re.sub(r'\b(I\d{1,2})\b',r'<a class="ins" href="#\1">\1</a>',p))
     return ''.join(out)
-def badge(s): return re.sub(r'^(High|Medium|Weak)$',lambda m:f'<span class="b {m[1]}">{m[1]}</span>',s)
+def badge(s): return re.sub(r'^(High|Medium|Weak)$',lambda m:f'<span class="badge" data-variant="{dict(High="primary",Medium="secondary",Weak="outline")[m[1]]}">{m[1]}</span>',s)
 body=md.split('\n---\n',1)[1].split('\n'); out=[]; i=0; card=False
 def close():
     global card
@@ -61,14 +61,14 @@ while i<len(body):
     if l.startswith('## '): close(); out.append(f'<h2 id="s{l[3]}">{e(l[3:])}</h2>')
     elif l.startswith('### I') and '·' in l:
         close(); iid,level,n=[x.strip() for x in l[4:].split('·')]
-        out.append(f'<article class="card" id="{iid}"><h3>{iid} {badge(level)} <small>{n}</small></h3>'); card=True
+        out.append(f'<article class="box" id="{iid}"><h3>{iid} {badge(level)} <small>{n}</small></h3>'); card=True
     elif l.startswith('### '): out.append(f'<h3>{e(l[4:])}</h3>')
     elif l.startswith('|'):
         rows=[]
         while i<len(body) and body[i].startswith('|'): rows.append([c.strip() for c in body[i].strip('|').split('|')]); i+=1
         h=''.join(f'<th>{e(c)}</th>' for c in rows[0])
         b=''.join('<tr>'+''.join(f'<td>{badge(c) if c in("High","Medium","Weak") else inline(c)}</td>' for c in r)+'</tr>' for r in rows[2:])
-        out.append(f'<div class="scroll"><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'); continue
+        out.append(f'<div class="table-wrap"><table class="table"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>'); continue
     elif l.startswith('- '):
         items=[]
         while i<len(body) and body[i].startswith('- '): items.append(f'<li>{inline(body[i][2:])}</li>'); i+=1
@@ -84,48 +84,20 @@ data=json.dumps({s:[[t['c'],t['w'],t['t']] for t in v] for s,v in turns.items()}
 page='''<!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Interview synthesis report</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/basecoat-css@1.4.7/dist/basecoat.cdn.min.css">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;background:#fff;color:#1c1b22;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-nav{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e6e4ea;padding:12px 24px;display:flex;gap:6px 20px;flex-wrap:wrap;align-items:center;font-size:14px}
-a{color:#1d5fbf;text-decoration:none}a:hover{text-decoration:underline}
-main{max-width:980px;margin:0 auto;padding:8px 24px 80px}
-h1{font-size:26px;margin:20px 0 0}h2{font-size:20px;margin:36px 0 12px;padding-bottom:6px;border-bottom:3px solid #ffcf7a}
-h3{font-size:16px;margin:20px 0 8px}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:14px}
-th,td{border:1px solid #e1e6ea;padding:8px 10px;text-align:left;vertical-align:top}
-th{background:#9fe3f5}
-.b{display:inline-block;border-radius:20px;padding:0 10px;font-size:12px;font-weight:700}
-.High{background:#1f7a4d;color:#fff}.Medium{background:#ffcf7a;color:#4a3500}.Weak{background:#e7e5ec;color:#4a4753}
-.card{border:1px solid #e1e6ea;border-radius:12px;padding:4px 20px 8px;margin:0 0 16px;background:#f9fbfc}
-.card:target{border-color:#1d5fbf}
-.card h3 small{font-weight:400;color:#77737f}
-.st{font-size:17px;font-weight:600;line-height:1.45;margin:6px 0}
-blockquote{margin:12px 0;background:linear-gradient(160deg,#fff07a,#ffe34d);padding:14px 18px 10px;box-shadow:0 10px 14px -10px rgba(60,50,0,.5);overflow-wrap:anywhere}
-blockquote footer{text-align:right;font-size:12px}
-.code{font:12px ui-monospace,Menlo,monospace;background:#eaf2fd;border-radius:5px;padding:2px 6px;white-space:nowrap}
-aside{position:fixed;z-index:3;top:0;right:0;bottom:0;width:min(560px,100%);background:#fff;border-left:1px solid #cfccd6;box-shadow:-12px 0 30px -18px rgba(0,0,0,.4);display:flex;flex-direction:column}
-aside[hidden]{display:none}
-aside header{display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid #e6e4ea}
-aside header b{margin-right:auto}
-button{font:inherit;border:1px solid #cfccd6;border-radius:8px;background:#fff;padding:4px 12px;cursor:pointer}
-#turns{overflow:auto;padding:8px 16px 40px;font-size:14px}
-.t{display:flex;gap:10px;padding:6px 8px;border-radius:6px;overflow-wrap:anywhere}
-.t.pv{color:#77737f}
-.t span{flex:none;width:64px;font:12px/1.9 ui-monospace,Menlo,monospace}
-.t.on{background:#fff07a;color:#1c1b22}
-.meta{width:auto;max-width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
-.meta th,.meta td{border:1px solid #e1e6ea;padding:4px 10px;text-align:left;vertical-align:top;background:#fff}
-.meta th{background:#f7fafc;font-weight:600;white-space:nowrap}
-</style></head><body>
-<nav><button id="back" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><a href="#s1">1. About the research</a><a href="#s2">2. Key insights</a><a href="#s3">3. Details</a><a href="#s4">4. Recommendation</a></nav>
-<main><h1>Interview synthesis report · Split Palz</h1>
+'''+open('02-research/research.css',encoding='utf-8').read()+'''</style>
+<style>
+'''+open('theme.css',encoding='utf-8').read()+'''</style>
+<script>
+'''+open('theme.js',encoding='utf-8').read()+'''</script>
+</head><body>
+<nav class="top"><button id="back" class="btn" data-variant="outline" data-size="sm" type="button" onclick="history.length>1?history.back():location.href=\'../../index.html\'">← Back</button><a href="#s1">1. About the research</a><a href="#s2">2. Key insights</a><a href="#s3">3. Details</a><a href="#s4">4. Recommendation</a><span class="grow"></span><button class="icon-btn" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav>
+<main class="narrow"><h2>Interview synthesis report · Split Palz</h2>
 <p>Bấm vào mã trích dẫn (ví dụ S01-064) để mở transcript tại đúng lượt nói.</p>
 ''' + meta_table(md) + '\n' + '\n'.join(out) + '''
 </main>
-<aside id="panel" hidden><header><b id="title"></b><a id="file" target="_blank">Mở file .md</a><button id="x">Đóng</button></header><div id="turns"></div></aside>
+<aside id="panel" hidden><header><b id="title"></b><a id="file" target="_blank">Mở file .md</a><button id="x" class="btn" data-variant="outline" data-size="sm">Đóng</button></header><div id="turns"></div></aside>
 <script>
 const D=''' + data + ''';
 const $=id=>document.getElementById(id);
@@ -151,4 +123,4 @@ addEventListener('hashchange',fromHash); fromHash();
 </script></body></html>
 '''
 open(OUT,'w').write(page)
-print('OK', len(re.findall(r'class="card"',page)),'insight', len(set(re.findall(rf'href="#({CODE})"',page))),'mã trích dẫn')
+print('OK', len(re.findall(r'class="box"',page)),'insight', len(set(re.findall(rf'href="#({CODE})"',page))),'mã trích dẫn')

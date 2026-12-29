@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity maps</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6f6;color:#2b2e45;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:1280px;margin:0 auto;padding:20px 24px 48px}
+a{color:inherit;text-underline-offset:2px}
+small,.src{font:11px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:#56657f}
+small{display:block;text-transform:uppercase}
+h1,h2{font-family:"Instrument Serif",Lora,Georgia,serif;font-weight:600;line-height:1.2;margin:0}
+h1{font-size:34px;margin:6px 0 18px}
+h2{font-size:24px;margin-top:24px}
+.back{font:inherit;border:1px solid #c9ccd4;border-radius:8px;background:#fff;color:inherit;padding:5px 12px;cursor:pointer;margin-bottom:14px}
+[role=tablist]{display:flex;overflow-x:auto;overflow-y:hidden;border-bottom:2px solid #d5d7dd;gap:4px}
+[role=tab]{flex:1 0 140px;font:600 13px/1.4 inherit;font-family:inherit;text-align:left;background:none;border:0;border-bottom:3px solid transparent;padding:8px 10px;color:#56657f;cursor:pointer}
+[role=tab][aria-selected=true]{color:#2b2e45;border-bottom-color:#d8461b}
+.problem{max-width:820px;margin:8px 0 4px}
+.scroll{overflow-x:auto;padding:28px 0 8px}
+.tree{min-width:max-content;display:flex;flex-direction:column;align-items:center}
+.root{width:520px;text-align:center;background:#f4e7e3;border:2px solid #d8461b;border-radius:10px;padding:16px 20px}
+.root small{color:#d8461b}
+.root p{margin:6px 0 0;font-weight:700;font-size:17px}
+.tree ul{display:flex;list-style:none;margin:0;padding:28px 0 0;position:relative}
+.tree ul::before{content:"";position:absolute;top:0;left:50%;height:28px;border-left:1.5px solid #56657f}
+.tree li{width:232px;padding:28px 8px 0;position:relative;display:flex}
+.tree li::before{content:"";position:absolute;top:0;left:0;right:0;border-top:1.5px solid #56657f}
+.tree li:first-child::before{left:50%}
+.tree li:last-child::before{right:50%}
+.tree li::after{content:"";position:absolute;top:0;left:50%;height:27px;border-left:1.5px solid #56657f}
+article{flex:1;display:flex;flex-direction:column;background:#fff;border:1.5px solid #2b2e45;border-radius:8px;padding:12px 14px;text-align:center}
+article p{margin:8px 0 12px;font-weight:600;flex:1}
+.src a{display:inline-block;margin-right:8px}
+.ask{max-width:820px;margin:20px 0 0;border-left:3px solid #d8461b;padding-left:12px}
+@media(max-width:700px){
+main{padding:14px}
+.scroll{overflow:visible}
+.tree{min-width:0;align-items:stretch}
+.root{width:auto}
+.tree ul{flex-direction:column;padding:0 0 0 18px;margin-left:12px}
+.tree ul::before{display:none}
+.tree li{width:auto;padding:12px 0 0 18px}
+.tree li::before,.tree li:first-child::before,.tree li:last-child::before{left:-18px;right:auto;width:36px;top:50%}
+.tree li::after{left:-18px;top:0;height:100%}
+.tree li:last-child::after{height:50%}
+}
+@media print{.back,[role=tablist]{display:none}section[hidden]{display:block}section{break-after:page}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 landscape;margin:8mm}}
+</style>
+<style>
+/* Màu, font và thanh trên cùng theo basecoatui.com, dùng chung cho index.html và mọi trang con. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Geist+Mono:wght@100..900&display=swap");
+
+:root { --ui-bg: oklch(1 0 0); --ui-side: oklch(.985 0 0); --ui-fg: oklch(.145 0 0); --ui-muted: oklch(.97 0 0); --ui-mfg: oklch(.556 0 0); --ui-border: oklch(.922 0 0); }
+:root.dark { --ui-bg: oklch(.145 0 0); --ui-side: oklch(.205 0 0); --ui-fg: oklch(.985 0 0); --ui-muted: oklch(.269 0 0); --ui-mfg: oklch(.708 0 0); --ui-border: oklch(1 0 0 / 10%); color-scheme: dark; }
+
+html { font-size: 16px; }
+
+/* Lề trang như basecoatui.com/installation: 16px, từ 768px là 24px, từ 1280px là 48px; cột chữ rộng tối đa 672px */
+:root { --page-pad: 16px; --page-text: 672px; }
+@media (min-width: 768px) { :root { --page-pad: 24px; } }
+@media (min-width: 1280px) { :root { --page-pad: 48px; } }
+main { padding: var(--page-pad); }
+main > :first-child { margin-top: 0; }
+/* Mọi trang con dùng cùng cột nội dung như index; bảng và sơ đồ rộng hơn thì cuộn ngang trong khung */
+@media screen { main { max-width: calc(var(--page-text) + 2 * var(--page-pad)); margin-left: auto; margin-right: auto; } }
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: var(--ui-bg); color: var(--ui-fg); -webkit-font-smoothing: antialiased; }
+code, pre, kbd { font-family: "Geist Mono", ui-monospace, Menlo, monospace; }
+
+.ui-top { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; background: var(--ui-bg); border-bottom: 1px solid var(--ui-border); }
+.ui-top .grow { flex: 1; }
+.ui-top .back.ui-back { margin: 0; padding: 4px 10px; font: 500 .875rem/1.25rem Inter, sans-serif; color: var(--ui-fg); background: var(--ui-bg); border: 1px solid var(--ui-border); border-radius: 8px; cursor: pointer; }
+.icon-btn { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0; margin: 0; border: 0; border-radius: 8px; background: none; color: var(--ui-fg); cursor: pointer; }
+.icon-btn:hover { background: var(--ui-muted); }
+.icon-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn .sun, .dark .icon-btn .moon { display: none; }
+.dark .icon-btn .sun { display: block; }
+.label small, .face.empty, input, select, button { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+@media print { .ui-top { display: none; } }
+</style>
+<script>
+/* Đổi màu sáng/tối, dùng chung cho mọi trang. Mặc định theo hệ thống, bấm nút thì nhớ lựa chọn. */
+(function () {
+  var root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)"), picked = null;
+  function stored() { try { return localStorage.getItem("theme"); } catch (e) { return picked; } }
+  function apply() { var t = stored(); root.classList.toggle("dark", t ? t === "dark" : mq.matches); }
+  apply();
+  mq.addEventListener("change", apply);
+  addEventListener("storage", apply);
+  addEventListener("pageshow", apply);
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest("[data-theme-toggle]")) return;
+    picked = root.classList.contains("dark") ? "light" : "dark";
+    try { localStorage.setItem("theme", picked); } catch (err) {}
+    root.classList.toggle("dark", picked === "dark");
+  });
+})();
+</script>
+<style>
+h1,h2{font-family:inherit}
+.dark article{background:var(--ui-side);border-color:#a3a3a3}
+.dark small,.dark .src,.dark [role=tab]{color:var(--ui-mfg)}
+.dark [role=tab][aria-selected=true]{color:var(--ui-fg)}
+.dark [role=tablist]{border-color:var(--ui-border)}
+.dark .root{background:#2a1710}
+@media print{.ui-top{display:none}}
+</style></head><body>
+<header class="ui-top"><button class="back ui-back" type="button" onclick="history.length>1?history.back():location.href='../index.html'">← Back</button><span class="grow"></span><button class="icon-btn" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<main>
+<small>Opportunity maps · Chia tiền nhóm đi chơi</small>
+<h1>6 vấn đề và các opportunity con</h1>
+<div role="tablist"><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><small>Map 1</small>Người đứng ra tổng kết sau chuyến đi</button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false"><small>Map 2</small>Người vừa trả tiền khi đang đi chơi</button><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false"><small>Map 3</small>Nhóm mà ai tiện thì trả</button><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false"><small>Map 4</small>Người trả hoặc giữ file</button><button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false"><small>Map 5</small>Nhóm có nhiều người cùng ứng</button><button type="button" role="tab" id="t6" aria-controls="p6" aria-selected="false"><small>Map 6</small>Người đã ứng tiền và đang chờ nhận lại</button></div>
+<section role="tabpanel" id="p1" aria-labelledby="t1">
+<h2>Problem 1</h2>
+<p class="problem"><b>Người đứng ra tổng kết sau chuyến đi</b> cần <b>gom đủ các khoản và ra được số của từng người mà ít công sức</b> để <b>khép lại chuyến đi nhanh</b>, nhưng khoản chi nằm rải rác và phải gõ, tính bằng tay.</p>
+<div class="src"><a href="../02-research/interview-insights/I01-gom-va-chia-tien-cuoi-chuyen-bang-tay-ton-cong-v1.md">I1</a> <a href="../02-research/interviews/transcipt/S08.md#L51">S08-012</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 1 · Tác động: Cao</small><p>Làm thế nào để người tổng kết không phải dựng lại cả chuyến đi từ những mảnh rải rác?</p></div>
+<ul style="--n:4"><li><article><small>Opportunity 1.1</small><p>Cần tìm lại đủ các khoản đang nằm rải ở group chat, ghi chú, app ngân hàng</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L51">S08-012</a> <a href="../02-research/interviews/transcipt/S03.md#L99">S03-036</a></div></article></li><li><article><small>Opportunity 1.2</small><p>Cần đưa khoản chi vào chỗ tính mà không phải gõ lại từng món</p><div class="src"><a href="../02-research/interviews/transcipt/S01.md#L215">S01-094</a> <a href="../02-research/interviews/transcipt/S06.md#L123">S06-048</a></div></article></li><li><article><small>Opportunity 1.3</small><p>Cần ra được số đúng mà không phải giỏi tính toán</p><div class="src"><a href="../02-research/interviews/transcipt/S06.md#L131">S06-052</a> <a href="../02-research/interviews/transcipt/S01.md#L139">S01-056</a></div></article></li><li><article><small>Opportunity 1.4</small><p>Cần làm xong được mà không phải đợi mở laptop</p><div class="src"><a href="../02-research/interviews/transcipt/S02.md#L127">S02-050</a> <a href="../02-research/interviews/transcipt/S04.md#L143">S04-058</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Phần nào tốn nhất: tìm lại khoản, nhập, hay tính? Những mảnh thông tin nào đã có sẵn trong lúc đi?</p>
+</section><section role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+<h2>Problem 2</h2>
+<p class="problem"><b>Người vừa trả tiền khi đang đi chơi</b> cần <b>giữ lại được khoản đó mà không bị ngắt khỏi cuộc vui</b> để <b>về sau không quên hay nhớ lệch</b>, nhưng dừng lại ghi thì phiền, để sau thì dễ quên.</p>
+<div class="src"><a href="../02-research/interview-insights/I05-khoan-tra-luc-dang-choi-bi-de-sau-va-de-quen-v1.md">I5</a> <a href="../02-research/interviews/transcipt/S03.md#L341">S03-157</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 2 · Tác động: Trung bình</small><p>Làm thế nào để việc nhớ một khoản chi hòa vào nhịp của chuyến đi?</p></div>
+<ul style="--n:4"><li><article><small>Opportunity 2.1</small><p>Cần giữ được khoản vừa trả mà chưa phải nhập đủ chi tiết</p><div class="src"><a href="../02-research/interviews/transcipt/S03.md#L341">S03-157</a> <a href="../02-research/interviews/transcipt/S01.md#L115">S01-044</a></div></article></li><li><article><small>Opportunity 2.2</small><p>Cần không để rơi khoản tiền mặt, ăn vặt không có bill</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L47">S08-010</a> <a href="../02-research/interviews/transcipt/S03.md#L111">S03-042</a></div></article></li><li><article><small>Opportunity 2.3</small><p>Cần nhớ lại được bối cảnh của khoản chi (bữa nào, ai dùng) khi bổ sung sau</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L51">S08-012</a> <a href="../02-research/interviews/transcipt/S07.md#L179">S07-076</a></div></article></li><li><article><small>Opportunity 2.4</small><p>Cần giữ được mọi khoản mà không bị giới hạn lượt ghi</p><div class="src"><a href="../02-research/interviews/transcipt/S06.md#L63">S06-018</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Loại khoản nào hay rơi mất nhất? Thời điểm nào trong ngày người ta sẵn lòng ghi? Tối thiểu cần giữ lại gì để sau còn nhớ?</p>
+</section><section role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+<h2>Problem 3</h2>
+<p class="problem"><b>Nhóm mà ai tiện thì trả</b> cần <b>mỗi người đóng góp được khoản mình đã ứng</b> để <b>cuối chuyến chia đủ, không dồn việc cho một người</b>, nhưng bạn đi cùng không phải ai cũng chịu dùng công cụ chung.</p>
+<div class="src"><a href="../02-research/interview-insights/I04-khong-co-nguoi-giu-so-co-dinh-v1.md">I4</a> <a href="../02-research/interview-insights/I10-kho-ru-ban-di-cung-dung-cong-cu-chung-v1.md">I10</a> <a href="../02-research/interviews/transcipt/S08.md#L39">S08-006</a> <a href="../02-research/interviews/transcipt/S03.md#L329">S03-151</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 3 · Tác động: Trung bình (I10 severity Cao nhưng bằng chứng Weak)</small><p>Làm thế nào để việc góp thông tin đủ nhẹ với cả người không hào hứng với công cụ chung?</p></div>
+<ul style="--n:4"><li><article><small>Opportunity 3.1</small><p>Cần để ai trả cũng giữ được khoản của mình</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L39">S08-006</a> <a href="../02-research/interviews/transcipt/S07.md#L55">S07-014</a> <a href="../02-research/interviews/transcipt/S06.md#L51">S06-012</a></div></article></li><li><article><small>Opportunity 3.2</small><p>Cần góp được thông tin mà không phải cài hay làm quen thứ mới</p><div class="src"><a href="../02-research/interviews/transcipt/S01.md#L273">S01-122</a> <a href="../02-research/interviews/transcipt/S03.md#L329">S03-151</a></div></article></li><li><article><small>Opportunity 3.3</small><p>Cần tham gia theo nhịp riêng, không bị buộc ghi ngay</p><div class="src"><a href="../02-research/interviews/transcipt/S03.md#L329">S03-151</a> <a href="../02-research/interviews/transcipt/S03.md#L341">S03-157</a></div></article></li><li><article><small>Opportunity 3.4</small><p>Cần việc tổng kết không dồn hết lên một người</p><div class="src"><a href="../02-research/interviews/transcipt/S05.md#L67">S05-020</a> <a href="../02-research/interviews/transcipt/S05.md#L103">S05-038</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Ai thực sự cần tham gia ghi, ai chỉ cần xem? Điều gì khiến một người chịu hoặc không chịu tham gia?</p>
+</section><section role="tabpanel" id="p4" aria-labelledby="t4" hidden>
+<h2>Problem 4</h2>
+<p class="problem"><b>Người trả hoặc giữ file</b> cần <b>cho cả nhóm thấy con số đến từ đâu, kể cả khi không phải ai cũng dùng mọi khoản</b> để <b>mọi người yên tâm chuyển</b>, nhưng khó nhớ ai dùng gì và mỗi lần bị hỏi lại phải lục bill, sửa, gửi lại.</p>
+<div class="src"><a href="../02-research/interview-insights/I02-can-cho-thay-tung-khoan-va-cach-tinh-con-so-v1.md">I2</a> <a href="../02-research/interview-insights/I06-chia-deu-khong-du-khi-khong-phai-ai-cung-dung-khoan-chi-v1.md">I6</a> <a href="../02-research/interviews/transcipt/S08.md#L67">S08-020</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 4 · Tác động: Trung bình</small><p>Làm thế nào để mỗi người tự hiểu và tin được số của mình mà người giữ sổ không phải giải trình?</p></div>
+<ul style="--n:5"><li><article><small>Opportunity 4.1</small><p>Cần biết số của mình gồm những khoản nào</p><div class="src"><a href="../02-research/interviews/transcipt/S01.md#L151">S01-062</a> <a href="../02-research/interviews/transcipt/S01.md#L155">S01-064</a></div></article></li><li><article><small>Opportunity 4.2</small><p>Cần tự kiểm được cách tính ra con số</p><div class="src"><a href="../02-research/interviews/transcipt/S04.md#L107">S04-040</a> <a href="../02-research/interviews/transcipt/S03.md#L195">S03-084</a></div></article></li><li><article><small>Opportunity 4.3</small><p>Cần biết chắc ai đã dùng khoản nào</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L55">S08-014</a> <a href="../02-research/interviews/transcipt/S07.md#L179">S07-076</a></div></article></li><li><article><small>Opportunity 4.4</small><p>Cần sửa khoản sai mà cả nhóm cùng nắm được số mới</p><div class="src"><a href="../02-research/interviews/transcipt/S08.md#L67">S08-020</a></div></article></li><li><article><small>Opportunity 4.5</small><p>Cần thấy công bằng mà không phải tính chi ly</p><div class="src"><a href="../02-research/interviews/transcipt/S01.md#L231">S01-102</a> <a href="../02-research/interviews/transcipt/S03.md#L289">S03-131</a> <a href="../02-research/interviews/transcipt/S06.md#L83">S06-028</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Người trả tiền cần thấy đến mức nào thì đủ tin? Chênh bao nhiêu thì người ta muốn tách riêng?</p>
+</section><section role="tabpanel" id="p5" aria-labelledby="t5" hidden>
+<h2>Problem 5</h2>
+<p class="problem"><b>Nhóm có nhiều người cùng ứng</b> cần <b>biết rõ ai chuyển cho ai, bao nhiêu, vào đâu</b> để <b>trả xong mà không phải hỏi qua lại</b>, nhưng tính ra số rồi vẫn phải ngồi ghép và hỏi thông tin nhận tiền.</p>
+<div class="src"><a href="../02-research/interview-insights/I07-sau-khi-tinh-xong-van-phai-ghep-ai-chuyen-cho-ai-v1.md">I7</a> <a href="../02-research/interviews/transcipt/S08.md#L63">S08-018</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 5 · Tác động: Trung bình</small><p>Làm thế nào để đoạn đường từ "biết số tiền" đến "đã chuyển đúng người" ngắn và ít nhầm hơn?</p></div>
+<ul style="--n:3"><li><article><small>Opportunity 5.1</small><p>Cần biết mình chuyển cho ai, bao nhiêu khi nhiều người cùng ứng</p><div class="src"><a href="../02-research/interviews/transcipt/S04.md#L103">S04-038</a> <a href="../02-research/interviews/transcipt/S08.md#L63">S08-018</a></div></article></li><li><article><small>Opportunity 5.2</small><p>Cần có thông tin nhận tiền ngay lúc muốn trả</p><div class="src"><a href="../02-research/interviews/transcipt/S02.md#L171">S02-072</a></div></article></li><li><article><small>Opportunity 5.3</small><p>Cần chuyển đúng số, đúng người với ít thao tác</p><div class="src"><a href="../02-research/interviews/transcipt/S07.md#L187">S07-080</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Người trả tìm thông tin nhận tiền ở đâu, mất bao lâu? Ghép nhiều chiều gây khó từ nhóm mấy người?</p>
+</section><section role="tabpanel" id="p6" aria-labelledby="t6" hidden>
+<h2>Problem 6</h2>
+<p class="problem"><b>Người đã ứng tiền và đang chờ nhận lại</b> cần <b>biết ai chưa chuyển và nhắc được mà không khó xử</b> để <b>lấy lại tiền mà vẫn giữ tình bạn</b>, nhưng phải tự dò ngân hàng và ngại giống như đang đòi.</p>
+<div class="src"><a href="../02-research/interview-insights/I03-phai-tu-theo-doi-ai-da-chuyen-tien-v1.md">I3</a> <a href="../02-research/interview-insights/I09-ngai-nhac-ban-be-tra-tien-v1.md">I9</a> <a href="../02-research/interviews/transcipt/S03.md#L231">S03-102</a> <a href="../02-research/interviews/transcipt/S07.md#L155">S07-064</a></div>
+<div class="scroll"><div class="tree">
+<div class="root"><small>Opportunity 6 · Tác động: Trung bình</small><p>Làm thế nào để cả nhóm khép lại khoản nợ mà không ai phải đóng vai người đi đòi?</p></div>
+<ul style="--n:4"><li><article><small>Opportunity 6.1</small><p>Cần biết ai đã chuyển mà không phải tự dò ngân hàng</p><div class="src"><a href="../02-research/interviews/transcipt/S03.md#L231">S03-102</a> <a href="../02-research/interviews/transcipt/S01.md#L207">S01-090</a></div></article></li><li><article><small>Opportunity 6.2</small><p>Cần để người trả báo được là mình đã chuyển xong</p><div class="src"><a href="../02-research/interviews/transcipt/S03.md#L247">S03-110</a> <a href="../02-research/interviews/transcipt/S08.md#L63">S08-018</a></div></article></li><li><article><small>Opportunity 6.3</small><p>Cần nhắc được mà không giống đang đòi</p><div class="src"><a href="../02-research/interviews/transcipt/S07.md#L155">S07-064</a> <a href="../02-research/interviews/transcipt/S01.md#L199">S01-086</a></div></article></li><li><article><small>Opportunity 6.4</small><p>Cần biết lúc nào nhắc là phù hợp</p><div class="src"><a href="../02-research/interviews/transcipt/S07.md#L151">S07-062</a></div></article></li></ul>
+</div></div>
+<p class="ask"><small>Câu hỏi để explore thêm</small>Khi có người trả chậm, người ứng đã làm gì? Lời nhắc từ đâu thì bớt khó xử (người ứng, cả nhóm, hay không ai cả)?</p>
+</section>
+<p><small>Opportunity con do AI đề xuất, chưa kiểm chứng và chưa phải giải pháp. Link dẫn tới bản gỡ băng.</small></p>
+</main>
+<script>
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function pick(tab){tabs.forEach(function(t){var on=t===tab;t.setAttribute('aria-selected',on);document.getElementById(t.getAttribute('aria-controls')).hidden=!on});}
+tabs.forEach(function(t){t.addEventListener('click',function(){pick(t)})});
+</script>
+</body></html>

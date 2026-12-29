@@ -1,18 +1,14 @@
 # Business principles: Split Palz
 
-**Type:** Wiki
-
-**Version:** v1
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** product-draft.md, data-rules.md, S01.md, S02.md, S03.md, Competitor-research-report-v1.md
-
-**Created:** 22/12/2026
-
-**Sources:** S01, S02, S03, Competitor-research-report-v1.md
-
-**Last Updated:** 22/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | product-draft.md, data-rules.md, S01.md, S02.md, S03.md, Competitor-research-report-v1.md |
+| Created | 22/12/2026 |
+| Sources | S01, S02, S03, Competitor-research-report-v1.md |
+| Last Updated | 22/12/2026 |
 
 ---
 

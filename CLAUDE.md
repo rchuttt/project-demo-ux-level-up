@@ -1,16 +1,13 @@
 # CLAUDE.md
 
-**Type:** Rules
-
-**Version:** v7
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** None
-
-**Created:** 12/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Rules |
+| Version | v13 |
+| Written by | AI, reviewed by user |
+| Depends on | None |
+| Created | 12/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -51,7 +48,7 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 ## Skill, agent và Git
 
 - Skill và agent của project (yêu cầu Tuần 1, buổi 2) đặt trong `.claude/`. Cập nhật mục này khi đã tạo.
-  - Output của các skill dưới đây lưu trong `02-research/`: competitor research ở `02-research/competitors/`, mọi file về phỏng vấn (research plan, interview questions, pilot plan, themes, synthesis, interview insights) ở `02-research/interviews/` (đặt tên theo mục Versioning). Ghi chú phỏng vấn thật (S01...) chỉ ở `02-research/interviews/transcipt/`.
+  - Output của các skill dưới đây lưu trong `02-research/`: competitor research ở `02-research/competitors/`, mọi file về phỏng vấn (research plan, interview questions, pilot plan, themes, synthesis) ở `02-research/interviews/` (đặt tên theo mục Versioning). Interview insights ở `02-research/interview-insights/`: `Interview-insights-vN.md` gồm mục "Cách đọc" và bảng danh sách, mỗi insight một file riêng. Ghi chú phỏng vấn thật (S01...) chỉ ở `02-research/interviews/transcipt/`.
   - `identify-competitors` (`.claude/skills/`): xác định và chọn đối thủ trực tiếp / gián tiếp cho Product Analysis, kèm lý do chọn và khía cạnh sản phẩm liên quan.
   - `evaluating-competitors-products` (`.claude/skills/`): so sánh sản phẩm của các đối thủ với nhau (tổng quan, tính năng, giá; phân tích sâu review từ nguồn uy tín theo nhiều yếu tố như chất lượng, thiết kế, hỗ trợ, giá trị, lý do rời bỏ). Chạy sau `identify-competitors`.
   - `user-interview-preparation` (`.claude/skills/`): chuẩn bị trước khi phỏng vấn người dùng, xuất 1 file research plan (mục tiêu, research questions là các câu hỏi nghiên cứu cốt lõi mà nhóm cần trả lời chứ không phải câu hỏi hỏi người tham gia, tuyển người tham gia, logistics, luồng phỏng vấn, pilot, ghi chú, tổng hợp).
@@ -65,24 +62,20 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
 
 - Viết bằng tiếng Việt, ngắn gọn; giữ nguyên cấu trúc heading của các file template.
 - Lesson-learned: một lỗi một file, tên `ten-ngan-gon.md` (không có ngày).
-- Mọi file `.md` mới (trừ ngoại lệ bên dưới) phải có metadata ngay dưới tiêu đề `#` ở đầu file. Tên trường và giá trị viết bằng tiếng Anh, theo mẫu:
+- Mọi file `.md` mới (trừ ngoại lệ bên dưới) phải có metadata ngay dưới tiêu đề `#` ở đầu file, trình bày dạng bảng `| Field | Value |`. Tên trường và giá trị viết bằng tiếng Anh, theo mẫu:
 
   ```
   # Tên file
 
-  **Type:** Rules
-
-  **Version:** v1
-
-  **Written by:** AI
-
-  **Depends on:** Competitor-list-v1.md
-
-  **Created:** DD/MM/YYYY
-
-  **Sources:** S01, S02
-
-  **Last Updated:** DD/MM/YYYY
+  | Field | Value |
+  |---|---|
+  | Type | Rules |
+  | Version | v1 |
+  | Written by | AI |
+  | Depends on | Competitor-list-v1.md |
+  | Created | DD/MM/YYYY |
+  | Sources | S01, S02 |
+  | Last Updated | DD/MM/YYYY |
 
   ---
   ```
@@ -105,7 +98,10 @@ Các quyết định và phần "bằng lời của bạn" thuộc về người
   - Tạo version mới: file mới với version kế tiếp (`v2`, `v3`...), giữ nguyên file cũ.
 - **Archive:** khi một version mới của file research được tạo (competitor list, evaluation, findings, report, review-coding, research plan, interview questions), version cũ cùng loại chuyển vào `02-research/archive/` (một thư mục chung, tên file giữ nguyên). Thư mục gốc của file chỉ giữ version mới nhất. Sau khi chuyển, sửa lại link tương đối trong các file đang trỏ tới file cũ. Ngoại lệ: `Review-coding-vN` còn là đầu vào của version sau (xem `research-status.md`) thì giữ ngoài đến khi hết cần. Agent `competitor-researcher` bị hook chặn ngoài `02-research/competitors/` nên không tự chuyển; phiên chính chuyển sau khi agent xong.
 - **File `.md` có bản HTML đi kèm:** khi cập nhật file `.md`, luôn cập nhật file HTML được tạo từ nó (hoặc trỏ tới nội dung của nó) trong cùng lượt, không cần hỏi lại. HTML không sửa tay mà tạo lại từ `.md`.
+  - `theme.css` và `theme.js` ở thư mục gốc (màu, font, thanh trên cùng, đổi sáng/tối theo basecoatui.com) dùng chung cho `index.html` (nạp trực tiếp) và mọi trang HTML sinh ra (script build nhúng vào). Sửa hai file này xong thì chạy lại mọi script `.claude/scripts/build-*.py`.
+  - Style chung của các trang HTML trong `02-research/` (Basecoat, cùng token với `index.html`) nằm ở `02-research/research.css`; các script nhúng file này vào trang, nên sửa CSS xong thì chạy lại cả ba script.
   - `02-research/interviews/Interview-synthesis-report-v1.md` → `02-research/interviews/Interview-synthesis-report-v1.html`: chạy `python3 .claude/scripts/build-interview-synthesis.py` ở thư mục gốc (script cũng cập nhật link dòng và quote trong `.md`; chạy lại khi sửa transcript).
+  - `02-research/interview-insights/Interview-insights-v1.md` và 13 file insight → `02-research/interview-insights/Interview-insights-v1.html`: chạy `python3 .claude/scripts/build-interview-insights.py` ở thư mục gốc (chạy lại khi sửa bảng hoặc bất kỳ file insight nào).
   - `02-research/interviews/Interview-themes-v1.md` → `02-research/interviews/Interview-themes-v1.html`: chạy `python3 .claude/scripts/build-interview-themes.py` ở thư mục gốc. Khi đổi version hoặc cấu trúc heading của file `.md` thì sửa script theo.
 - Bước sau dùng version mới nhất của file đầu vào, trừ khi bạn chỉ định version khác; `Depends on` ghi đúng tên file đã dùng.
 - Ngoại lệ không cần hỏi: file skill (`SKILL.md`), file agent (`.claude/agents/`) và file trong `lesson-learned/` luôn sửa tại chỗ, không tạo file mới. Mỗi lần sửa nội dung thì tăng `Version` (v1 → v2 → v3...) và cập nhật `Last Updated`; tên file giữ nguyên.

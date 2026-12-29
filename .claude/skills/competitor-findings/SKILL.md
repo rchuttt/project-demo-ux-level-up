@@ -5,11 +5,11 @@ description: Turn competitor research into findings: what to prioritize or keep,
 
 # Competitor findings
 
-**Type:** Rules
-
-**Version:** v6
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Rules |
+| Version | v8 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -98,7 +98,7 @@ If table 3 includes interviews, suggest `user-interview-preparation` next.
 
 ## Saving
 
-Save to `02-research/competitors/Competitor-findings-vN.md` with the project file header: `# Competitor findings`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md, Competitor-evaluation-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Name the file `Competitor-findings-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/` or `02-research/interviews/Interview-insights-v1.md`: they need real interview source IDs, which competitor findings do not have.
+Save to `02-research/competitors/Competitor-findings-vN.md` with the project file header (metadata as a `| Field | Value |` table with a `|---|---|` row): `# Competitor findings`, `| Type | Wiki |`, `| Version | vN |`, `| Written by | AI |`, `| Depends on | Competitor-list-vN.md, Competitor-evaluation-vN.md |`, `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`. Name the file `Competitor-findings-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/` or `02-research/interview-insights/`: they need real interview source IDs, which competitor findings do not have.
 
 ## Writing rules
 

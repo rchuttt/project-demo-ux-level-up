@@ -1,18 +1,14 @@
 # Interview synthesis report
 
-**Type:** Wiki
-
-**Version:** v1
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** Interview-themes-v1.md, Research-plan-v4.md, S01.md, S02.md, S03.md, S04.md, S05.md, S06.md, S07.md, S08.md
-
-**Created:** 26/12/2026
-
-**Sources:** S01, S02, S03, S04, S05, S06, S07, S08
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | Interview-themes-v1.md, Research-plan-v4.md, S01.md, S02.md, S03.md, S04.md, S05.md, S06.md, S07.md, S08.md |
+| Created | 26/12/2026 |
+| Sources | S01, S02, S03, S04, S05, S06, S07, S08 |
+| Last Updated | 26/12/2026 |
 
 ---
 

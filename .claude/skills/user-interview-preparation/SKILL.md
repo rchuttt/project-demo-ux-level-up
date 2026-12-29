@@ -5,11 +5,11 @@ description: Prepare before user interviews and produce one file, a research pla
 
 # User interview preparation
 
-**Type:** Skills
-
-**Version:** v7
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Skills |
+| Version | v8 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -113,7 +113,7 @@ And **open unknowns**: what the study should stay open to, with the share kept f
 
 ## Saving
 
-Save to `02-research/interviews/Research-plan-vN.md` with the project file header (`# Research plan`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-findings-vN.md (or None if it does not exist)`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/`: it is for real interview notes (S01.md...), not preparation. Older `Interview-guide` files stay as they are.
+Save to `02-research/interviews/Research-plan-vN.md` with the project file header (metadata as a `| Field | Value |` table with a `|---|---|` row) (`# Research plan`, `| Type | Wiki |`, `| Version | vN |`, `| Written by | AI |`, `| Depends on | Competitor-findings-vN.md (or None if it does not exist) |`, `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`). No date in the file name. If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. Never write into `02-research/interviews/`: it is for real interview notes (S01.md...), not preparation. Older `Interview-guide` files stay as they are.
 
 ## Rules
 

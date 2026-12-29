@@ -5,11 +5,11 @@ description: Compare competitors' products on features, pricing and customer rev
 
 # Evaluating competitors' products
 
-**Type:** Rules
-
-**Version:** v4
-
-**Last Updated:** 22/12/2026
+| Field | Value |
+|---|---|
+| Type | Rules |
+| Version | v5 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -136,7 +136,7 @@ Each cell, in order: a sentiment sentence, main themes with counts (one per line
 
 ## Saving
 
-Save to `02-research/competitors/Competitor-evaluation-vN.md` with the project file header: `# Competitor evaluation`, `**Type:** Wiki`, `**Version:** vN`, `**Written by:** AI`, `**Depends on:** Competitor-list-vN.md`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`. Save the coding file as `Review-coding-vN.md` (same version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `Competitor-evaluation-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
+Save to `02-research/competitors/Competitor-evaluation-vN.md` with the project file header (metadata as a `| Field | Value |` table with a `|---|---|` row): `# Competitor evaluation`, `| Type | Wiki |`, `| Version | vN |`, `| Written by | AI |`, `| Depends on | Competitor-list-vN.md |`, `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`. Save the coding file as `Review-coding-vN.md` (same version as the evaluation) and `reviews/` in the same folder, with the same header. Name the file `Competitor-evaluation-vN.md` (no date in the file name). If an earlier version exists, ask the user whether to edit it (recommended) or create the next version; see "Versioning" in `CLAUDE.md`. Inputs named `…-vN.md` mean the latest version in the folder unless the user names one; in `Depends on` write the exact file names used. `reviews/` is third-party raw data and git-ignored: never commit or force-add it.
 
 ## Rules
 

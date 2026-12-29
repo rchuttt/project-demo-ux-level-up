@@ -1,16 +1,13 @@
 # Bản nháp sản phẩm
 
-**Type:** Wiki
-
-**Version:** v1
-
-**Written by:** User
-
-**Depends on:** None
-
-**Created:** 12/12/2026
-
-**Last Updated:** 18/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v1 |
+| Written by | User |
+| Depends on | None |
+| Created | 12/12/2026 |
+| Last Updated | 18/12/2026 |
 
 ---
 

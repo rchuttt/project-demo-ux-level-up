@@ -1,16 +1,13 @@
 # Research plan
 
-**Type:** Wiki
-
-**Version:** v4
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** [Research-plan-v3.md](../archive/Research-plan-v3.md), [assumptions.md](../assumptions.md)
-
-**Created:** 20/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v4 |
+| Written by | AI, reviewed by user |
+| Depends on | [Research-plan-v3.md](../archive/Research-plan-v3.md), [assumptions.md](../assumptions.md) |
+| Created | 20/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

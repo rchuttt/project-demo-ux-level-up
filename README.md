@@ -1,16 +1,13 @@
 # Split the bill
 
-**Type:** Rules
-
-**Version:** v1
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** None
-
-**Created:** 12/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Rules |
+| Version | v1 |
+| Written by | AI, reviewed by user |
+| Depends on | None |
+| Created | 12/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -73,10 +70,10 @@ Project đi theo thứ tự từ trên xuống dưới, mỗi tuần một thư 
 | `interviews/Research-plan-v4.md` | Research plan: mục tiêu, research questions, method, tuyển người, luồng phỏng vấn. |
 | `assumptions.md` | Giả định cần kiểm tra, kèm trạng thái và nguồn xác nhận. |
 | `competitors/` | Báo cáo competitor research và review thu thập được. |
-| `interviews/` | Mọi file về phỏng vấn: research plan, câu hỏi, pilot, mẫu ghi chú, themes, synthesis, `Interview-insights-v1.md`. |
+| `interviews/` | Mọi file về phỏng vấn: research plan, câu hỏi, pilot, mẫu ghi chú, themes, synthesis. |
 | `interviews/Interview-themes-v1.html` | Trích dẫn phỏng vấn gom theo chủ đề (tạo từ file `.md` cùng tên). |
 | `interviews/Interview-synthesis-report-v1.html` | Tổng hợp phỏng vấn (tạo từ file `.md` cùng tên). |
-| `interviews/Interview-insights-v1.md` | Danh sách insight kèm quote nguồn và mức độ. |
+| `interview-insights/` | Danh sách insight (`Interview-insights-v1.md`), mỗi insight một file kèm quote nguồn, và trang `.html` tạo từ chúng. |
 | `interviews/transcipt/` | Ghi chú phỏng vấn đã ẩn danh, mỗi người một file (S01, S02...). |
 | `archive/` | Các version cũ của file research. |
 

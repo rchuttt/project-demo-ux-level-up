@@ -1,16 +1,13 @@
 # Competitor findings
 
-**Type:** Wiki
-
-**Version:** v4
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** Competitor-list-v4.md, Competitor-evaluation-v3.md, Competitor-findings-v3.md, 02-research/assumptions.md
-
-**Created:** 18/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v4 |
+| Written by | AI, reviewed by user |
+| Depends on | Competitor-list-v4.md, Competitor-evaluation-v3.md, Competitor-findings-v3.md, 02-research/assumptions.md |
+| Created | 18/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

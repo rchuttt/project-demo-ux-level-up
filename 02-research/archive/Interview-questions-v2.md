@@ -1,16 +1,13 @@
 # Interview questions
 
-**Type:** Wiki
-
-**Version:** v2
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** [Interview-questions-v1.md](Interview-questions-v1.md), [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](../competitors/Competitor-findings-v4.md)
-
-**Created:** 19/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v2 |
+| Written by | AI, reviewed by user |
+| Depends on | [Interview-questions-v1.md](Interview-questions-v1.md), [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](../competitors/Competitor-findings-v4.md) |
+| Created | 19/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

@@ -1,0 +1,144 @@
+/* Style chung cho các trang HTML trong 02-research. Dùng cùng token Basecoat với index.html; các script build nhúng file này vào trang, sửa xong thì chạy lại script. */
+:root { --bg: var(--ui-bg); }
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--foreground); font-size: 1rem; line-height: 1.75; }
+a { color: var(--primary); }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+p { margin: 0 0 12px; }
+h1 { font-size: 1rem; font-weight: 600; line-height: 1.35; margin: 0; }
+h2 { font-size: 1.25rem; font-weight: 600; margin: 36px 0 12px; }
+h3 { font-size: 1rem; font-weight: 600; margin: 24px 0 8px; }
+ul { list-style: disc; margin: 0 0 12px; padding-left: 20px; }
+li { margin-bottom: 4px; }
+small { color: var(--muted-foreground); }
+b, strong { font-weight: 600; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Thanh trên cùng */
+.top { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 20px; background: var(--card); border-bottom: 1px solid var(--border); }
+.top h1 { margin-right: auto; }
+.top a:not(.btn) { color: var(--muted-foreground); }
+.top a:not(.btn):hover { color: var(--foreground); }
+.top .input { width: 280px; max-width: 100%; }
+main { max-width: 1240px; margin: 0 auto; }
+main > h2:first-child { margin-top: 0; }
+main.narrow { max-width: calc(var(--page-text) + 2 * var(--page-pad)); }
+
+/* Bảng */
+.table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; margin: 0 0 16px; }
+.table-wrap .table { font-size: .875rem; line-height: 1.6; }
+.table-wrap .table th { color: var(--muted-foreground); text-align: left; }
+.table-wrap .table th, .table-wrap .table td { padding: 10px 12px; white-space: normal; vertical-align: top; }
+.meta { width: auto; max-width: 100%; display: inline-block; vertical-align: top; }
+.meta .table { width: auto; font-size: .8rem; }
+.meta .table th, .meta .table td { padding: 4px 12px; }
+.meta .table th { white-space: nowrap; }
+
+/* Insights: bộ lọc và bảng danh sách */
+.bar { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 0 0 16px; }
+.search { display: flex; align-items: center; gap: 8px; height: 2.25rem; padding: 0 12px; background: var(--card); border: 1px solid var(--input); border-radius: var(--radius); color: var(--muted-foreground); }
+/* Bộ lọc là Native Select của Basecoat (class "select"): giao diện và hành vi giữ mặc định */
+.bar .select { height: 2.25rem; background-color: var(--card); color: var(--foreground); }
+.search { flex: 1 1 200px; min-width: 200px; }
+.search input { flex: 1; width: 100%; border: 0; padding: 0; background: none; color: var(--foreground); outline: 0; font: inherit; }
+.search:focus-within { border-color: var(--ring); box-shadow: 0 0 0 3px color-mix(in oklab, var(--ring) 35%, transparent); }
+.list-wrap { margin: 0; }
+/* Độ rộng cột cố định; cột Insight lấy phần còn lại. Khung hẹp hơn 660px thì cuộn ngang, không bóp cột. */
+.table-wrap .list { table-layout: fixed; width: 100%; min-width: 660px; }
+.table-wrap .list th, .table-wrap .list td { padding: 14px 12px; vertical-align: top; white-space: nowrap; overflow: hidden; }
+.table-wrap .list th { height: 44px; padding-top: 8px; padding-bottom: 8px; }
+.table-wrap .list th:nth-child(2) { width: 68px; }
+.table-wrap .list th:nth-child(3) { width: 140px; }
+.table-wrap .list th:nth-child(4) { width: 116px; }
+.table-wrap .list th:nth-child(5) { width: 112px; }
+.table-wrap .list td:first-child { white-space: normal; line-height: 1.5; }
+.table-wrap .list .num { text-align: right; }
+.table-wrap .list tbody td, .table-wrap .list td:first-child, .list .iid { line-height: 26px; }
+.list .open { line-height: 26px; }
+.list .badge { vertical-align: top; margin-top: 3px; }
+.list tbody tr { cursor: pointer; }
+.list th button { border: 0; background: none; padding: 0; color: inherit; font: inherit; border-radius: 4px; cursor: pointer; }
+.list th[aria-sort=ascending] button::after { content: " ↑"; color: var(--foreground); }
+.list th[aria-sort=descending] button::after { content: " ↓"; color: var(--foreground); }
+.name { display: flex; align-items: flex-start; gap: 8px; }
+.iid { flex: none; width: 24px; color: var(--muted-foreground); font-size: .8rem; line-height: 1.3rem; }
+.list .open { border: 0; background: none; padding: 0; color: inherit; font: inherit; font-weight: 500; text-align: left; border-radius: 4px; cursor: pointer; }
+.avs { display: flex; flex-wrap: wrap; gap: 4px; }
+.av { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--muted); color: var(--muted-foreground); font-size: .6rem; font-weight: 600; }
+.soft { color: var(--muted-foreground); }
+.go { color: var(--muted-foreground); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border-top: 1px solid var(--border); color: var(--muted-foreground); }
+#pages { display: flex; gap: 4px; }
+#empty { margin: 0; padding: 24px 12px; color: var(--muted-foreground); }
+
+/* Đang ở mặc định ("Select …") thì chữ xám; danh sách mở ra vẫn chữ thường */
+.bar .select:has(option[value=""]:checked) { color: var(--muted-foreground); }
+.bar .select option { color: var(--foreground); }
+
+/* Chip severity: Cao dùng variant destructive của Basecoat */
+.badge[data-sev="Trung bình"] { background: #ffedd5; color: #9a3412; border-color: transparent; }
+.badge[data-sev="Thấp"] { background: #e5e5e5; color: #525252; border-color: transparent; }
+.dark .badge[data-sev="Trung bình"] { background: #7c2d1266; color: #fdba74; }
+.dark .badge[data-sev="Thấp"] { background: #404040; color: #d4d4d4; }
+
+/* Accordion (mặc định đóng) */
+.acc { border-bottom: 1px solid var(--border); margin: 0 0 24px; }
+.acc > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; list-style: none; cursor: pointer; }
+.acc > summary::-webkit-details-marker { display: none; }
+.acc > summary h2 { margin: 0; font-size: 1rem; }
+.acc > summary:hover h2 { text-decoration: underline; text-underline-offset: 3px; }
+.acc > summary::after { content: ""; flex: none; width: 7px; height: 7px; margin-right: 4px; border: solid var(--muted-foreground); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); transition: transform .2s; }
+.acc[open] > summary::after { transform: rotate(225deg); }
+.acc-body { padding-bottom: 4px; }
+
+/* Popup insight */
+dialog { margin: auto; width: min(900px, calc(100vw - 24px)); max-height: calc(100vh - 48px); overflow: auto; padding: 0 20px 20px; background: var(--card); color: var(--card-foreground); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: 0 24px 60px -20px rgb(0 0 0 / .45); }
+dialog::backdrop { background: rgb(0 0 0 / .5); }
+dialog header { position: sticky; top: 0; display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; padding: 16px 0 10px; background: var(--card); border-bottom: 1px solid var(--border); }
+dialog header h2 { margin: 0; line-height: 1.35; }
+dialog .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+dialog .table { min-width: 560px; }
+dialog .table td:nth-child(-n+3) { white-space: nowrap; }
+
+/* Synthesis report */
+.box { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 4px 20px 8px; margin: 0 0 16px; }
+.box:target { border-color: var(--primary); }
+.box h3 { display: flex; align-items: center; gap: 8px; }
+.box h3 small { font-weight: 400; }
+.box .table-wrap { background: none; }
+.st { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+blockquote { margin: 12px 0; padding: 8px 14px; border-left: 3px solid var(--primary); background: var(--muted); border-radius: 0 var(--radius) var(--radius) 0; overflow-wrap: anywhere; }
+blockquote footer { text-align: right; }
+.code { font: .75rem ui-monospace, Menlo, monospace; background: var(--muted); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; white-space: nowrap; }
+aside { position: fixed; z-index: 6; inset: 0 0 0 auto; width: min(560px, 100%); display: flex; flex-direction: column; background: var(--card); border-left: 1px solid var(--border); box-shadow: -12px 0 30px -18px rgb(0 0 0 / .4); }
+aside header { display: flex; gap: 12px; align-items: center; padding: 10px 16px; border-bottom: 1px solid var(--border); }
+aside header b { margin-right: auto; }
+#turns { overflow: auto; padding: 8px 16px 40px; }
+.t { display: flex; gap: 10px; padding: 6px 8px; border-radius: 6px; overflow-wrap: anywhere; }
+.t.pv { color: var(--muted-foreground); }
+.t span { flex: none; width: 64px; font: .75rem/1.9 ui-monospace, Menlo, monospace; }
+.t.on { background: var(--accent); color: var(--foreground); box-shadow: inset 3px 0 var(--primary); }
+
+/* Themes board */
+.desc { margin: 12px 0; color: var(--muted-foreground); }
+.theme { margin: 0 0 12px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); }
+.theme > summary { display: list-item; list-style: disclosure-closed inside; width: 100%; cursor: pointer; padding: 12px 16px; font-size: 1rem; font-weight: 600; }
+.theme[open] > summary { list-style-type: disclosure-open; border-bottom: 1px solid var(--border); }
+.theme > summary small { margin-left: 10px; font-size: .8rem; font-weight: 400; }
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: 300px; grid-template-rows: auto auto auto; column-gap: 16px; justify-content: start; overflow-x: auto; padding: 16px; }
+.col { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 12px; min-width: 0; }
+.col header { padding: 12px 14px; background: var(--muted); border-radius: var(--radius); }
+.col header h3 { margin: 0; font-size: .9rem; line-height: 1.35; }
+.sum { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; padding: 0 2px; color: var(--muted-foreground); }
+.sum p { margin: 0; }
+.notes { display: flex; flex-direction: column; gap: 10px; }
+.note { display: flex; flex-direction: column; justify-content: space-between; gap: 8px; margin: 0; padding: 12px 14px; border: 1px solid var(--border); border-radius: var(--radius); overflow-wrap: anywhere; }
+.note p { margin: 0; }
+.note footer { text-align: right; font: .7rem ui-monospace, Menlo, monospace; color: var(--muted-foreground); }
+.board.wrap, .board.wrap .col { display: block; }
+.board.wrap .col header, .board.wrap .sum { display: none; }
+.board.wrap .notes { display: block; columns: 280px; column-gap: 12px; }
+.board.wrap .note { break-inside: avoid; margin-bottom: 12px; }

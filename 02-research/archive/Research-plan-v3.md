@@ -1,16 +1,13 @@
 # Research plan
 
-**Type:** Wiki
-
-**Version:** v3
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](competitors/Competitor-findings-v4.md), [Competitor-evaluation-v3.md](competitors/Competitor-evaluation-v3.md), [Competitor-list-v4.md](competitors/Competitor-list-v4.md), [Competitor-research-report-v1.md](competitors/Competitor-research-report-v1.md), [assumptions.md](assumptions.md), [brief.md](../01-context/original/brief.md), [context.md](../01-context/original/context.md), [product-draft.md](../01-context/product-draft.md), [data-rules.md](../../standard/data-rules.md)
-
-**Created:** 20/12/2026
-
-**Last Updated:** 26/12/2026
+| Field | Value |
+|---|---|
+| Type | Wiki |
+| Version | v3 |
+| Written by | AI, reviewed by user |
+| Depends on | [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](competitors/Competitor-findings-v4.md), [Competitor-evaluation-v3.md](competitors/Competitor-evaluation-v3.md), [Competitor-list-v4.md](competitors/Competitor-list-v4.md), [Competitor-research-report-v1.md](competitors/Competitor-research-report-v1.md), [assumptions.md](assumptions.md), [brief.md](../01-context/original/brief.md), [context.md](../01-context/original/context.md), [product-draft.md](../01-context/product-draft.md), [data-rules.md](../../standard/data-rules.md) |
+| Created | 20/12/2026 |
+| Last Updated | 26/12/2026 |
 
 ---
 

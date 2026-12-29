@@ -1,10 +1,10 @@
 # Viết nội dung khó hiểu trong file .md
 
-**Type:** Lessons
-
-**Version:** v1
-
-**Last Updated:** 18/12/2026
+| Field | Value |
+|---|---|
+| Type | Lessons |
+| Version | v1 |
+| Last Updated | 18/12/2026 |
 
 ---
 

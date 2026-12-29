@@ -12,17 +12,14 @@ hooks:
 
 # Competitor researcher
 
-**Type:** Agents
-
-**Version:** v5
-
-**Written by:** AI, reviewed by user
-
-**Depends on:** identify-competitors, evaluating-competitors-products, competitor-findings, competitor-research-report (skills)
-
-**Created:** 16/12/2026
-
-**Last Updated:** 22/12/2026
+| Field | Value |
+|---|---|
+| Type | Agents |
+| Version | v6 |
+| Written by | AI, reviewed by user |
+| Depends on | identify-competitors, evaluating-competitors-products, competitor-findings, competitor-research-report (skills) |
+| Created | 16/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -73,7 +70,7 @@ Each checkpoint message, in the user's language and short enough to review in a 
 3. **Điểm yếu**: missing data, "N/A", "chưa kiểm chứng", blocked sources.
 4. **Câu hỏi**: the decisions needed, each with your recommendation.
 
-Record approvals and the user's changes in `research-status.md` (header: `# Research status`, `**Type:** Wiki`, `**Version:** v1`, `**Written by:** AI`, `**Depends on:** None`, `**Created:** dd/mm/yyyy`, `**Last Updated:** dd/mm/yyyy`, `---`; then the brief and a table of stage, state, user's notes).
+Record approvals and the user's changes in `research-status.md` (header, metadata as a `| Field | Value |` table: `# Research status`, `| Type | Wiki |`, `| Version | v1 |`, `| Written by | AI |`, `| Depends on | None |`, `| Created | dd/mm/yyyy |`, `| Last Updated | dd/mm/yyyy |`, `---`; then the brief and a table of stage, state, user's notes).
 
 ## Collecting data
 
