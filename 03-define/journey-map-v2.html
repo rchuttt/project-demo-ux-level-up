@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User journey map: người giữ sổ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{padding:16px 24px 40px}
+a{color:inherit;text-underline-offset:2px}
+h1,.label{font-family:Lora,Georgia,"Times New Roman",serif}
+h1{font-size:28px;line-height:1.25;margin:0}
+h2{font-size:15px;margin:2px 0 20px;color:#666;font-weight:500}
+.back{font:inherit;border:1px solid #ccc;border-radius:8px;background:#fff;padding:6px 12px;cursor:pointer;margin-bottom:12px}
+.scroll{overflow-x:auto;padding-bottom:8px}
+.map{display:grid;grid-template-columns:150px repeat(7,minmax(0,1fr));min-width:1400px}
+.label{grid-column:1;align-self:stretch;display:flex;flex-direction:column;justify-content:center;position:sticky;left:0;z-index:4;background:#fff;font-size:19px;font-weight:600;padding:8px 10px 8px 0}
+.label small{display:block;font:12px/1.4 -apple-system,sans-serif;color:#777;margin-top:2px}
+.cell{margin:0 7px;padding:18px 16px;background:var(--c);min-width:0;overflow-wrap:break-word}
+.cell.head{border-radius:18px 18px 0 0;border-bottom:4px solid #fff;text-align:center;padding:16px 10px}
+.head h3{margin:0;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.head small{display:block;font-size:11px;opacity:.65}
+.cell.proof{border-radius:0 0 18px 18px;font-size:12px;border-top:1px solid #fff}
+.cell.curve{height:180px;padding:0}
+.cell.quote{text-align:center;font-size:13px;padding-top:4px}
+.chart{position:relative;height:180px;z-index:2}
+.chart svg{display:block;width:100%;height:100%;overflow:visible}
+.chart path{fill:none;stroke:#3f97f6;stroke-width:3.5;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.chart path.guess{stroke-dasharray:7 8}
+.face{position:absolute;transform:translate(-50%,-50%);font-size:44px;line-height:1}
+.face.empty{width:38px;height:38px;border-radius:50%;background:#fff;border:2px dashed #3f97f6;color:#3f97f6;font:700 18px/34px sans-serif;text-align:center}
+q{font-style:italic;font-weight:600;quotes:"“" "”"}
+.from{margin-top:4px;font-size:12px;opacity:.7}
+.none{opacity:.55;font-style:italic;font-size:13px}
+code{font:inherit;font-weight:700}
+.notes{margin-top:22px;max-width:900px;font-size:13px;color:#555}
+.notes ul{margin:6px 0 0;padding-left:18px}
+@media(max-width:700px){main{padding:12px}.map{grid-template-columns:96px repeat(7,190px);min-width:0;width:max-content}.label{font-size:15px}}
+@media print{.back{display:none}.scroll{overflow:visible}.map{min-width:0;grid-template-columns:80px repeat(7,minmax(0,1fr));font-size:9px}.label{position:static;font-size:11px}.cell{margin:0 2px;padding:6px 4px}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 landscape;margin:8mm}}
+</style>
+<style>
+/* Màu, font và thanh trên cùng theo basecoatui.com, dùng chung cho index.html và mọi trang con. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Geist+Mono:wght@100..900&display=swap");
+
+:root { --ui-bg: oklch(1 0 0); --ui-side: oklch(.985 0 0); --ui-fg: oklch(.145 0 0); --ui-muted: oklch(.97 0 0); --ui-mfg: oklch(.556 0 0); --ui-border: oklch(.922 0 0); }
+:root.dark { --ui-bg: oklch(.145 0 0); --ui-side: oklch(.205 0 0); --ui-fg: oklch(.985 0 0); --ui-muted: oklch(.269 0 0); --ui-mfg: oklch(.708 0 0); --ui-border: oklch(1 0 0 / 10%); color-scheme: dark; }
+
+html { font-size: 16px; }
+
+/* Lề trang như basecoatui.com/installation: 16px, từ 768px là 24px, từ 1280px là 48px; cột chữ rộng tối đa 672px */
+:root { --page-pad: 16px; --page-text: 672px; }
+@media (min-width: 768px) { :root { --page-pad: 24px; } }
+@media (min-width: 1280px) { :root { --page-pad: 48px; } }
+main { padding: var(--page-pad); }
+main > :first-child { margin-top: 0; }
+/* Mọi trang con dùng cùng cột nội dung như index; bảng và sơ đồ rộng hơn thì cuộn ngang trong khung */
+@media screen { main { max-width: calc(var(--page-text) + 2 * var(--page-pad)); margin-left: auto; margin-right: auto; } }
+body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: var(--ui-bg); color: var(--ui-fg); -webkit-font-smoothing: antialiased; }
+code, pre, kbd { font-family: "Geist Mono", ui-monospace, Menlo, monospace; }
+
+.ui-top { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; background: var(--ui-bg); border-bottom: 1px solid var(--ui-border); }
+.ui-top .grow { flex: 1; }
+.ui-top .back.ui-back { margin: 0; padding: 4px 10px; font: 500 .875rem/1.25rem Inter, sans-serif; color: var(--ui-fg); background: var(--ui-bg); border: 1px solid var(--ui-border); border-radius: 8px; cursor: pointer; }
+.icon-btn { display: inline-grid; place-items: center; flex: none; width: 32px; height: 32px; padding: 0; margin: 0; border: 0; border-radius: 8px; background: none; color: var(--ui-fg); cursor: pointer; }
+.icon-btn:hover { background: var(--ui-muted); }
+.icon-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.icon-btn .sun, .dark .icon-btn .moon { display: none; }
+.dark .icon-btn .sun { display: block; }
+.label small, .face.empty, input, select, button { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+@media print { .ui-top { display: none; } }
+</style>
+<script>
+/* Đổi màu sáng/tối, dùng chung cho mọi trang. Mặc định theo hệ thống, bấm nút thì nhớ lựa chọn. */
+(function () {
+  var root = document.documentElement, mq = matchMedia("(prefers-color-scheme: dark)"), picked = null;
+  function stored() { try { return localStorage.getItem("theme"); } catch (e) { return picked; } }
+  function apply() { var t = stored(); root.classList.toggle("dark", t ? t === "dark" : mq.matches); }
+  apply();
+  mq.addEventListener("change", apply);
+  addEventListener("storage", apply);
+  addEventListener("pageshow", apply);
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest("[data-theme-toggle]")) return;
+    picked = root.classList.contains("dark") ? "light" : "dark";
+    try { localStorage.setItem("theme", picked); } catch (err) {}
+    root.classList.toggle("dark", picked === "dark");
+  });
+})();
+</script>
+<style>
+h1,.label{font-family:inherit}
+h1{font-weight:600}
+.dark h2,.dark .notes,.dark .label small{color:var(--ui-mfg)}
+.dark .label{background:var(--ui-bg)}
+/* ô màu pastel giữ chữ tối, cả ở dark theme */
+.cell,.mood{color:#111}
+.dark .cell.head{border-bottom-color:var(--ui-bg)}.dark .cell.proof{border-top-color:var(--ui-bg)}
+@media screen{main{max-width:none}}
+.job{margin:-10px 0 20px;max-width:900px}
+.mood{position:absolute;transform:translateX(-50%);text-align:center;font-size:12px;line-height:1.35}
+@media print{.ui-top{display:none}}
+</style></head><body>
+<header class="ui-top"><button class="back ui-back" type="button" onclick="history.length>1?history.back():location.href='../index.html'">← Back</button><span class="grow"></span><button class="icon-btn" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<main>
+<h1>User journey map: người giữ sổ</h1>
+<h2>Hành trình 7 bước</h2>
+<p class="job"><b>Main job:</b> Khi đứng ra chi trước và về phải tính tiền, tôi muốn chốt được ai trả ai bao nhiêu mà không phải ngồi mò và tính tay, để nhận lại đủ tiền và bạn bè vẫn vui.</p>
+<div class="scroll"><div class="map"><div class="label head" style="grid-row:1"></div><div class="cell head" style="grid-row:1;grid-column:2;--c:#bddfff"><h3>1. Lập nhóm</h3></div><div class="cell head" style="grid-row:1;grid-column:3;--c:#c0eae8"><h3>2. Lưu số tiền chi</h3></div><div class="cell head" style="grid-row:1;grid-column:4;--c:#e0d5f9"><h3>3. Gom khoản chi</h3></div><div class="cell head" style="grid-row:1;grid-column:5;--c:#fae49a"><h3>4. Chia tiền</h3></div><div class="cell head" style="grid-row:1;grid-column:6;--c:#ffd5de"><h3>5. Kiểm tra</h3></div><div class="cell head" style="grid-row:1;grid-column:7;--c:#d3eec3"><h3>6. Công bố và giải thích</h3></div><div class="cell head" style="grid-row:1;grid-column:8;--c:#ffdcc0"><h3>7. Thu tiền</h3></div><div class="label do" style="grid-row:2">Hành động</div><div class="cell do" style="grid-row:2;grid-column:2;--c:#bddfff">Lập nhóm chung của chuyến, thống nhất thông tin: ai đi, khoản nào chung, chia thế nào</div><div class="cell do" style="grid-row:2;grid-column:3;--c:#c0eae8">Trả trước rồi giữ lại số tiền, nội dung, ai dùng</div><div class="cell do" style="grid-row:2;grid-column:4;--c:#e0d5f9">Lục lại và gõ từng khoản vào một chỗ</div><div class="cell do" style="grid-row:2;grid-column:5;--c:#fae49a">Chia mỗi khoản cho đúng người dùng</div><div class="cell do" style="grid-row:2;grid-column:6;--c:#ffd5de">Rà lại công thức và tổng trước khi gửi</div><div class="cell do" style="grid-row:2;grid-column:7;--c:#d3eec3">Gửi chi tiết, trả lời thắc mắc, sửa và gửi lại</div><div class="cell do" style="grid-row:2;grid-column:8;--c:#ffdcc0">Ghép ai chuyển cho ai, theo dõi, nhắc; thu đủ tiền là xong chuyến</div><div class="label touch" style="grid-row:3">Touchpoints</div><div class="cell touch" style="grid-row:3;grid-column:2;--c:#bddfff">Group chat (<a class="src" href="../02-research/interviews/transcipt/S08.md#L39">S08-006</a>); link app gửi qua Zalo (<a class="src" href="../02-research/interviews/transcipt/S02.md#L167">S02-070</a>); hỏi nhau trước khi đặt (<a class="src" href="../02-research/interviews/transcipt/S01.md#L79">S01-026</a>, <a class="src" href="../02-research/interviews/transcipt/S01.md#L231">S01-102</a>)</div><div class="cell touch" style="grid-row:3;grid-column:3;--c:#c0eae8">Ảnh bill gửi group, lời nhắn chuyển khoản, app Ghi chú (<a class="src" href="../02-research/interviews/transcipt/S08.md#L39">S08-006</a>, <a class="src" href="../02-research/interviews/transcipt/S01.md#L115">S01-044</a>, <a class="src" href="../02-research/interviews/transcipt/S03.md#L107">S03-040</a>)</div><div class="cell touch" style="grid-row:3;grid-column:4;--c:#e0d5f9">Group chat, ghi chú, app ngân hàng, Excel (<a class="src" href="../02-research/interviews/transcipt/S08.md#L51">S08-012</a>, <a class="src" href="../02-research/interviews/transcipt/S03.md#L99">S03-036</a>)</div><div class="cell touch" style="grid-row:3;grid-column:5;--c:#fae49a">Hàm Excel, ô tô xám, hỏi lại trong group (<a class="src" href="../02-research/interviews/transcipt/S03.md#L285">S03-129</a>, <a class="src" href="../02-research/interviews/transcipt/S08.md#L55">S08-014</a>)</div><div class="cell touch" style="grid-row:3;grid-column:6;--c:#ffd5de">File Excel / Google Sheet (<a class="src" href="../02-research/interviews/transcipt/S03.md#L195">S03-084</a>)</div><div class="cell touch" style="grid-row:3;grid-column:7;--c:#d3eec3">File, bảng gửi group (<a class="src" href="../02-research/interviews/transcipt/S08.md#L59">S08-016</a>, <a class="src" href="../02-research/interviews/transcipt/S01.md#L187">S01-080</a>, <a class="src" href="../02-research/interviews/transcipt/S08.md#L67">S08-020</a>)</div><div class="cell touch" style="grid-row:3;grid-column:8;--c:#ffdcc0">App ngân hàng, QR, group chat (<a class="src" href="../02-research/interviews/transcipt/S08.md#L63">S08-018</a>, <a class="src" href="../02-research/interviews/transcipt/S03.md#L231">S03-102</a>, <a class="src" href="../02-research/interviews/transcipt/S01.md#L207">S01-090</a>)</div><div class="label curve" style="grid-row:4">Cảm xúc<small>AI xếp từ lời người dùng</small></div><div class="cell curve" style="grid-row:4;grid-column:2;--c:#bddfff"></div><div class="cell curve" style="grid-row:4;grid-column:3;--c:#c0eae8"></div><div class="cell curve" style="grid-row:4;grid-column:4;--c:#e0d5f9"></div><div class="cell curve" style="grid-row:4;grid-column:5;--c:#fae49a"></div><div class="cell curve" style="grid-row:4;grid-column:6;--c:#ffd5de"></div><div class="cell curve" style="grid-row:4;grid-column:7;--c:#d3eec3"></div><div class="cell curve" style="grid-row:4;grid-column:8;--c:#ffdcc0"></div><div class="chart" style="grid-row:4;grid-column:2 / -1"><svg viewBox="0 0 700 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0 105C25.0 105 25.0 105 50 105"/><path d="M50 105C100.0 105 100.0 118 150 118"/><path d="M150 118C200.0 118 200.0 136 250 136"/><path d="M250 136C300.0 136 300.0 118 350 118"/><path d="M350 118C400.0 118 400.0 62 450 62"/><path d="M450 62C500.0 62 500.0 92 550 92"/><path d="M550 92C600.0 92 600.0 134 650 134"/><path d="M650 134C675.0 134 675.0 134 700 134"/></svg><span class="face" title="Ngại phải bắt bạn dùng" role="img" aria-label="Ngại phải bắt bạn dùng" style="left:7.143%;top:105px">🙁</span><span class="mood" style="left:7.143%;top:127px;width:calc(14.286% - 30px)">Ngại phải bắt bạn dùng</span><span class="face" title="Khó chịu" role="img" aria-label="Khó chịu" style="left:21.429%;top:118px">😣</span><span class="mood" style="left:21.429%;top:140px;width:calc(14.286% - 30px)">Khó chịu</span><span class="face" title="Rất mệt" role="img" aria-label="Rất mệt" style="left:35.714%;top:136px">😫</span><span class="mood" style="left:35.714%;top:158px;width:calc(14.286% - 30px)">Rất mệt</span><span class="face" title="Khó chịu" role="img" aria-label="Khó chịu" style="left:50.000%;top:118px">😣</span><span class="mood" style="left:50.000%;top:140px;width:calc(14.286% - 30px)">Khó chịu</span><span class="face" title="Cẩn trọng" role="img" aria-label="Cẩn trọng" style="left:64.286%;top:62px">🤔</span><span class="mood" style="left:64.286%;top:84px;width:calc(14.286% - 30px)">Cẩn trọng</span><span class="face" title="Muốn rõ ràng; phiền khi bị hỏi lại" role="img" aria-label="Muốn rõ ràng; phiền khi bị hỏi lại" style="left:78.571%;top:92px">😕</span><span class="mood" style="left:78.571%;top:114px;width:calc(14.286% - 30px)">Muốn rõ ràng; phiền khi bị hỏi lại</span><span class="face" title="Mệt, ngại" role="img" aria-label="Mệt, ngại" style="left:92.857%;top:134px">😩</span><span class="mood" style="left:92.857%;top:156px;width:calc(14.286% - 30px)">Mệt, ngại</span></div><div class="label quote" style="grid-row:5">Lời người dùng</div><div class="cell quote" style="grid-row:5;grid-column:2;--c:#bddfff"><q>bắt buộc người đi cùng trip sẽ cần phải có app và liên kết với nhau</q> (về app chia tiền, <a class="src" href="../02-research/interviews/transcipt/S03.md#L329">S03-151</a>)</div><div class="cell quote" style="grid-row:5;grid-column:3;--c:#c0eae8"><q>Em cũng không thích cái cảm giác là phải ghi ngay lập tức</q> (<a class="src" href="../02-research/interviews/transcipt/S03.md#L341">S03-157</a>)</div><div class="cell quote" style="grid-row:5;grid-column:4;--c:#e0d5f9"><q>Cái này là cực nhất luôn á.</q> (<a class="src" href="../02-research/interviews/transcipt/S08.md#L51">S08-012</a>)</div><div class="cell quote" style="grid-row:5;grid-column:5;--c:#fae49a"><q>bị ghét cái đoạn đấy</q> (<a class="src" href="../02-research/interviews/transcipt/S03.md#L285">S03-129</a>)</div><div class="cell quote" style="grid-row:5;grid-column:6;--c:#ffd5de"><q>Nó bằng 0 thì là ok.</q> (<a class="src" href="../02-research/interviews/transcipt/S03.md#L195">S03-084</a>)</div><div class="cell quote" style="grid-row:5;grid-column:7;--c:#d3eec3"><q>để ai thắc mắc thì tự dò</q> (<a class="src" href="../02-research/interviews/transcipt/S08.md#L59">S08-016</a>)</div><div class="cell quote" style="grid-row:5;grid-column:8;--c:#ffdcc0"><q>Xong đâu có phải là xong.</q> (<a class="src" href="../02-research/interviews/transcipt/S08.md#L63">S08-018</a>); <q>bị ngại đi đòi tiền</q> (<a class="src" href="../02-research/interviews/transcipt/S01.md#L199">S01-086</a>)</div><div class="label pain" style="grid-row:6">Nỗi đau</div><div class="cell pain" style="grid-row:6;grid-column:2;--c:#bddfff">Bạn đi cùng không thấy cần; ngại tải app lạ, tốn dung lượng; muốn rõ mà không chi ly (<a class="src" href="../02-research/interviews/transcipt/S01.md#L297">S01-134</a>, <a class="src" href="../02-research/interviews/transcipt/S01.md#L273">S01-122</a>, <a class="src" href="../02-research/interviews/transcipt/S03.md#L131">S03-052</a>)</div><div class="cell pain" style="grid-row:6;grid-column:3;--c:#c0eae8">Ghi ngay thì mất thời gian, để sau thì quên, nhớ lệch (<a class="src" href="../02-research/interviews/transcipt/S08.md#L47">S08-010</a>)</div><div class="cell pain" style="grid-row:6;grid-column:4;--c:#e0d5f9">Khoản nằm rải rác, phải gõ tay</div><div class="cell pain" style="grid-row:6;grid-column:5;--c:#fae49a">Phải nhớ ai dính khoản nào</div><div class="cell pain" style="grid-row:6;grid-column:6;--c:#ffd5de">Phải tự rà bằng mắt</div><div class="cell pain" style="grid-row:6;grid-column:7;--c:#d3eec3">Phải lục lại bill; sửa một chỗ thì số người khác đổi theo</div><div class="cell pain" style="grid-row:6;grid-column:8;--c:#ffdcc0">Ghép và dò thủ công, ngại đòi</div><div class="label opp" style="grid-row:7">Cơ hội<small>How might we</small></div><div class="cell opp" style="grid-row:7;grid-column:2;--c:#bddfff">Làm thế nào để cả nhóm cùng vào và nắm thông tin chuyến đi mà không ai thấy bị bắt buộc, mất công làm quen hay chi ly?</div><div class="cell opp" style="grid-row:7;grid-column:3;--c:#c0eae8">Làm thế nào để lưu thông tin khoản chi nhanh chóng, dễ dàng mà không ảnh hưởng tới nhịp của chuyến đi?</div><div class="cell opp" style="grid-row:7;grid-column:4;--c:#e0d5f9">Làm thế nào để người tổng kết không phải dựng lại cả chuyến đi từ những mảnh rải rác?</div><div class="cell opp" style="grid-row:7;grid-column:5;--c:#fae49a">Làm thế nào để mỗi khoản được chia đúng người dùng mà người giữ sổ không phải nhớ lại ai dính khoản nào?</div><div class="cell opp" style="grid-row:7;grid-column:6;--c:#ffd5de">Làm thế nào để người giữ sổ yên tâm con số đã đúng trước khi gửi mà không phải tự rà bằng mắt?</div><div class="cell opp" style="grid-row:7;grid-column:7;--c:#d3eec3">Làm thế nào để mỗi người tự hiểu và tin được số của mình mà người giữ sổ không phải giải trình?</div><div class="cell opp" style="grid-row:7;grid-column:8;--c:#ffdcc0">Làm thế nào để cả nhóm trả xong cho đúng người mà không phải ghép và hỏi qua lại?<br><br>Làm thế nào để khép lại khoản nợ mà không ai phải đóng vai người đi đòi?</div><div class="label proof" style="grid-row:8">Bằng chứng</div><div class="cell proof" style="grid-row:8;grid-column:2;--c:#bddfff"><a class="src" href="../02-research/insights-hub/I08-muon-chia-tien-thoai-mai-khong-chi-ly-v1.md">I8</a>, <a class="src" href="../02-research/insights-hub/I10-kho-ru-ban-di-cung-dung-cong-cu-chung-v1.md">I10</a></div><div class="cell proof" style="grid-row:8;grid-column:3;--c:#c0eae8"><a class="src" href="../02-research/insights-hub/I05-khoan-tra-luc-dang-choi-bi-de-sau-va-de-quen-v1.md">I5</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC02-de-dung-ghi-nhanh-khong-ep-tai-khoan-v1.md">IC2</a>, <a class="src" href="../02-research/insights-hub/IC03-gioi-han-va-quang-cao-lam-nguoi-dung-bo-app-v1.md">IC3</a></div><div class="cell proof" style="grid-row:8;grid-column:4;--c:#e0d5f9"><a class="src" href="../02-research/insights-hub/I01-gom-va-chia-tien-cuoi-chuyen-bang-tay-ton-cong-v1.md">I1</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC01-moi-app-deu-ghi-khoan-va-tu-chia-v1.md">IC1</a></div><div class="cell proof" style="grid-row:8;grid-column:5;--c:#fae49a"><a class="src" href="../02-research/insights-hub/I06-chia-deu-khong-du-khi-khong-phai-ai-cung-dung-khoan-chi-v1.md">I6</a>, <a class="src" href="../02-research/insights-hub/I08-muon-chia-tien-thoai-mai-khong-chi-ly-v1.md">I8</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC07-rieng-tu-va-chia-theo-mon-gan-nhu-chua-co-du-lieu-v1.md">IC7</a></div><div class="cell proof" style="grid-row:8;grid-column:6;--c:#ffd5de"><a class="src" href="../02-research/insights-hub/I02-can-cho-thay-tung-khoan-va-cach-tinh-con-so-v1.md">I2</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC04-so-sai-va-mat-du-lieu-lam-mat-niem-tin-v1.md">IC4</a></div><div class="cell proof" style="grid-row:8;grid-column:7;--c:#d3eec3"><a class="src" href="../02-research/insights-hub/I02-can-cho-thay-tung-khoan-va-cach-tinh-con-so-v1.md">I2</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC04-so-sai-va-mat-du-lieu-lam-mat-niem-tin-v1.md">IC4</a>, <a class="src" href="../02-research/insights-hub/IC06-quyen-sua-khoan-va-dang-nhap-chua-co-cach-chung-v1.md">IC6</a></div><div class="cell proof" style="grid-row:8;grid-column:8;--c:#ffdcc0"><a class="src" href="../02-research/insights-hub/I03-phai-tu-theo-doi-ai-da-chuyen-tien-v1.md">I3</a>, <a class="src" href="../02-research/insights-hub/I07-sau-khi-tinh-xong-van-phai-ghep-ai-chuyen-cho-ai-v1.md">I7</a>, <a class="src" href="../02-research/insights-hub/I09-ngai-nhac-ban-be-tra-tien-v1.md">I9</a>; đối thủ: <a class="src" href="../02-research/insights-hub/IC05-thieu-ghi-nhan-da-tra-ngoai-app-v1.md">IC5</a></div></div></div>
+</main>
+</body></html>

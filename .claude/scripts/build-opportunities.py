@@ -1,4 +1,5 @@
 # Tạo 03-define/opportunities.html từ 03-define/opportunities.md. Chạy ở thư mục gốc.
+# Trang không hiện mục "Câu hỏi để explore thêm" của file .md.
 import re, html
 
 SRC = '03-define/opportunities.md'
@@ -26,16 +27,13 @@ for line in lines:
         statement, sources = problem.split('<br><br>')
         main.append((num, statement, sources, re.sub(r'^\*\*O\d+\.\*\* ', '', opp), impact))
 
-# Bảng opportunity con và câu hỏi
-subs, questions = {}, {}
+# Bảng opportunity con
+subs = {}
 for line in lines:
     m = re.match(r'\| O(\d+)\.\d+ \|', line)
     if m:
         subs.setdefault(m[1], []).append(cells(line))
         continue
-    m = re.match(r'\| O(\d+) \|', line)
-    if m:
-        questions[m[1]] = cells(line)[1]
 
 if not main or any(n not in subs for n, *_ in main):
     raise SystemExit(f'Thiếu bảng chính hoặc opportunity con trong {SRC}')
@@ -45,12 +43,11 @@ for num, statement, sources, opp, impact in main:
     first = num == main[0][0]
     short = re.match(r'\*\*([^*]+)\*\*', statement)[1]
     tabs += (f'<button type="button" role="tab" id="t{num}" aria-controls="p{num}" '
-             f'aria-selected="{str(first).lower()}"><small>Map {num}</small>{inline(short)}</button>')
+             f'aria-selected="{str(first).lower()}"><small>Map {num}</small><span>{inline(short)}</span></button>')
     kids = ''.join(
         f'<li><article><small>Opportunity {sid[1:]}</small><p>{inline(text)}</p>'
         f'<div class="src">{inline(src).replace(", ", " ")}</div></article></li>'
         for sid, text, src in subs[num])
-    ask = f'<p class="ask"><small>Câu hỏi để explore thêm</small>{inline(questions[num])}</p>' if num in questions else ''
     panels += f'''<section role="tabpanel" id="p{num}" aria-labelledby="t{num}"{"" if first else " hidden"}>
 <h2>Problem {num}</h2>
 <p class="problem">{inline(statement)}</p>
@@ -59,7 +56,6 @@ for num, statement, sources, opp, impact in main:
 <div class="root"><small>Opportunity {num} · Tác động: {inline(impact)}</small><p>{inline(opp)}</p></div>
 <ul style="--n:{len(subs[num])}">{kids}</ul>
 </div></div>
-{ask}
 </section>'''
 
 page = """<!DOCTYPE html>
@@ -95,7 +91,6 @@ h2{font-size:24px;margin-top:24px}
 article{flex:1;display:flex;flex-direction:column;background:#fff;border:1.5px solid #2b2e45;border-radius:8px;padding:12px 14px;text-align:center}
 article p{margin:8px 0 12px;font-weight:600;flex:1}
 .src a{display:inline-block;margin-right:8px}
-.ask{max-width:820px;margin:20px 0 0;border-left:3px solid #d8461b;padding-left:12px}
 @media(max-width:700px){
 main{padding:14px}
 .scroll{overflow:visible}
@@ -116,6 +111,9 @@ main{padding:14px}
 """+open('theme.js',encoding='utf-8').read()+"""</script>
 <style>
 """+'h1,h2{font-family:inherit}\n.dark article{background:var(--ui-side);border-color:#a3a3a3}\n.dark small,.dark .src,.dark [role=tab]{color:var(--ui-mfg)}\n.dark [role=tab][aria-selected=true]{color:var(--ui-fg)}\n.dark [role=tablist]{border-color:var(--ui-border)}\n.dark .root{background:#2a1710}'+"""
+@media screen{main{max-width:1360px}[role=tablist]{overflow:visible}[role=tab]{flex:1 1 0;min-width:0}}
+/* 8 tab luôn một hàng: màn hẹp chỉ hiện số Map, tên vẫn còn cho trình đọc màn hình */
+@media screen and (max-width:1000px){[role=tablist]{gap:2px}[role=tab]{padding:10px 0;text-align:center}[role=tab] small{letter-spacing:0;white-space:nowrap}[role=tab] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}[role=tab]{position:relative}}
 @media print{.ui-top{display:none}}
 </style></head><body>
 <header class="ui-top"><button class="back ui-back" type="button" onclick="history.length>1?history.back():location.href='../index.html'">← Back</button><span class="grow"></span><button class="icon-btn" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
@@ -124,7 +122,6 @@ main{padding:14px}
 <h1>""" + f'{len(main)} vấn đề và các opportunity con' + """</h1>
 <div role="tablist">""" + tabs + """</div>
 """ + panels + """
-<p><small>Opportunity con do AI đề xuất, chưa kiểm chứng và chưa phải giải pháp. Link dẫn tới bản gỡ băng.</small></p>
 </main>
 <script>
 var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));

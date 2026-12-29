@@ -73,15 +73,15 @@ Project đi theo thứ tự từ trên xuống dưới, mỗi tuần một thư 
 | `interviews/` | Mọi file về phỏng vấn: research plan, câu hỏi, pilot, mẫu ghi chú, themes, synthesis. |
 | `interviews/Interview-themes-v1.html` | Trích dẫn phỏng vấn gom theo chủ đề (tạo từ file `.md` cùng tên). |
 | `interviews/Interview-synthesis-report-v1.html` | Tổng hợp phỏng vấn (tạo từ file `.md` cùng tên). |
-| `interview-insights/` | Danh sách insight (`Interview-insights-v1.md`), mỗi insight một file kèm quote nguồn, và trang `.html` tạo từ chúng. |
+| `insights-hub/` | Danh sách insight (`Interview-insights-v1.md`), mỗi insight một file kèm quote nguồn, và trang `.html` tạo từ chúng. |
 | `interviews/transcipt/` | Ghi chú phỏng vấn đã ẩn danh, mỗi người một file (S01, S02...). |
 | `archive/` | Các version cũ của file research. |
 
 ### `03-define/` · Tuần 3 · Define
 | File | Dùng để |
 |---|---|
-| `persona.md` | Chân dung người dùng, dựa trên phỏng vấn. |
-| `journey-map.md` | Hành trình từ lúc ứng tiền đến lúc chốt tiền. |
+| `persona-v2.md` | Chân dung người dùng, dựa trên phỏng vấn. |
+| `journey-map-v2.md` | Hành trình 7 bước của người giữ sổ. |
 | `opportunities.md` | Các cơ hội cải thiện tìm được. |
 | `problem-brief.md` | Tóm tắt vấn đề sẽ giải. |
 

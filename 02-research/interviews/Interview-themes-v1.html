@@ -53,12 +53,14 @@ main.narrow { max-width: calc(var(--page-text) + 2 * var(--page-pad)); }
 .list-wrap { margin: 0; }
 /* Độ rộng cột cố định; cột Insight lấy phần còn lại. Khung hẹp hơn 660px thì cuộn ngang, không bóp cột. */
 .table-wrap .list { table-layout: fixed; width: 100%; min-width: 660px; }
-.table-wrap .list th, .table-wrap .list td { padding: 14px 12px; vertical-align: top; white-space: nowrap; overflow: hidden; }
+.table-wrap .list th, .table-wrap .list td { padding: 14px 8px; vertical-align: top; white-space: nowrap; overflow: hidden; }
 .table-wrap .list th { height: 44px; padding-top: 8px; padding-bottom: 8px; }
-.table-wrap .list th:nth-child(2) { width: 68px; }
-.table-wrap .list th:nth-child(3) { width: 140px; }
-.table-wrap .list th:nth-child(4) { width: 116px; }
-.table-wrap .list th:nth-child(5) { width: 112px; }
+.table-wrap .list th:nth-child(2) { width: 104px; }
+.table-wrap .list th:nth-child(3) { width: 60px; }
+.table-wrap .list th:nth-child(4) { width: 124px; }
+.table-wrap .list th:nth-child(5) { width: 108px; }
+.table-wrap .list th:nth-child(6) { width: 104px; }
+.table-wrap .list td:nth-child(2) { white-space: normal; }
 .table-wrap .list td:first-child { white-space: normal; line-height: 1.5; }
 .table-wrap .list .num { text-align: right; }
 .table-wrap .list tbody td, .table-wrap .list td:first-child, .list .iid { line-height: 26px; }
@@ -69,7 +71,7 @@ main.narrow { max-width: calc(var(--page-text) + 2 * var(--page-pad)); }
 .list th[aria-sort=ascending] button::after { content: " ↑"; color: var(--foreground); }
 .list th[aria-sort=descending] button::after { content: " ↓"; color: var(--foreground); }
 .name { display: flex; align-items: flex-start; gap: 8px; }
-.iid { flex: none; width: 24px; color: var(--muted-foreground); font-size: .8rem; line-height: 1.3rem; }
+.iid { flex: none; width: 28px; color: var(--muted-foreground); font-size: .8rem; line-height: 1.3rem; }
 .list .open { border: 0; background: none; padding: 0; color: inherit; font: inherit; font-weight: 500; text-align: left; border-radius: 4px; cursor: pointer; }
 .avs { display: flex; flex-wrap: wrap; gap: 4px; }
 .av { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--muted); color: var(--muted-foreground); font-size: .6rem; font-weight: 600; }
@@ -149,6 +151,8 @@ aside header b { margin-right: auto; }
 .board.wrap .col header, .board.wrap .sum { display: none; }
 .board.wrap .notes { display: block; columns: 280px; column-gap: 12px; }
 .board.wrap .note { break-inside: avoid; margin-bottom: 12px; }
+
+.tabs { margin-bottom: 12px; }
 </style>
 <style>
 /* Màu, font và thanh trên cùng theo basecoatui.com, dùng chung cho index.html và mọi trang con. */

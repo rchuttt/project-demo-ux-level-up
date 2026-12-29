@@ -162,7 +162,7 @@ Kết quả ghi vào một file riêng (ví dụ `(YYYY-MM-DD) Heuristic-evaluat
 1. Danh sách bước theo từng vai.
 2. Bước chung và các biến thể.
 3. Jobs to be done: "Khi [tình huống], tôi muốn [động lực], để [kết quả]".
-4. Journey hiện tại ([journey-map.md](../../03-define/journey-map.md)).
+4. Journey hiện tại ([journey-map-v2.md](../../03-define/journey-map-v2.md)).
 5. User flow hiện tại, có nhánh.
 
 Mọi ô có source ID. Dữ liệu từ heuristic evaluation ghi nguồn là file heuristic evaluation, không dùng mã S0X. Ô nào chưa có thì ghi "chưa có dữ liệu". Kết quả phỏng vấn mới được cập nhật trạng thái giả định (Đúng hoặc Sai kèm source ID) trong `assumptions.md`. Kết quả heuristic evaluation chỉ được ghi "Có tín hiệu từ dùng thử" kèm tên file.
