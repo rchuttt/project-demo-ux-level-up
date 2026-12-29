@@ -5,9 +5,9 @@
 | Type | Wiki |
 | Version | v3 |
 | Written by | AI, reviewed by user |
-| Depends on | [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](competitors/Competitor-findings-v4.md), [Competitor-evaluation-v3.md](competitors/Competitor-evaluation-v3.md), [Competitor-list-v4.md](competitors/Competitor-list-v4.md), [Competitor-research-report-v1.md](competitors/Competitor-research-report-v1.md), [assumptions.md](assumptions.md), [brief.md](../01-context/original/brief.md), [context.md](../01-context/original/context.md), [product-draft.md](../01-context/product-draft.md), [data-rules.md](../../standard/data-rules.md) |
+| Depends on | [Research-plan-v2.md](Research-plan-v2.md), [Competitor-findings-v4.md](Competitor-findings-v4.md), [Competitor-evaluation-v3.md](Competitor-evaluation-v3.md), [Competitor-list-v4.md](Competitor-list-v4.md), [Competitor-research-report-v1.md](../competitors/Competitor-research-report-v1.md), [assumptions.md](../assumptions.md), [brief.md](../../01-context/original/brief.md), [context.md](../../01-context/original/context.md), [product-draft.md](../../01-context/product-draft.md), [data-rules.md](../../standard/data-rules.md) |
 | Created | 20/12/2026 |
-| Last Updated | 26/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -29,7 +29,7 @@
 
 ### Research questions
 
-Competitor research chỉ cho giả thuyết từ review công khai, không phải bằng chứng ([báo cáo](competitors/Competitor-research-report-v1.md), mục 5). Cột "Giả định" trỏ về mã trong [assumptions.md](assumptions.md). Mỗi research question là một câu hỏi lớn; các câu hỏi nhỏ (hoàn cảnh, thời gian, số vòng nhắn, số lần chuyển, bỏ ở bước nào...) nằm ở interview questions.
+Competitor research chỉ cho giả thuyết từ review công khai, không phải bằng chứng ([báo cáo](../competitors/Competitor-research-report-v1.md), mục 5). Cột "Giả định" trỏ về mã trong [assumptions.md](../assumptions.md). Mỗi research question là một câu hỏi lớn; các câu hỏi nhỏ (hoàn cảnh, thời gian, số vòng nhắn, số lần chuyển, bỏ ở bước nào...) nằm ở interview questions.
 
 | # | Research question | Phase | Priority | Method | Deliverable data it feeds | Decision it informs | Competitor finding (hypothesis) | Giả định |
 |---|---|---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Competitor research chỉ cho giả thuyết từ review công khai, không ph�
 
 **Kế hoạch giữ mở (khoảng 25%):** bốn nhóm điều chưa biết mà cuộc phỏng vấn cần để ngỏ, và competitor research không phủ.
 - Vai khác ngoài người giữ sổ và thành viên (ví dụ người trả giúp cả nhóm, người đi nhờ).
-- Cách làm mà `assumptions.md` và bảng cách làm trong [context.md](../01-context/original/context.md) chưa có (context.md khuyên tự tìm thêm ít nhất hai cách).
+- Cách làm mà `assumptions.md` và bảng cách làm trong [context.md](../../01-context/original/context.md) chưa có (context.md khuyên tự tìm thêm ít nhất hai cách).
 - Khoản chi hoặc tình huống ngoài bảy tình huống khó trong context.md.
 - Điều bất ngờ về cảm xúc: ngại, nể, mời, không muốn tính.
 
@@ -86,7 +86,7 @@ Giả định Medium và Low dùng lại các câu trên hoặc R6 (xem cột "G
 
 ## 2. Why: business goals
 
-**Chưa có stakeholder interview** cho project này (project học tập 6 tuần, chưa có người ra quyết định bên ngoài nhóm). Vì vậy phần này lấy từ [brief.md](../01-context/original/brief.md) và [product-draft.md](../01-context/product-draft.md), không từ lời của stakeholder. Nếu sau này có người ra quyết định, bổ sung thước đo thành công của họ ở đây.
+**Chưa có stakeholder interview** cho project này (project học tập 6 tuần, chưa có người ra quyết định bên ngoài nhóm). Vì vậy phần này lấy từ [brief.md](../../01-context/original/brief.md) và [product-draft.md](../../01-context/product-draft.md), không từ lời của stakeholder. Nếu sau này có người ra quyết định, bổ sung thước đo thành công của họ ở đây.
 
 **Nghiên cứu này giúp chốt các quyết định sau** (nói bằng ngôn ngữ của quyết định, không phải của nghiên cứu):
 
@@ -154,7 +154,7 @@ Kết quả ghi vào một file riêng (ví dụ `(YYYY-MM-DD) Heuristic-evaluat
 
 **Pilot (sau khi đã có câu hỏi phỏng vấn):** chạy một buổi với đồng nghiệp hoặc, tốt hơn, một người đúng tiêu chí. Bấm giờ từng phần và kiểm tra mẫu ghi chú điền được. Mục tiêu nghiên cứu không đổi giữa chừng.
 
-**Ghi chú:** mỗi người một file `S01.md`, `S02.md`... ẩn danh theo mẫu [_template.md](interviews/_template.md): vai, loại nhóm, chuyến được nhắc tới, các bước theo thứ tự, trích dẫn nguyên văn khi có thể, điều quan sát được, điều bất ngờ.
+**Ghi chú:** mỗi người một file `S01.md`, `S02.md`... ẩn danh theo mẫu [_template.md](../interviews/_template.md): vai, loại nhóm, chuyến được nhắc tới, các bước theo thứ tự, trích dẫn nguyên văn khi có thể, điều quan sát được, điều bất ngờ.
 
 **Kiểm tra đủ dữ liệu:** trong vòng một ngày sau buổi, đánh dấu trường còn trống (bước nào chưa có, vai nào chưa có đường đi) và hẹn hỏi bổ sung ngắn.
 
@@ -162,14 +162,14 @@ Kết quả ghi vào một file riêng (ví dụ `(YYYY-MM-DD) Heuristic-evaluat
 1. Danh sách bước theo từng vai.
 2. Bước chung và các biến thể.
 3. Jobs to be done: "Khi [tình huống], tôi muốn [động lực], để [kết quả]".
-4. Journey hiện tại ([journey-map.md](../03-define/journey-map.md)).
+4. Journey hiện tại ([journey-map.md](../../03-define/journey-map.md)).
 5. User flow hiện tại, có nhánh.
 
 Mọi ô có source ID. Dữ liệu từ heuristic evaluation ghi nguồn là file heuristic evaluation, không dùng mã S0X. Ô nào chưa có thì ghi "chưa có dữ liệu". Kết quả phỏng vấn mới được cập nhật trạng thái giả định (Đúng hoặc Sai kèm source ID) trong `assumptions.md`. Kết quả heuristic evaluation chỉ được ghi "Có tín hiệu từ dùng thử" kèm tên file.
 
 ## 4. Who: participants
 
-Mọi mục trong phần này là gợi ý, cần xác nhận. Nhóm người dùng đã chọn ở [product-draft.md](../01-context/product-draft.md): nhóm bạn bè đi chơi vài ngày, 4–8 người, 18–35 tuổi, thường có người giữ sổ.
+Mọi mục trong phần này là gợi ý, cần xác nhận. Nhóm người dùng đã chọn ở [product-draft.md](../../01-context/product-draft.md): nhóm bạn bè đi chơi vài ngày, 4–8 người, 18–35 tuổi, thường có người giữ sổ.
 
 **Tiêu chí vào (cần xác nhận):**
 - Đi chơi nhóm qua đêm, từ hai ngày trở lên, trong khoảng ba tháng gần đây (còn nhớ chi tiết).
@@ -210,7 +210,7 @@ Mọi mục trong phần này là gợi ý, cần xác nhận. Nhóm người d�
 
 - **Hình thức:** gặp trực tiếp hoặc gọi video (cần xác nhận). Mỗi buổi khoảng 45 đến 60 phút, cách nhau khoảng 30 phút.
 - **Vai trò:** một người phỏng vấn và một người ghi chú. Nếu làm một mình, ghi âm.
-- **Công cụ:** công cụ gọi video hoặc máy ghi âm; mẫu ghi chú [_template.md](interviews/_template.md).
+- **Công cụ:** công cụ gọi video hoặc máy ghi âm; mẫu ghi chú [_template.md](../interviews/_template.md).
 - **Lịch gợi ý cho 1 đến 2 ngày (cần xác nhận):**
 
 | Khi nào | Việc |

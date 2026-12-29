@@ -5,9 +5,9 @@
 | Type | Wiki |
 | Version | v1 |
 | Written by | AI, reviewed by user |
-| Depends on | [Competitor-list-v4.md](Competitor-list-v4.md), [Competitor-evaluation-v3.md](Competitor-evaluation-v3.md), [Competitor-findings-v4.md](Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md) |
+| Depends on | [Competitor-list-v4.md](../archive/Competitor-list-v4.md), [Competitor-evaluation-v3.md](../archive/Competitor-evaluation-v3.md), [Competitor-findings-v4.md](../archive/Competitor-findings-v4.md), [02-research/assumptions.md](../assumptions.md) |
 | Created | 18/12/2026 |
-| Last Updated | 26/12/2026 |
+| Last Updated | 29/12/2026 |
 
 
 
@@ -79,13 +79,13 @@ Số liệu của nghiên cứu:
 - **Mẫu `relevance`.** Splitkaro, Kittysplit, Splitser (Google Play) theo thứ tự "liên quan", không phải mới nhất. Tricount Google Play Mỹ: sắp xếp nhầm theo "Rating", chỉ dùng làm ví dụ.
 - **Thời gian ngắn.** 60 review Splid Mỹ nằm trong 25 ngày, 40 review Splitwise Mỹ trong 33 ngày, nên không đánh giá được xu hướng (Trend: N/A) và một lần cập nhật có thể làm lệch.
 - **Không đọc được số sao từng review**, nên không lọc được review 1–2 sao.
-- **Số đếm một phần bằng `grep -c`.** `count_themes.py` không chạy lại được ở lượt mở rộng .Số đếm mới (221 review) đếm bằng `grep -c` trên [`Review-coding-v3.md`](Review-coding-v3.md); số đếm cũ lấy từ lần chạy script ở lượt đầu. Sai lệch tối đa khoảng 1 ở các ô nhỏ.
+- **Số đếm một phần bằng `grep -c`.** `count_themes.py` không chạy lại được ở lượt mở rộng .Số đếm mới (221 review) đếm bằng `grep -c` trên [`Review-coding-v3.md`](../archive/Review-coding-v3.md); số đếm cũ lấy từ lần chạy script ở lượt đầu. Sai lệch tối đa khoảng 1 ở các ô nhỏ.
 - **Tính năng và giá chủ yếu từ listing và website**, chưa ai dùng thử app. Một số giá chưa kiểm chứng.
 - **Loại khỏi lượt này:** nhóm ví thanh toán (Venmo, PayPal, Wise, Cash App, MoMo, Ví Ting) và Google Sheets (sẽ nghiên cứu bằng phỏng vấn). Vì vậy A5 chưa kiểm chứng được.
 - Chưa thử G2, Capterra, Gartner, TrustRadius cho 7 app mới; Trustpilot không có trang cho các app mới (HTTP 404).
 - App Store gợi ý thêm một số app (Banana Split, splyt, WeXpense, Sesterce, Cashinator, Splital, SplitPal) chưa được xác minh và chưa vào danh sách.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (đầu file, 4a), [`Competitor-list-v4.md`](Competitor-list-v4.md); ngày kiểm tra 18/12/2026.*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (đầu file, 4a), [`Competitor-list-v4.md`](../archive/Competitor-list-v4.md); ngày kiểm tra 18/12/2026.*
 
 ### 1.3 Kết quả tóm tắt
 
@@ -93,7 +93,7 @@ Tín hiệu mạnh nhất là phản ứng với giới hạn ghi chi tiêu. Tro
 
 Vì vậy, nếu sản phẩm cần điểm khác biệt thì phải tìm ở chỗ khác. Ứng viên có bằng chứng nhất là "số cuối đúng và giải thích được vì sao phải trả cho ai" (độ tin cậy Moderate). Riêng tư theo từng người và nợ chéo nhiều vòng, hai tình huống khó đã chọn, gần như không có dữ liệu đối thủ để kết luận, nên cần phỏng vấn. Tất cả là gợi ý từ nghiên cứu công khai ở giai đoạn draft.
 
-*Nguồn: [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (Headline, bảng 1, bảng 4); [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (4b).*
+*Nguồn: [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (Headline, bảng 1, bảng 4); [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (4b).*
 
 ---
 
@@ -129,7 +129,7 @@ Vì vậy, nếu sản phẩm cần điểm khác biệt thì phải tìm ở ch
 
 12 Direct, 8 Indirect, tổng 20 đối thủ. Chi tiết, link và số liệu xác minh nằm ở Phụ lục A.
 
-*Nguồn: [`Competitor-list-v4.md`](Competitor-list-v4.md) (bảng Direct và Indirect), ngày kiểm tra 18/12/2026.*
+*Nguồn: [`Competitor-list-v4.md`](../archive/Competitor-list-v4.md) (bảng Direct và Indirect), ngày kiểm tra 18/12/2026.*
 
 ---
 
@@ -155,7 +155,7 @@ Quote:
 
 **Ý nghĩa:** ghi khoản và chia theo người là thứ người dùng coi là mặc định, nên chỉ làm được bấy nhiêu thì chưa đủ để họ chọn sản phẩm này. Ô tính năng lấy từ listing, chưa dùng thử.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (mục 2), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 4 #1 đến #4, #6).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (mục 2), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 4 #1 đến #4, #6).*
 
 ### Insight 2. Người dùng khen nhất là dễ dùng, ghi nhanh và không bị ép tài khoản
 
@@ -176,7 +176,7 @@ Quote:
 
 **Ý nghĩa:** giữ thao tác ghi khoản đơn giản, ít bước. Review không nêu số bước hay thời gian cụ thể, nên "ghi trong vài giây" chưa có dữ liệu.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (4b, 4c), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 1 #1).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (4b, 4c), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 1 #1).*
 
 ### Insight 3. Giới hạn số khoản và quảng cáo làm người dùng bỏ app
 
@@ -197,7 +197,7 @@ Quote:
 
 **Ý nghĩa:** giới hạn chặn đúng hành vi ghi nhiều khoản liền nhau, và người dùng đã có nhiều app miễn phí để chuyển sang. Nên tránh giới hạn, quảng cáo chờ và nhắc nâng cấp khi đang ghi.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (4b, 4c, mục 3), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 1 #2, bảng 2 #1, #2).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (4b, 4c, mục 3), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 1 #2, bảng 2 #1, #2).*
 
 ### Insight 4. Số sai và mất dữ liệu làm người dùng mất niềm tin
 
@@ -218,7 +218,7 @@ Quote:
 
 **Ý nghĩa:** cần số cuối đúng và giải thích được. Kittysplit App Store có một review dùng xuất Excel để giải thích cách gộp nợ (kittysplit-appstore#R002), gợi ý nhu cầu "giải thích được" (suy luận). Các mẫu nhỏ và không đại diện.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (4b, 4c), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 1 #3, #4).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (4b, 4c), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 1 #3, #4).*
 
 ### Insight 5. Thanh toán trong app phụ thuộc từng nước, còn việc ghi nhận "đã trả" ngoài app bị thiếu
 
@@ -238,7 +238,7 @@ Quote:
 
 **Ý nghĩa:** không nên đặt thanh toán trong app làm chức năng trung tâm của sản phẩm (suy luận). Ghi nhận "đã trả" bằng tiền mặt hoặc chuyển khoản ngoài app là chức năng người dùng đòi ở hai đối thủ. Phù hợp với bản nháp sản phẩm (không làm thanh toán thật).
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (mục 2, 4c), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 1 #5, bảng 2 #5).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (mục 2, 4c), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 1 #5, bảng 2 #5).*
 
 ### Insight 6. Ai được sửa khoản và có phải đăng nhập chưa có cách làm chung, người dùng chê cả hai hướng
 
@@ -259,7 +259,7 @@ Quote:
 
 **Ý nghĩa:** cần quyết định ai được sửa và có ghi lịch sử hay không. Quyền sửa phụ thuộc có một người giữ sổ hay mọi người ngang quyền (A9), điều dữ liệu đối thủ chưa cho biết (suy luận). Về tài khoản, review chạm phần "tài khoản" của A4, chưa chạm phần "phải cài app".
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (4c, mục 2), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 2 #3, #4, bảng 4 #6, #9).*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (4c, mục 2), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 2 #3, #4, bảng 4 #6, #9).*
 
 ### Insight 7. Riêng tư theo từng người và chia theo món gần như chưa có dữ liệu
 
@@ -279,7 +279,7 @@ Quote:
 
 **Ý nghĩa:** dữ liệu đối thủ yếu không có nghĩa nhu cầu thấp; chỉ là chưa biết. Cần phỏng vấn (A11, A13). Riêng tư (A13) và lịch sử sửa, minh bạch (A8) có thể mâu thuẫn nhau; xem phần 4.1.
 
-*Nguồn: [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md) (mục 2, 4c), [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 3 #1, #2, bảng 4 #7, #12, mục "Mâu thuẫn giữa A8 và A13").*
+*Nguồn: [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md) (mục 2, 4c), [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 3 #1, #2, bảng 4 #7, #12, mục "Mâu thuẫn giữa A8 và A13").*
 
 ---
 
@@ -342,7 +342,7 @@ Chia Tiền Nhóm thuộc nhóm thị trường Việt Nam (optional). Dữ li�
 
 **Ý nghĩa:** tiếng Việt là điều kiện cần nếu nhắm thị trường Việt Nam, nhưng đã có đối thủ Việt làm, nên chưa đủ làm điểm khác biệt.
 
-*Nguồn: [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 1, 2, 4, mục "Mâu thuẫn giữa A8 và A13"); [`Competitor-evaluation-v2.md`](../archive/Competitor-evaluation-v2.md) (mục 4a, 4c, dùng lại cho nhóm Việt Nam).*
+*Nguồn: [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 1, 2, 4, mục "Mâu thuẫn giữa A8 và A13"); `Competitor-evaluation-v2.md` (mục 4a, 4c, dùng lại cho nhóm Việt Nam).*
 
 ---
 
@@ -398,7 +398,7 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 2. **N4 và A9** (ai được sửa, có người giữ sổ không), vì quyết định hình thức giải pháp và quyền xem.
 3. **N5** (số cuối giải thích được), vì là USP candidate duy nhất có bằng chứng.
 
-*Nguồn: [`02-research/assumptions.md`](../assumptions.md) (đọc 18/12/2026); [`Competitor-evaluation-v3.md`](Competitor-evaluation-v3.md); [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (cột Assumption, bảng 3).*
+*Nguồn: [`02-research/assumptions.md`](../assumptions.md) (đọc 18/12/2026); [`Competitor-evaluation-v3.md`](../archive/Competitor-evaluation-v3.md); [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (cột Assumption, bảng 3).*
 
 ---
 
@@ -429,7 +429,7 @@ Cần kiểm chứng trước trong phỏng vấn (High):
 - **Đầu ra:** ghi chú phỏng vấn ẩn danh có source ID (S01...) trong `02-research/interviews/`; khi đó mới cập nhật trạng thái giả định (Đúng/Sai/Chưa đủ dữ liệu kèm source ID) và rút insight.
 - **Việc không cần người:** heuristic evaluation (câu hỏi 2, 5, 6) có thể làm trước, nhanh, không cần tuyển người.
 
-*Nguồn: [`Competitor-findings-v4.md`](Competitor-findings-v4.md) (bảng 3, Notes); [`01-context/original/brief.md`](../../01-context/original/brief.md) (Practice flow, tuần 2).*
+*Nguồn: [`Competitor-findings-v4.md`](../archive/Competitor-findings-v4.md) (bảng 3, Notes); [`01-context/original/brief.md`](../../01-context/original/brief.md) (Practice flow, tuần 2).*
 
 ---
 ## Phụ lục A. Danh sách đối thủ đầy đủ
@@ -833,11 +833,11 @@ Competitor research gợi ý một giả định mà `assumptions.md` chưa có:
 
 | File | Nội dung | Dùng ở phần |
 |---|---|---|
-| [Competitor list v4](Competitor-list-v4.md) | Danh sách đối thủ Direct / Indirect và lý do chọn | Phụ lục A |
-| [Competitor evaluation v3](Competitor-evaluation-v3.md) | So sánh tổng quan, tính năng, giá, review, điểm mạnh / yếu | Phụ lục B |
-| [Competitor findings v4](Competitor-findings-v4.md) | Nên giữ / tránh, feature list, điểm cần nghiên cứu sâu | Phụ lục C, mục 4 |
-| [Review coding v3](Review-coding-v3.md) | Mã hóa review theo yếu tố | Phụ lục B (4b, 4c) |
-| [Review coding v2](Review-coding-v2.md) | Bản review coding trước (tham khảo) | Tham khảo |
+| [Competitor list v4](../archive/Competitor-list-v4.md) | Danh sách đối thủ Direct / Indirect và lý do chọn | Phụ lục A |
+| [Competitor evaluation v3](../archive/Competitor-evaluation-v3.md) | So sánh tổng quan, tính năng, giá, review, điểm mạnh / yếu | Phụ lục B |
+| [Competitor findings v4](../archive/Competitor-findings-v4.md) | Nên giữ / tránh, feature list, điểm cần nghiên cứu sâu | Phụ lục C, mục 4 |
+| [Review coding v3](../archive/Review-coding-v3.md) | Mã hóa review theo yếu tố | Phụ lục B (4b, 4c) |
+| [Review coding v2](../archive/Review-coding-v2.md) | Bản review coding trước (tham khảo) | Tham khảo |
 | [Thư mục reviews](reviews/) | Review gốc theo từng app và nền tảng | Phụ lục B (4a) |
 | [Research status](research-status.md) | Nhật ký trạng thái nghiên cứu | Tổng quan |
 | [Assumptions](../assumptions.md) | Giả định A1–A14 dùng để đối chiếu | Mục 5 |

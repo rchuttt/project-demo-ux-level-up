@@ -77,6 +77,8 @@ main.narrow { max-width: calc(var(--page-text) + 2 * var(--page-pad)); }
 /* Đang ở mặc định ("Select …") thì chữ xám; danh sách mở ra vẫn chữ thường */
 .bar .select:has(option[value=""]:checked) { color: var(--muted-foreground); }
 .bar .select option { color: var(--foreground); }
+.bar #clear { height: 2.25rem; padding: 0; }
+.bar #clear:disabled { color: var(--muted-foreground); text-decoration: none; }
 
 /* Chip severity: Cao dùng variant destructive của Basecoat */
 .badge[data-sev="Trung bình"] { background: #ffedd5; color: #9a3412; border-color: transparent; }

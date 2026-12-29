@@ -5,9 +5,9 @@
 | Type | Wiki |
 | Version | v3 |
 | Written by | AI, reviewed by user |
-| Depends on | [Interview-questions-v2.md](Interview-questions-v2.md), [Research-plan-v2.md](../archive/Research-plan-v2.md), [assumptions.md](../assumptions.md), [Competitor-findings-v4.md](../competitors/Competitor-findings-v4.md) |
+| Depends on | [Interview-questions-v2.md](../archive/Interview-questions-v2.md), [Research-plan-v2.md](../archive/Research-plan-v2.md), [assumptions.md](../assumptions.md), [Competitor-findings-v4.md](../archive/Competitor-findings-v4.md) |
 | Created | 20/12/2026 |
-| Last Updated | 26/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 

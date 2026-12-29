@@ -85,6 +85,7 @@ page = '''<!DOCTYPE html>
 <label class="search">''' + SEARCH + '''<input id="q" type="search" placeholder="Tìm insight, quote hoặc mã (S03-012)" aria-label="Tìm insight"></label>
 <select class="select" id="level" aria-label="Evidence"><option value="">Select evidence</option><option>High</option><option>Medium</option><option>Weak</option></select>
 <select class="select" id="sev" aria-label="Severity"><option value="">Select severity</option><option>Cao</option><option>Trung bình</option><option>Thấp</option></select>
+<button type="button" class="btn" data-variant="link" id="clear" disabled>Clear</button>
 </div>
 <div class="table-wrap list-wrap"><div><table class="table list"><thead><tr>
 <th aria-sort="ascending"><button type="button" data-sort="n">Insight</button></th><th class="num"><button type="button" data-sort="quotes">Quote</button></th><th>Mentioned by</th>
@@ -111,6 +112,7 @@ const text=new Map(rows.map((r,i)=>[r,index[i]]));
 let order=[...rows], page=1;
 function draw(){
   const k=norm($('q').value.trim()), lv=$('level').value, sv=$('sev').value;
+  $('clear').disabled=!($('q').value||lv||sv);
   const hit=order.filter(r=>text.get(r).includes(k)&&(!lv||r.dataset.level===lv)&&(!sv||r.dataset.sev===sv));
   const total=Math.max(1,Math.ceil(hit.length/PER));
   page=Math.min(page,total);
@@ -126,6 +128,7 @@ function draw(){
     btn('›',page+1,page===total,false,'Trang sau'));
 }
 ['q','level','sev'].forEach(id=>$(id).addEventListener('input',()=>{page=1;draw();}));
+$('clear').onclick=()=>{['q','level','sev'].forEach(id=>$(id).value='');page=1;draw();};
 document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>{
   const th=b.closest('th'), key=b.dataset.sort, was=th.getAttribute('aria-sort');
   // lần bấm đầu: ID tăng dần, các cột số giảm dần

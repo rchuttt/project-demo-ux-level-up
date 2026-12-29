@@ -5,9 +5,9 @@
 | Type | Wiki |
 | Version | v1 |
 | Written by | AI, reviewed by user |
-| Depends on | [Research-plan-v2.md](../archive/Research-plan-v2.md), [Interview-questions-v1.md](Interview-questions-v1.md) |
+| Depends on | [Research-plan-v2.md](../archive/Research-plan-v2.md), Interview-questions-v1.md |
 | Created | 19/12/2026 |
-| Last Updated | 26/12/2026 |
+| Last Updated | 29/12/2026 |
 
 ---
 
@@ -33,7 +33,7 @@ Mục tiêu nghiên cứu không đổi trong và sau pilot.
 
 ## 3. Chuẩn bị
 
-- Bản [câu hỏi](Interview-questions-v1.md) và [mẫu ghi chú](_template.md).
+- Bản câu hỏi và [mẫu ghi chú](_template.md).
 - Công cụ ghi âm đã thử (có tiếng, đủ dung lượng) và đồng hồ bấm giờ.
 - Vai: một người phỏng vấn, một người ghi chú. Nếu làm một mình, ghi âm.
 - Chọn trước vai người pilot (người giữ sổ hoặc thành viên) để dùng đúng phiên bản câu hỏi.
@@ -97,4 +97,4 @@ Mục tiêu nghiên cứu không đổi trong và sau pilot.
 - [ ] Step card điền được trong lúc nghe.
 - [ ] Script đồng ý và ghi âm dùng được.
 - [ ] Bộ câu hỏi version mới đã lưu, hoặc đã xác nhận không cần sửa.
-- [ ] Mục "pilot" trong readiness check của [Interview-questions](Interview-questions-v1.md) đã được cập nhật.
+- [ ] Mục "pilot" trong readiness check của Interview-questions đã được cập nhật.
