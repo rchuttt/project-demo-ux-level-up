@@ -161,7 +161,13 @@
 
     /* About toggle */
     .about { margin: 0; }
-    .about h3 { font-size: 1rem; margin: 18px 0 6px; color: var(--primary); }
+    .acc { border-bottom: 1px solid var(--ui-border); }
+    .acc summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; cursor: pointer; list-style: none; }
+    .acc summary::-webkit-details-marker { display: none; }
+    .acc summary::after { content: ""; flex: none; width: 7px; height: 7px; margin-right: 4px; border: solid var(--muted-foreground); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+    .acc[open] summary::after { transform: rotate(225deg); }
+    .acc summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
+    .about h3 { font-size: 1rem; margin: 0; color: var(--primary); }
 
     /* Quick links */
     .links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 8px; }
@@ -270,18 +276,24 @@
 
       <div class="about">
         <h2>Product overview</h2>
-        <h3>Dành cho ai</h3>
-        <p>Nhóm bạn bè 4–8 người, 18–35 tuổi, đi chơi chung vài ngày. Thường có một người giữ sổ cho cả nhóm. Cả nhóm quen dùng điện thoại và web app.</p>
-        <h3>Giải quyết vấn đề gì</h3>
-        <p>Khi đi chơi nhóm, mỗi người ứng tiền một ít cho ăn uống, xe, phòng nghỉ và vé, nhưng hiếm khi ai ghi lại. Đến cuối chuyến, việc tính ai đã trả gì và ai còn nợ ai mất nhiều thời gian và dễ gây bất đồng. Product là một web app chạy trên điện thoại, không cần cài đặt hay tạo tài khoản:</p>
-        <ul class="plain">
-          <li>Ghi khoản chi nhanh, ngay lúc phát sinh hoặc ghi bù sau.</li>
-          <li>Chia theo từng người, kể cả khi có người vắng một phần chuyến.</li>
-          <li>Mỗi người chỉ thấy phần của mình.</li>
-          <li>Cuối chuyến, hệ thống tự bù trừ để cả nhóm chuyển tiền ít lần nhất.</li>
-        </ul>
-        <h3>Tại sao có product</h3>
-        <p>Việc ghi và chia tiền thường khiến cả nhóm mất thời gian tính toán, dễ lệch số và mất vui sau chuyến đi. Product muốn cả nhóm ghi chi tiêu dễ dàng, chia minh bạch và chốt nợ nhanh, mà vẫn giữ riêng tư cho từng người. Mục tiêu là giữ được không khí của chuyến đi.</p>
+        <details class="acc">
+          <summary><h3>Dành cho ai?</h3></summary>
+          <p>Nhóm bạn bè 4–8 người, 18–35 tuổi, đi chơi chung vài ngày. Thường có một người giữ sổ cho cả nhóm. Cả nhóm quen dùng điện thoại và web app.</p>
+        </details>
+        <details class="acc">
+          <summary><h3>Giải quyết vấn đề gì?</h3></summary>
+          <p>Khi đi chơi nhóm, mỗi người ứng tiền một ít cho ăn uống, xe, phòng nghỉ và vé, nhưng hiếm khi ai ghi lại. Đến cuối chuyến, việc tính ai đã trả gì và ai còn nợ ai mất nhiều thời gian và dễ gây bất đồng. Product là một web app chạy trên điện thoại, không cần cài đặt hay tạo tài khoản:</p>
+          <ul class="plain">
+            <li>Ghi khoản chi nhanh, ngay lúc phát sinh hoặc ghi bù sau.</li>
+            <li>Chia theo từng người, kể cả khi có người vắng một phần chuyến.</li>
+            <li>Mỗi người chỉ thấy phần của mình.</li>
+            <li>Cuối chuyến, hệ thống tự bù trừ để cả nhóm chuyển tiền ít lần nhất.</li>
+          </ul>
+        </details>
+        <details class="acc">
+          <summary><h3>Tại sao có product?</h3></summary>
+          <p>Việc ghi và chia tiền thường khiến cả nhóm mất thời gian tính toán, dễ lệch số và mất vui sau chuyến đi. Product muốn cả nhóm ghi chi tiêu dễ dàng, chia minh bạch và chốt nợ nhanh, mà vẫn giữ riêng tư cho từng người. Mục tiêu là giữ được không khí của chuyến đi.</p>
+        </details>
       </div>
     </section>
 
